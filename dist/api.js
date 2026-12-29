@@ -16,13 +16,14 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
     return (mod && mod.__esModule) ? mod : { "default": mod };
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.EventAssignmentDeletedTypeEnum = exports.EventActualDeletedTypeEnum = exports.EventTypeEnum = exports.CustomTextFieldCollectionTypeEnum = exports.CustomSelectFieldCollectionTypeEnum = exports.CustomFieldTextModelEnum = exports.CustomFieldSelectModelEnum = exports.CustomFieldDateModelEnum = exports.CustomFieldCheckboxModelEnum = exports.CustomDateFieldCollectionTypeEnum = exports.CustomCheckboxFieldCollectionTypeEnum = exports.CreateSelectCustomFieldRequestModelEnum = exports.CreateRateCardRequestRateTypeEnum = exports.CreateProjectRequestAnyOfRateTypeEnum = exports.CreateProjectRequestAnyOfPricingModelEnum = exports.CreateProjectRequestRateTypeEnum = exports.CreateProjectRequestPricingModelEnum = exports.CreateProjectPhaseRequestColorEnum = exports.CreateProjectPersonRequestRequestStatusEnum = exports.CreatePersonRequestEmploymentTypeEnum = exports.CreateInvitationRequestAllOfAnyOf1ManageOthersPermissionEnum = exports.CreateInvitationRequestAllOfAnyOf1ManageProjectsPermissionEnum = exports.CreateInvitationRequestAllOfAnyOfEditOthersPermissionEnum = exports.CreateInvitationRequestAllOfAnyOfEditProjectsPermissionEnum = exports.CreateInvitationRequestManageOthersPermissionEnum = exports.CreateInvitationRequestManageProjectsPermissionEnum = exports.CreateInvitationRequestEditOthersPermissionEnum = exports.CreateInvitationRequestEditProjectsPermissionEnum = exports.CreateInvitationRequestFinancialPermissionEnum = exports.CreateInvitationRequestUserTypeEnum = exports.CreateDateCustomFieldRequestModelEnum = exports.CreateCheckboxCustomFieldRequestModelEnum = exports.CreateActualsBulk400ResponseStatusCodeEnum = exports.CreateActualsBulk400ResponseErrorEnum = exports.ContractInputEmploymentTypeEnum = exports.ConflictStatusCodeEnum = exports.ConflictErrorEnum = exports.CompetencyLevelEnum = exports.BadRequestStatusCodeEnum = exports.BadRequestErrorEnum = exports.AddPlaceholderSkillRequestLevelEnum = exports.AddPersonSkillRequestLevelEnum = exports.AddPeopleToSkillRequestPeopleInnerLevelEnum = exports.ActorUserTypeEnum = exports.ActorSystemTypeEnum = exports.ActorRunnSupportTypeEnum = exports.ActorIntegrationTypeEnum = exports.ActorCsvTypeEnum = exports.ActorApiTypeEnum = exports.ActorTypeEnum = void 0;
-exports.AddPeopleToSkillAcceptVersionEnum = exports.DefaultApi = exports.DefaultApiFactory = exports.DefaultApiFp = exports.DefaultApiAxiosParamCreator = exports.UserPermissionsManagePeopleEnum = exports.UserPermissionsEditOthersEnum = exports.UserPermissionsManageProjectsEnum = exports.UserPermissionsEditProjectsEnum = exports.UserPermissionsFinancialEnum = exports.UserPermissionsTypeEnum = exports.UpdateRateCardRequestRateTypeEnum = exports.UpdateProjectTimesheetLockRequestAnyOf1StatusEnum = exports.UpdateProjectTimesheetLockRequestAnyOfStatusEnum = exports.UpdateProjectTimesheetLockRequestStatusEnum = exports.UpdateProjectRequestRateTypeEnum = exports.UpdateProjectRequestPricingModelEnum = exports.UpdateProjectPhaseRequestColorEnum = exports.UpdateProjectPersonRequestRequestStatusEnum = exports.UpdateProjectPersonRequest200ResponseStatusEnum = exports.UpdatePersonSkillRequestLevelEnum = exports.UpdateContractRequestEmploymentTypeEnum = exports.UnprocessableEntityStatusCodeEnum = exports.UnprocessableEntityErrorEnum = exports.UnauthorizedStatusCodeEnum = exports.UnauthorizedMessageEnum = exports.UnauthorizedErrorEnum = exports.SortOrder = exports.RateCardRateTypeEnum = exports.ProjectRateTypeEnum = exports.ProjectPricingModelEnum = exports.PersonRequestStatusEnum = exports.PersonCustomFieldCustomFieldsInnerTypeEnum = exports.PersonCompetencyLevelEnum = exports.NotFoundStatusCodeEnum = exports.NotFoundErrorEnum = exports.InvitationManagePeoplePermissionEnum = exports.InvitationManageProjectsPermissionEnum = exports.InvitationEditOthersPermissionEnum = exports.InvitationEditProjectsPermissionEnum = exports.InvitationFinancialPermissionEnum = exports.InvitationUserTypeEnum = exports.GetProjectTimesheetLock200ResponseStatusEnum = exports.GetProjectReport200ResponsePricingModelEnum = exports.GetPersonCurrentContract404ResponseStatusCodeEnum = exports.GetPersonCurrentContract404ResponseErrorEnum = exports.EventTimeOffDeletedTypeEnum = exports.EventProjectDeletedTypeEnum = exports.EventPersonDeletedTypeEnum = exports.EventContractDeletedTypeEnum = void 0;
-exports.DeletePeopleTagAcceptVersionEnum = exports.DeleteLeaveTimeOffsBulkAcceptVersionEnum = exports.DeleteLeaveTimeOffAcceptVersionEnum = exports.DeleteInvitationAcceptVersionEnum = exports.DeleteHolidayTimeOffAcceptVersionEnum = exports.DeleteDateCustomFieldAcceptVersionEnum = exports.DeleteCheckboxCustomFieldAcceptVersionEnum = exports.DeleteAssignmentAcceptVersionEnum = exports.DeleteActualAcceptVersionEnum = exports.CreateWorkstreamAcceptVersionEnum = exports.CreateTextCustomFieldAcceptVersionEnum = exports.CreateTeamAcceptVersionEnum = exports.CreateSkillAcceptVersionEnum = exports.CreateSelectCustomFieldOptionAcceptVersionEnum = exports.CreateSelectCustomFieldAcceptVersionEnum = exports.CreateRoleAcceptVersionEnum = exports.CreateRateCardAcceptVersionEnum = exports.CreateProjectTagAcceptVersionEnum = exports.CreateProjectPhaseAcceptVersionEnum = exports.CreateProjectPersonRequestAcceptVersionEnum = exports.CreateProjectOtherExpenseAcceptVersionEnum = exports.CreateProjectMilestoneAcceptVersionEnum = exports.CreateProjectBudgetRoleAcceptVersionEnum = exports.CreateProjectAcceptVersionEnum = exports.CreatePlaceholderAcceptVersionEnum = exports.CreatePersonContractAcceptVersionEnum = exports.CreatePersonAcceptVersionEnum = exports.CreatePeopleTagAcceptVersionEnum = exports.CreateNoteForProjectAcceptVersionEnum = exports.CreateLeaveTimeOffsBulkAcceptVersionEnum = exports.CreateLeaveTimeOffAcceptVersionEnum = exports.CreateInvitationAcceptVersionEnum = exports.CreateHolidayTimeOffAcceptVersionEnum = exports.CreateDateCustomFieldAcceptVersionEnum = exports.CreateClientsBulkAcceptVersionEnum = exports.CreateClientAcceptVersionEnum = exports.CreateCheckboxCustomFieldAcceptVersionEnum = exports.CreateAssignmentAcceptVersionEnum = exports.CreateActualsBulkAcceptVersionEnum = exports.CreateActualAcceptVersionEnum = exports.ConvertLegacyIdAcceptVersionEnum = exports.ConvertLegacyIdModelEnum = exports.AllocateViewToUserAcceptVersionEnum = exports.AddWorkstreamToProjectAcceptVersionEnum = exports.AddProjectTagToProjectAcceptVersionEnum = exports.AddPlaceholderToTeamAcceptVersionEnum = exports.AddPlaceholderSkillAcceptVersionEnum = exports.AddPersonToTeamAcceptVersionEnum = exports.AddPersonToProjectAcceptVersionEnum = exports.AddPersonSkillAcceptVersionEnum = void 0;
-exports.ListBudgetRolesAcceptVersionEnum = exports.ListAssignmentsOrderEnum = exports.ListAssignmentsSortByEnum = exports.ListAssignmentsAcceptVersionEnum = exports.ListActualsOrderEnum = exports.ListActualsSortByEnum = exports.ListActualsAcceptVersionEnum = exports.GetWorkstreamAcceptVersionEnum = exports.GetUserAcceptVersionEnum = exports.GetTeamAcceptVersionEnum = exports.GetSkillAcceptVersionEnum = exports.GetRoleAcceptVersionEnum = exports.GetRateCardAcceptVersionEnum = exports.GetProjectWorkstreamAcceptVersionEnum = exports.GetProjectTotalsReportAcceptVersionEnum = exports.GetProjectTimesheetLockAcceptVersionEnum = exports.GetProjectTagAcceptVersionEnum = exports.GetProjectReportPeriodTypeEnum = exports.GetProjectReportAcceptVersionEnum = exports.GetProjectPhaseAcceptVersionEnum = exports.GetProjectPersonRequestAcceptVersionEnum = exports.GetProjectHoursReportAcceptVersionEnum = exports.GetProjectBudgetRoleAcceptVersionEnum = exports.GetProjectAcceptVersionEnum = exports.GetPersonReportPeriodTypeEnum = exports.GetPersonReportAcceptVersionEnum = exports.GetPersonHoursReportAcceptVersionEnum = exports.GetPersonCurrentTeamAcceptVersionEnum = exports.GetPersonCurrentContractAcceptVersionEnum = exports.GetPersonAcceptVersionEnum = exports.GetPeopleTagAcceptVersionEnum = exports.GetLeaveTimeOffAcceptVersionEnum = exports.GetHolidayGroupAcceptVersionEnum = exports.GetCurrentUserAcceptVersionEnum = exports.GetClientAcceptVersionEnum = exports.DeleteWorkstreamAcceptVersionEnum = exports.DeleteUserAcceptVersionEnum = exports.DeleteTextCustomFieldAcceptVersionEnum = exports.DeleteTeamAcceptVersionEnum = exports.DeleteSkillAcceptVersionEnum = exports.DeleteSelectCustomFieldOptionAcceptVersionEnum = exports.DeleteSelectCustomFieldAcceptVersionEnum = exports.DeleteRosteredTimeOffAcceptVersionEnum = exports.DeleteRateCardAcceptVersionEnum = exports.DeleteProjectPhaseAcceptVersionEnum = exports.DeleteProjectMilestoneAcceptVersionEnum = exports.DeleteProjectBudgetRoleAcceptVersionEnum = exports.DeleteProjectAcceptVersionEnum = exports.DeletePersonContractAcceptVersionEnum = exports.DeletePersonAcceptVersionEnum = void 0;
-exports.ListProjectActualsAcceptVersionEnum = exports.ListPlaceholdersOrderEnum = exports.ListPlaceholdersSortByEnum = exports.ListPlaceholdersAcceptVersionEnum = exports.ListPhasesAcceptVersionEnum = exports.ListPersonSkillsAcceptVersionEnum = exports.ListPersonRosteredTimeOffsAcceptVersionEnum = exports.ListPersonRequestsAcceptVersionEnum = exports.ListPersonProjectsAcceptVersionEnum = exports.ListPersonLeaveAcceptVersionEnum = exports.ListPersonHolidaysAcceptVersionEnum = exports.ListPersonContractsAcceptVersionEnum = exports.ListPersonAssignmentsAcceptVersionEnum = exports.ListPersonActualsAcceptVersionEnum = exports.ListPeopleTagsOrderEnum = exports.ListPeopleTagsSortByEnum = exports.ListPeopleTagsAcceptVersionEnum = exports.ListPeopleSkillsAcceptVersionEnum = exports.ListPeopleNotesAcceptVersionEnum = exports.ListPeopleCustomFieldsAcceptVersionEnum = exports.ListPeopleCurrentContractsAcceptVersionEnum = exports.ListPeopleOrderEnum = exports.ListPeopleSortByEnum = exports.ListPeopleAcceptVersionEnum = exports.ListOtherExpensesAcceptVersionEnum = exports.ListNotesForProjectAcceptVersionEnum = exports.ListMilestonesAcceptVersionEnum = exports.ListLeaveTimeOffsAcceptVersionEnum = exports.ListLeaveTimeOffsSortByEnum = exports.ListInvitationsOrderEnum = exports.ListInvitationsSortByEnum = exports.ListInvitationsAcceptVersionEnum = exports.ListHolidayTimeOffsAcceptVersionEnum = exports.ListHolidayTimeOffsSortByEnum = exports.ListHolidayGroupsOrderEnum = exports.ListHolidayGroupsSortByEnum = exports.ListHolidayGroupsAcceptVersionEnum = exports.ListHolidayGroupHolidaysAcceptVersionEnum = exports.ListEventsOrderByEnum = exports.ListEventsEventTypeEnum = exports.ListEventsAcceptVersionEnum = exports.ListDateCustomFieldsModelEnum = exports.ListDateCustomFieldsAcceptVersionEnum = exports.ListContractsAcceptVersionEnum = exports.ListContractsSortByEnum = exports.ListClientsAcceptVersionEnum = exports.ListClientsSortByEnum = exports.ListClientProjectsAcceptVersionEnum = exports.ListCheckboxCustomFieldsModelEnum = exports.ListCheckboxCustomFieldsAcceptVersionEnum = void 0;
-exports.RemovePlaceholderSkillAcceptVersionEnum = exports.RemovePlaceholderFromTeamAcceptVersionEnum = exports.RemovePersonSkillAcceptVersionEnum = exports.RemovePersonFromTeamAcceptVersionEnum = exports.ListWorkstreamsOrderEnum = exports.ListWorkstreamsSortByEnum = exports.ListWorkstreamsAcceptVersionEnum = exports.ListViewsAcceptVersionEnum = exports.ListUsersAcceptVersionEnum = exports.ListUserViewsAcceptVersionEnum = exports.ListTextCustomFieldsModelEnum = exports.ListTextCustomFieldsAcceptVersionEnum = exports.ListTeamsOrderEnum = exports.ListTeamsSortByEnum = exports.ListTeamsAcceptVersionEnum = exports.ListTeamPeopleAcceptVersionEnum = exports.ListSkillsAcceptVersionEnum = exports.ListSkillsSortByEnum = exports.ListSkillPeopleAcceptVersionEnum = exports.ListSelectCustomFieldsModelEnum = exports.ListSelectCustomFieldsAcceptVersionEnum = exports.ListRosteredTimeOffsAcceptVersionEnum = exports.ListRosteredTimeOffsSortByEnum = exports.ListRolesOrderEnum = exports.ListRolesSortByEnum = exports.ListRolesAcceptVersionEnum = exports.ListRateCardsOrderEnum = exports.ListRateCardsSortByEnum = exports.ListRateCardsAcceptVersionEnum = exports.ListProjectsOrderEnum = exports.ListProjectsSortByEnum = exports.ListProjectsAcceptVersionEnum = exports.ListProjectWorkstreamsForProjectAcceptVersionEnum = exports.ListProjectWorkstreamsAcceptVersionEnum = exports.ListProjectTotalsReportAcceptVersionEnum = exports.ListProjectTagsOrderEnum = exports.ListProjectTagsSortByEnum = exports.ListProjectTagsAcceptVersionEnum = exports.ListProjectRoleRatesAcceptVersionEnum = exports.ListProjectRatesAcceptVersionEnum = exports.ListProjectPhasesAcceptVersionEnum = exports.ListProjectPersonRequestsAcceptVersionEnum = exports.ListProjectPeopleAcceptVersionEnum = exports.ListProjectOtherExpensesAcceptVersionEnum = exports.ListProjectNotesAcceptVersionEnum = exports.ListProjectMilestonesAcceptVersionEnum = exports.ListProjectMembersAcceptVersionEnum = exports.ListProjectCustomFieldsAcceptVersionEnum = exports.ListProjectBudgetRolesAcceptVersionEnum = exports.ListProjectAssignmentsAcceptVersionEnum = void 0;
-exports.UpdateWorkstreamAcceptVersionEnum = exports.UpdateTextCustomFieldAcceptVersionEnum = exports.UpdateTeamAcceptVersionEnum = exports.UpdateSkillAcceptVersionEnum = exports.UpdateSelectCustomFieldOptionAcceptVersionEnum = exports.UpdateSelectCustomFieldAcceptVersionEnum = exports.UpdateRoleAcceptVersionEnum = exports.UpdateRateCardAcceptVersionEnum = exports.UpdateProjectTimesheetLockAcceptVersionEnum = exports.UpdateProjectTextCustomFieldAcceptVersionEnum = exports.UpdateProjectTagAcceptVersionEnum = exports.UpdateProjectSelectCustomFieldAcceptVersionEnum = exports.UpdateProjectRoleRateAcceptVersionEnum = exports.UpdateProjectPhaseAcceptVersionEnum = exports.UpdateProjectPersonRequestAcceptVersionEnum = exports.UpdateProjectOtherExpenseAcceptVersionEnum = exports.UpdateProjectMilestoneAcceptVersionEnum = exports.UpdateProjectDateCustomFieldAcceptVersionEnum = exports.UpdateProjectCheckboxCustomFieldAcceptVersionEnum = exports.UpdateProjectBudgetRoleAcceptVersionEnum = exports.UpdateProjectAcceptVersionEnum = exports.UpdatePersonTextCustomFieldAcceptVersionEnum = exports.UpdatePersonSkillAcceptVersionEnum = exports.UpdatePersonSelectCustomFieldAcceptVersionEnum = exports.UpdatePersonDateCustomFieldAcceptVersionEnum = exports.UpdatePersonCheckboxCustomFieldAcceptVersionEnum = exports.UpdatePersonAcceptVersionEnum = exports.UpdatePeopleTagAcceptVersionEnum = exports.UpdateDateCustomFieldAcceptVersionEnum = exports.UpdateContractAcceptVersionEnum = exports.UpdateClientAcceptVersionEnum = exports.UpdateCheckboxCustomFieldAcceptVersionEnum = exports.UpdateActualTimeEntryAcceptVersionEnum = exports.RemoveWorkstreamFromProjectAcceptVersionEnum = exports.RemoveViewFromUserAcceptVersionEnum = exports.RemoveProjectTagFromProjectAcceptVersionEnum = void 0;
+exports.CustomFieldCheckboxAppliesToEnum = exports.CustomFieldCheckboxModelEnum = exports.CustomDateFieldCollectionTypeEnum = exports.CustomCheckboxFieldCollectionTypeEnum = exports.CreateSelectCustomFieldRequestAppliesToEnum = exports.CreateSelectCustomFieldRequestModelEnum = exports.CreateRateCardRequestRateTypeEnum = exports.CreateProjectRequestAnyOfRateTypeEnum = exports.CreateProjectRequestAnyOfPricingModelEnum = exports.CreateProjectRequestAnyOfBudgetMethodEnum = exports.CreateProjectRequestRateTypeEnum = exports.CreateProjectRequestPricingModelEnum = exports.CreateProjectRequestBudgetMethodEnum = exports.CreateProjectPhaseRequestColorEnum = exports.CreatePersonRequestEmploymentTypeEnum = exports.CreatePeopleSkillsRequestInnerLevelEnum = exports.CreateInvitationRequestAllOfAnyOf1ManageOthersPermissionEnum = exports.CreateInvitationRequestAllOfAnyOf1ManageProjectsPermissionEnum = exports.CreateInvitationRequestAllOfAnyOfEditOthersPermissionEnum = exports.CreateInvitationRequestAllOfAnyOfEditProjectsPermissionEnum = exports.CreateInvitationRequestManageOthersPermissionEnum = exports.CreateInvitationRequestManageProjectsPermissionEnum = exports.CreateInvitationRequestEditOthersPermissionEnum = exports.CreateInvitationRequestEditProjectsPermissionEnum = exports.CreateInvitationRequestManagePeoplePermissionEnum = exports.CreateInvitationRequestFinancialPermissionEnum = exports.CreateInvitationRequestUserTypeEnum = exports.CreateDateCustomFieldRequestAppliesToEnum = exports.CreateDateCustomFieldRequestModelEnum = exports.CreateContractRequestEmploymentTypeEnum = exports.CreateCheckboxCustomFieldRequestAppliesToEnum = exports.CreateCheckboxCustomFieldRequestModelEnum = exports.CreateActualsBulk400ResponseStatusCodeEnum = exports.CreateActualsBulk400ResponseErrorEnum = exports.ContractInputEmploymentTypeEnum = exports.ConflictStatusCodeEnum = exports.ConflictErrorEnum = exports.CompetencyLevelEnum = exports.BadRequestStatusCodeEnum = exports.BadRequestErrorEnum = exports.AddPlaceholderSkillRequestLevelEnum = exports.AddPersonSkillRequestLevelEnum = exports.AddPeopleToSkillRequestPeopleInnerLevelEnum = exports.ActorUserTypeEnum = exports.ActorSystemTypeEnum = exports.ActorRunnSupportTypeEnum = exports.ActorIntegrationTypeEnum = exports.ActorCsvTypeEnum = exports.ActorApiTypeEnum = exports.ActorTypeEnum = void 0;
+exports.UpdatePersonContractRequestEmploymentTypeEnum = exports.UpdatePeopleSkillRequestLevelEnum = exports.UpdateContractRequestEmploymentTypeEnum = exports.UnprocessableEntityStatusCodeEnum = exports.UnprocessableEntityErrorEnum = exports.UnauthorizedStatusCodeEnum = exports.UnauthorizedMessageEnum = exports.UnauthorizedErrorEnum = exports.SortOrder = exports.RateCardRateTypeEnum = exports.ProjectReportGroupKindEnum = exports.ProjectReportBudgetMethodEnum = exports.ProjectReportPricingModelEnum = exports.ProjectBudgetMethodEnum = exports.ProjectRateTypeEnum = exports.ProjectPricingModelEnum = exports.PersonRequestStatus = exports.PersonReportGroupKindEnum = exports.PersonCustomFieldCustomFieldsInnerTypeEnum = exports.PersonCompetencyLevelEnum = exports.NotFoundStatusCodeEnum = exports.NotFoundErrorEnum = exports.ListProjectReports200ResponseFiltersPricingModelEnum = exports.ListPersonReports200ResponseFiltersContractEmploymentTypeEnum = exports.InvitationManagePeoplePermissionEnum = exports.InvitationManageProjectsPermissionEnum = exports.InvitationEditOthersPermissionEnum = exports.InvitationEditProjectsPermissionEnum = exports.InvitationFinancialPermissionEnum = exports.InvitationUserTypeEnum = exports.GetProjectTimesheetLock200ResponseStatusEnum = exports.GetProjectReport200ResponsePricingModelEnum = exports.GetPersonCurrentContract404ResponseStatusCodeEnum = exports.GetPersonCurrentContract404ResponseErrorEnum = exports.GetCurrentUser200ResponseAccountTypeEnum = exports.EventTimeOffDeletedTypeEnum = exports.EventProjectDeletedTypeEnum = exports.EventPersonDeletedTypeEnum = exports.EventContractDeletedTypeEnum = exports.EventAssignmentDeletedTypeEnum = exports.EventActualDeletedTypeEnum = exports.EventTypeEnum = exports.CustomTextFieldCollectionTypeEnum = exports.CustomSelectFieldCollectionTypeEnum = exports.CustomFieldTextAppliesToEnum = exports.CustomFieldTextModelEnum = exports.CustomFieldSelectAppliesToEnum = exports.CustomFieldSelectModelEnum = exports.CustomFieldDateAppliesToEnum = exports.CustomFieldDateModelEnum = void 0;
+exports.CreateProjectBudgetRoleAcceptVersionEnum = exports.CreateProjectAcceptVersionEnum = exports.CreatePlaceholderAcceptVersionEnum = exports.CreatePersonContractAcceptVersionEnum = exports.CreatePersonAcceptVersionEnum = exports.CreatePeopleTagAcceptVersionEnum = exports.CreatePeopleSkillsAcceptVersionEnum = exports.CreateNoteForProjectAcceptVersionEnum = exports.CreateLeaveTimeOffsBulkAcceptVersionEnum = exports.CreateLeaveTimeOffAcceptVersionEnum = exports.CreateInvitationAcceptVersionEnum = exports.CreateDateCustomFieldAcceptVersionEnum = exports.CreateContractAcceptVersionEnum = exports.CreateClientsBulkAcceptVersionEnum = exports.CreateClientAcceptVersionEnum = exports.CreateCheckboxCustomFieldAcceptVersionEnum = exports.CreateAssignmentAcceptVersionEnum = exports.CreateActualsBulkAcceptVersionEnum = exports.CreateActualAcceptVersionEnum = exports.ConvertLegacyIdAcceptVersionEnum = exports.ConvertLegacyIdModelEnum = exports.AllocateViewToUserAcceptVersionEnum = exports.AddWorkstreamToProjectAcceptVersionEnum = exports.AddProjectTagToProjectAcceptVersionEnum = exports.AddPlaceholderToTeamAcceptVersionEnum = exports.AddPlaceholderSkillAcceptVersionEnum = exports.AddPersonToTeamAcceptVersionEnum = exports.AddPersonToProjectAcceptVersionEnum = exports.AddPersonSkillAcceptVersionEnum = exports.AddPeopleToSkillAcceptVersionEnum = exports.DefaultApi = exports.DefaultApiFactory = exports.DefaultApiFp = exports.DefaultApiAxiosParamCreator = exports.UserPermissionsManagePeopleEnum = exports.UserPermissionsEditOthersEnum = exports.UserPermissionsManageProjectsEnum = exports.UserPermissionsEditProjectsEnum = exports.UserPermissionsFinancialEnum = exports.UserPermissionsUserTypeEnum = exports.UserPermissionsTypeEnum = exports.UpdateRateCardRequestRateTypeEnum = exports.UpdateProjectTimesheetLockRequestAnyOf1StatusEnum = exports.UpdateProjectTimesheetLockRequestAnyOfStatusEnum = exports.UpdateProjectTimesheetLockRequestStatusEnum = exports.UpdateProjectRequestRateTypeEnum = exports.UpdateProjectRequestPricingModelEnum = exports.UpdateProjectRequestBudgetMethodEnum = exports.UpdateProjectPhaseRequestColorEnum = exports.UpdatePersonSkillRequestLevelEnum = void 0;
+exports.GetPersonAcceptVersionEnum = exports.GetPeopleTagAcceptVersionEnum = exports.GetLeaveTimeOffAcceptVersionEnum = exports.GetHolidayGroupAcceptVersionEnum = exports.GetCurrentUserAcceptVersionEnum = exports.GetClientAcceptVersionEnum = exports.DeleteWorkstreamAcceptVersionEnum = exports.DeleteUserAcceptVersionEnum = exports.DeleteTextCustomFieldAcceptVersionEnum = exports.DeleteTeamAcceptVersionEnum = exports.DeleteSkillAcceptVersionEnum = exports.DeleteSelectCustomFieldOptionAcceptVersionEnum = exports.DeleteSelectCustomFieldAcceptVersionEnum = exports.DeleteRosteredTimeOffAcceptVersionEnum = exports.DeleteRateCardAcceptVersionEnum = exports.DeleteProjectRateAcceptVersionEnum = exports.DeleteProjectPhaseBudgetRolesBulkAcceptVersionEnum = exports.DeleteProjectPhaseBudgetRoleAcceptVersionEnum = exports.DeleteProjectPhaseAcceptVersionEnum = exports.DeleteProjectOtherExpenseAcceptVersionEnum = exports.DeleteProjectMilestoneAcceptVersionEnum = exports.DeleteProjectBudgetRoleAcceptVersionEnum = exports.DeleteProjectAcceptVersionEnum = exports.DeletePersonContractAcceptVersionEnum = exports.DeletePersonAcceptVersionEnum = exports.DeletePeopleTagAcceptVersionEnum = exports.DeletePeopleSkillAcceptVersionEnum = exports.DeleteLeaveTimeOffsBulkAcceptVersionEnum = exports.DeleteLeaveTimeOffAcceptVersionEnum = exports.DeleteInvitationAcceptVersionEnum = exports.DeleteDateCustomFieldAcceptVersionEnum = exports.DeleteContractAcceptVersionEnum = exports.DeleteCheckboxCustomFieldAcceptVersionEnum = exports.DeleteAssignmentAcceptVersionEnum = exports.DeleteActualAcceptVersionEnum = exports.CreateWorkstreamAcceptVersionEnum = exports.CreateTextCustomFieldAcceptVersionEnum = exports.CreateTeamAcceptVersionEnum = exports.CreateSkillAcceptVersionEnum = exports.CreateSelectCustomFieldOptionAcceptVersionEnum = exports.CreateSelectCustomFieldAcceptVersionEnum = exports.CreateRoleAcceptVersionEnum = exports.CreateRateCardAcceptVersionEnum = exports.CreateProjectTagAcceptVersionEnum = exports.CreateProjectRateAcceptVersionEnum = exports.CreateProjectPhaseBudgetRoleAcceptVersionEnum = exports.CreateProjectPhaseAcceptVersionEnum = exports.CreateProjectPersonRequestAcceptVersionEnum = exports.CreateProjectOtherExpenseAcceptVersionEnum = exports.CreateProjectMilestoneAcceptVersionEnum = void 0;
+exports.ListInvitationsSortByEnum = exports.ListInvitationsAcceptVersionEnum = exports.ListHolidayTimeOffsAcceptVersionEnum = exports.ListHolidayTimeOffsSortByEnum = exports.ListHolidayGroupsOrderEnum = exports.ListHolidayGroupsSortByEnum = exports.ListHolidayGroupsAcceptVersionEnum = exports.ListHolidayGroupHolidaysAcceptVersionEnum = exports.ListEventsOrderByEnum = exports.ListEventsEventTypeEnum = exports.ListEventsAcceptVersionEnum = exports.ListDateCustomFieldsModelEnum = exports.ListDateCustomFieldsAcceptVersionEnum = exports.ListContractsAcceptVersionEnum = exports.ListContractsSortByEnum = exports.ListClientsAcceptVersionEnum = exports.ListClientsSortByEnum = exports.ListClientProjectsAcceptVersionEnum = exports.ListCheckboxCustomFieldsModelEnum = exports.ListCheckboxCustomFieldsAcceptVersionEnum = exports.ListBudgetRolesAcceptVersionEnum = exports.ListAssignmentsOrderEnum = exports.ListAssignmentsSortByEnum = exports.ListAssignmentsAcceptVersionEnum = exports.ListActualsOrderEnum = exports.ListActualsSortByEnum = exports.ListActualsAcceptVersionEnum = exports.GetWorkstreamAcceptVersionEnum = exports.GetUserAcceptVersionEnum = exports.GetTeamAcceptVersionEnum = exports.GetSkillAcceptVersionEnum = exports.GetRoleAcceptVersionEnum = exports.GetRateCardAcceptVersionEnum = exports.GetProjectWorkstreamAcceptVersionEnum = exports.GetProjectTotalsReportAcceptVersionEnum = exports.GetProjectTimesheetLockAcceptVersionEnum = exports.GetProjectTagAcceptVersionEnum = exports.GetProjectReportPeriodTypeEnum = exports.GetProjectReportAcceptVersionEnum = exports.GetProjectPhaseBudgetRoleAcceptVersionEnum = exports.GetProjectPhaseAcceptVersionEnum = exports.GetProjectPersonRequestAcceptVersionEnum = exports.GetProjectHoursReportAcceptVersionEnum = exports.GetProjectBudgetRoleAcceptVersionEnum = exports.GetProjectAcceptVersionEnum = exports.GetPersonReportPeriodTypeEnum = exports.GetPersonReportAcceptVersionEnum = exports.GetPersonHoursReportAcceptVersionEnum = exports.GetPersonCurrentTeamAcceptVersionEnum = exports.GetPersonCurrentContractAcceptVersionEnum = void 0;
+exports.ListProjectReportsPeriodTypeEnum = exports.ListProjectReportsAcceptVersionEnum = exports.ListProjectRatesAcceptVersionEnum = exports.ListProjectPhasesAcceptVersionEnum = exports.ListProjectPhaseBudgetRolesAcceptVersionEnum = exports.ListProjectPersonRequestsAcceptVersionEnum = exports.ListProjectPeopleAcceptVersionEnum = exports.ListProjectOtherExpensesAcceptVersionEnum = exports.ListProjectNotesAcceptVersionEnum = exports.ListProjectMilestonesAcceptVersionEnum = exports.ListProjectMembersAcceptVersionEnum = exports.ListProjectCustomFieldsAcceptVersionEnum = exports.ListProjectBudgetRolesAcceptVersionEnum = exports.ListProjectAssignmentsAcceptVersionEnum = exports.ListProjectActualsAcceptVersionEnum = exports.ListPlaceholdersOrderEnum = exports.ListPlaceholdersSortByEnum = exports.ListPlaceholdersAcceptVersionEnum = exports.ListPhasesAcceptVersionEnum = exports.ListPhaseBudgetRolesAcceptVersionEnum = exports.ListPersonSkillsAcceptVersionEnum = exports.ListPersonRosteredTimeOffsAcceptVersionEnum = exports.ListPersonRequestsAcceptVersionEnum = exports.ListPersonReportsContractEmploymentTypeEnum = exports.ListPersonReportsFieldsEnum = exports.ListPersonReportsGroupByEnum = exports.ListPersonReportsPeriodTypeEnum = exports.ListPersonReportsAcceptVersionEnum = exports.ListPersonProjectsAcceptVersionEnum = exports.ListPersonLeaveAcceptVersionEnum = exports.ListPersonHolidaysAcceptVersionEnum = exports.ListPersonContractsAcceptVersionEnum = exports.ListPersonAssignmentsAcceptVersionEnum = exports.ListPersonActualsAcceptVersionEnum = exports.ListPeopleTagsOrderEnum = exports.ListPeopleTagsSortByEnum = exports.ListPeopleTagsAcceptVersionEnum = exports.ListPeopleSkillsAcceptVersionEnum = exports.ListPeopleNotesAcceptVersionEnum = exports.ListPeopleCustomFieldsAcceptVersionEnum = exports.ListPeopleCurrentContractsAcceptVersionEnum = exports.ListPeopleOrderEnum = exports.ListPeopleSortByEnum = exports.ListPeopleAcceptVersionEnum = exports.ListOtherExpensesAcceptVersionEnum = exports.ListNotesForProjectAcceptVersionEnum = exports.ListMilestonesAcceptVersionEnum = exports.ListLeaveTimeOffsAcceptVersionEnum = exports.ListLeaveTimeOffsSortByEnum = exports.ListInvitationsOrderEnum = void 0;
+exports.UpdateClientAcceptVersionEnum = exports.UpdateCheckboxCustomFieldAcceptVersionEnum = exports.UpdateActualTimeEntryAcceptVersionEnum = exports.RescheduleProjectPhaseAcceptVersionEnum = exports.RemoveWorkstreamFromProjectAcceptVersionEnum = exports.RemoveViewFromUserAcceptVersionEnum = exports.RemoveProjectTagFromProjectAcceptVersionEnum = exports.RemovePlaceholderSkillAcceptVersionEnum = exports.RemovePlaceholderFromTeamAcceptVersionEnum = exports.RemovePersonSkillAcceptVersionEnum = exports.RemovePersonFromTeamAcceptVersionEnum = exports.ListWorkstreamsOrderEnum = exports.ListWorkstreamsSortByEnum = exports.ListWorkstreamsAcceptVersionEnum = exports.ListViewsAcceptVersionEnum = exports.ListUsersOrderEnum = exports.ListUsersAcceptVersionEnum = exports.ListUserViewsAcceptVersionEnum = exports.ListTextCustomFieldsModelEnum = exports.ListTextCustomFieldsAcceptVersionEnum = exports.ListTeamsOrderEnum = exports.ListTeamsSortByEnum = exports.ListTeamsAcceptVersionEnum = exports.ListTeamPeopleAcceptVersionEnum = exports.ListSkillsAcceptVersionEnum = exports.ListSkillsSortByEnum = exports.ListSkillPeopleAcceptVersionEnum = exports.ListSelectCustomFieldsModelEnum = exports.ListSelectCustomFieldsAcceptVersionEnum = exports.ListRosteredTimeOffsAcceptVersionEnum = exports.ListRosteredTimeOffsSortByEnum = exports.ListRolesOrderEnum = exports.ListRolesSortByEnum = exports.ListRolesAcceptVersionEnum = exports.ListRateCardsOrderEnum = exports.ListRateCardsSortByEnum = exports.ListRateCardsAcceptVersionEnum = exports.ListProjectsOrderEnum = exports.ListProjectsSortByEnum = exports.ListProjectsAcceptVersionEnum = exports.ListProjectWorkstreamsForProjectAcceptVersionEnum = exports.ListProjectWorkstreamsAcceptVersionEnum = exports.ListProjectTotalsReportAcceptVersionEnum = exports.ListProjectTagsOrderEnum = exports.ListProjectTagsSortByEnum = exports.ListProjectTagsAcceptVersionEnum = exports.ListProjectRoleRatesAcceptVersionEnum = exports.ListProjectReportsPricingModelEnum = exports.ListProjectReportsFieldsEnum = exports.ListProjectReportsGroupByEnum = void 0;
+exports.UpsertProjectPhaseBudgetRolesBulkAcceptVersionEnum = exports.UpdateWorkstreamAcceptVersionEnum = exports.UpdateUserAcceptVersionEnum = exports.UpdateTextCustomFieldAcceptVersionEnum = exports.UpdateTeamAcceptVersionEnum = exports.UpdateSkillAcceptVersionEnum = exports.UpdateSelectCustomFieldOptionAcceptVersionEnum = exports.UpdateSelectCustomFieldAcceptVersionEnum = exports.UpdateRoleAcceptVersionEnum = exports.UpdateRateCardAcceptVersionEnum = exports.UpdateProjectTimesheetLockAcceptVersionEnum = exports.UpdateProjectTextCustomFieldAcceptVersionEnum = exports.UpdateProjectTagAcceptVersionEnum = exports.UpdateProjectSelectCustomFieldAcceptVersionEnum = exports.UpdateProjectRoleRateAcceptVersionEnum = exports.UpdateProjectPhaseBudgetRoleAcceptVersionEnum = exports.UpdateProjectPhaseAcceptVersionEnum = exports.UpdateProjectPersonRequestAcceptVersionEnum = exports.UpdateProjectOtherExpenseAcceptVersionEnum = exports.UpdateProjectMilestoneAcceptVersionEnum = exports.UpdateProjectDateCustomFieldAcceptVersionEnum = exports.UpdateProjectCheckboxCustomFieldAcceptVersionEnum = exports.UpdateProjectBudgetRoleAcceptVersionEnum = exports.UpdateProjectAcceptVersionEnum = exports.UpdatePersonTextCustomFieldAcceptVersionEnum = exports.UpdatePersonSkillAcceptVersionEnum = exports.UpdatePersonSelectCustomFieldAcceptVersionEnum = exports.UpdatePersonDateCustomFieldAcceptVersionEnum = exports.UpdatePersonContractAcceptVersionEnum = exports.UpdatePersonCheckboxCustomFieldAcceptVersionEnum = exports.UpdatePersonAcceptVersionEnum = exports.UpdatePeopleTagAcceptVersionEnum = exports.UpdatePeopleSkillAcceptVersionEnum = exports.UpdateDateCustomFieldAcceptVersionEnum = exports.UpdateContractAcceptVersionEnum = void 0;
 const axios_1 = __importDefault(require("axios"));
 // Some imports not used depending on template conditions
 // @ts-ignore
@@ -105,9 +106,23 @@ exports.CreateCheckboxCustomFieldRequestModelEnum = {
     Person: 'PERSON',
     Project: 'PROJECT',
 };
+exports.CreateCheckboxCustomFieldRequestAppliesToEnum = {
+    PeopleOnly: 'PEOPLE_ONLY',
+    PlaceholdersOnly: 'PLACEHOLDERS_ONLY',
+    PeopleAndPlaceholders: 'PEOPLE_AND_PLACEHOLDERS',
+};
+exports.CreateContractRequestEmploymentTypeEnum = {
+    Employee: 'employee',
+    Contractor: 'contractor',
+};
 exports.CreateDateCustomFieldRequestModelEnum = {
     Person: 'PERSON',
     Project: 'PROJECT',
+};
+exports.CreateDateCustomFieldRequestAppliesToEnum = {
+    PeopleOnly: 'PEOPLE_ONLY',
+    PlaceholdersOnly: 'PLACEHOLDERS_ONLY',
+    PeopleAndPlaceholders: 'PEOPLE_AND_PLACEHOLDERS',
 };
 exports.CreateInvitationRequestUserTypeEnum = {
     Admin: 'admin',
@@ -121,6 +136,11 @@ exports.CreateInvitationRequestUserTypeEnum = {
 exports.CreateInvitationRequestFinancialPermissionEnum = {
     All: 'all',
     NoSalaries: 'no_salaries',
+    Restricted: 'restricted',
+    None: 'none',
+};
+exports.CreateInvitationRequestManagePeoplePermissionEnum = {
+    All: 'all',
     Restricted: 'restricted',
     None: 'none',
 };
@@ -164,14 +184,15 @@ exports.CreateInvitationRequestAllOfAnyOf1ManageOthersPermissionEnum = {
     All: 'all',
     None: 'none',
 };
+exports.CreatePeopleSkillsRequestInnerLevelEnum = {
+    NUMBER_1: 1,
+    NUMBER_2: 2,
+    NUMBER_3: 3,
+    NUMBER_4: 4,
+};
 exports.CreatePersonRequestEmploymentTypeEnum = {
     Employee: 'employee',
     Contractor: 'contractor',
-};
-exports.CreateProjectPersonRequestRequestStatusEnum = {
-    NeedToHire: 'NEED_TO_HIRE',
-    Requested: 'REQUESTED',
-    Pending: 'PENDING',
 };
 exports.CreateProjectPhaseRequestColorEnum = {
     _67D0D5: '#67D0D5',
@@ -187,6 +208,11 @@ exports.CreateProjectPhaseRequestColorEnum = {
     _6899F1: '#6899F1',
     Ddae9F: '#DDAE9F',
 };
+exports.CreateProjectRequestBudgetMethodEnum = {
+    Role: 'ROLE',
+    Phase: 'PHASE',
+    PhaseAndRole: 'PHASE_AND_ROLE',
+};
 exports.CreateProjectRequestPricingModelEnum = {
     Fp: 'fp',
     Tm: 'tm',
@@ -195,6 +221,11 @@ exports.CreateProjectRequestPricingModelEnum = {
 exports.CreateProjectRequestRateTypeEnum = {
     Hours: 'hours',
     Days: 'days',
+};
+exports.CreateProjectRequestAnyOfBudgetMethodEnum = {
+    Role: 'ROLE',
+    Phase: 'PHASE',
+    PhaseAndRole: 'PHASE_AND_ROLE',
 };
 exports.CreateProjectRequestAnyOfPricingModelEnum = {
     Fp: 'fp',
@@ -213,6 +244,11 @@ exports.CreateSelectCustomFieldRequestModelEnum = {
     Person: 'PERSON',
     Project: 'PROJECT',
 };
+exports.CreateSelectCustomFieldRequestAppliesToEnum = {
+    PeopleOnly: 'PEOPLE_ONLY',
+    PlaceholdersOnly: 'PLACEHOLDERS_ONLY',
+    PeopleAndPlaceholders: 'PEOPLE_AND_PLACEHOLDERS',
+};
 exports.CustomCheckboxFieldCollectionTypeEnum = {
     Checkbox: 'checkbox',
 };
@@ -223,17 +259,37 @@ exports.CustomFieldCheckboxModelEnum = {
     Person: 'PERSON',
     Project: 'PROJECT',
 };
+exports.CustomFieldCheckboxAppliesToEnum = {
+    PeopleOnly: 'PEOPLE_ONLY',
+    PlaceholdersOnly: 'PLACEHOLDERS_ONLY',
+    PeopleAndPlaceholders: 'PEOPLE_AND_PLACEHOLDERS',
+};
 exports.CustomFieldDateModelEnum = {
     Person: 'PERSON',
     Project: 'PROJECT',
+};
+exports.CustomFieldDateAppliesToEnum = {
+    PeopleOnly: 'PEOPLE_ONLY',
+    PlaceholdersOnly: 'PLACEHOLDERS_ONLY',
+    PeopleAndPlaceholders: 'PEOPLE_AND_PLACEHOLDERS',
 };
 exports.CustomFieldSelectModelEnum = {
     Person: 'PERSON',
     Project: 'PROJECT',
 };
+exports.CustomFieldSelectAppliesToEnum = {
+    PeopleOnly: 'PEOPLE_ONLY',
+    PlaceholdersOnly: 'PLACEHOLDERS_ONLY',
+    PeopleAndPlaceholders: 'PEOPLE_AND_PLACEHOLDERS',
+};
 exports.CustomFieldTextModelEnum = {
     Person: 'PERSON',
     Project: 'PROJECT',
+};
+exports.CustomFieldTextAppliesToEnum = {
+    PeopleOnly: 'PEOPLE_ONLY',
+    PlaceholdersOnly: 'PLACEHOLDERS_ONLY',
+    PeopleAndPlaceholders: 'PEOPLE_AND_PLACEHOLDERS',
 };
 exports.CustomSelectFieldCollectionTypeEnum = {
     Select: 'select',
@@ -266,6 +322,10 @@ exports.EventProjectDeletedTypeEnum = {
 };
 exports.EventTimeOffDeletedTypeEnum = {
     TimeOffDeleted: 'time_off_deleted',
+};
+exports.GetCurrentUser200ResponseAccountTypeEnum = {
+    Live: 'live',
+    Test: 'test',
 };
 exports.GetPersonCurrentContract404ResponseErrorEnum = {
     NotFound: 'Not Found',
@@ -318,6 +378,16 @@ exports.InvitationManagePeoplePermissionEnum = {
     Restricted: 'restricted',
     None: 'none',
 };
+exports.ListPersonReports200ResponseFiltersContractEmploymentTypeEnum = {
+    Employee: 'employee',
+    Contractor: 'contractor',
+    Placeholder: 'placeholder',
+};
+exports.ListProjectReports200ResponseFiltersPricingModelEnum = {
+    Fp: 'fp',
+    Tm: 'tm',
+    Nb: 'nb',
+};
 exports.NotFoundErrorEnum = {
     NotFound: 'Not Found',
 };
@@ -336,7 +406,14 @@ exports.PersonCustomFieldCustomFieldsInnerTypeEnum = {
     Checkbox: 'checkbox',
     Select: 'select',
 };
-exports.PersonRequestStatusEnum = {
+exports.PersonReportGroupKindEnum = {
+    Project: 'project',
+    NoProject: 'noProject',
+};
+/**
+ * Where a placeholder\'s person request has got to: REQUESTED (request raised), PENDING (request responded to) or NEED_TO_HIRE (hire proposed).
+ */
+exports.PersonRequestStatus = {
     NeedToHire: 'NEED_TO_HIRE',
     Requested: 'REQUESTED',
     Pending: 'PENDING',
@@ -349,6 +426,25 @@ exports.ProjectPricingModelEnum = {
 exports.ProjectRateTypeEnum = {
     Hours: 'hours',
     Days: 'days',
+};
+exports.ProjectBudgetMethodEnum = {
+    Role: 'ROLE',
+    Phase: 'PHASE',
+    PhaseAndRole: 'PHASE_AND_ROLE',
+};
+exports.ProjectReportPricingModelEnum = {
+    Fp: 'fp',
+    Tm: 'tm',
+    Nb: 'nb',
+};
+exports.ProjectReportBudgetMethodEnum = {
+    Role: 'ROLE',
+    Phase: 'PHASE',
+    PhaseAndRole: 'PHASE_AND_ROLE',
+};
+exports.ProjectReportGroupKindEnum = {
+    Person: 'person',
+    OtherExpenses: 'otherExpenses',
 };
 exports.RateCardRateTypeEnum = {
     Hours: 'hours',
@@ -380,21 +476,21 @@ exports.UpdateContractRequestEmploymentTypeEnum = {
     Employee: 'employee',
     Contractor: 'contractor',
 };
-exports.UpdatePersonSkillRequestLevelEnum = {
+exports.UpdatePeopleSkillRequestLevelEnum = {
     NUMBER_1: 1,
     NUMBER_2: 2,
     NUMBER_3: 3,
     NUMBER_4: 4,
 };
-exports.UpdateProjectPersonRequest200ResponseStatusEnum = {
-    NeedToHire: 'NEED_TO_HIRE',
-    Requested: 'REQUESTED',
-    Pending: 'PENDING',
+exports.UpdatePersonContractRequestEmploymentTypeEnum = {
+    Employee: 'employee',
+    Contractor: 'contractor',
 };
-exports.UpdateProjectPersonRequestRequestStatusEnum = {
-    NeedToHire: 'NEED_TO_HIRE',
-    Requested: 'REQUESTED',
-    Pending: 'PENDING',
+exports.UpdatePersonSkillRequestLevelEnum = {
+    NUMBER_1: 1,
+    NUMBER_2: 2,
+    NUMBER_3: 3,
+    NUMBER_4: 4,
 };
 exports.UpdateProjectPhaseRequestColorEnum = {
     _67D0D5: '#67D0D5',
@@ -409,6 +505,11 @@ exports.UpdateProjectPhaseRequestColorEnum = {
     E8C681: '#E8C681',
     _6899F1: '#6899F1',
     Ddae9F: '#DDAE9F',
+};
+exports.UpdateProjectRequestBudgetMethodEnum = {
+    Role: 'ROLE',
+    Phase: 'PHASE',
+    PhaseAndRole: 'PHASE_AND_ROLE',
 };
 exports.UpdateProjectRequestPricingModelEnum = {
     Fp: 'fp',
@@ -433,12 +534,16 @@ exports.UpdateRateCardRequestRateTypeEnum = {
     Days: 'days',
 };
 exports.UserPermissionsTypeEnum = {
-    Superuser: 'superuser',
     Admin: 'admin',
     Editor: 'editor',
     ViewerAll: 'viewer_all',
     ViewerBasic: 'viewer_basic',
     TimesheetOnly: 'timesheet_only',
+};
+exports.UserPermissionsUserTypeEnum = {
+    Admin: 'admin',
+    Manager: 'manager',
+    Contributor: 'contributor',
 };
 exports.UserPermissionsFinancialEnum = {
     All: 'all',
@@ -910,8 +1015,8 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * Minutes values represent the total time for a day and overwrite any previous actual on the same day (for the same project/person/role/workstream). [Learn more](https://developer.runn.io/docs/actuals-notes).
-         * @summary Create or update an actual
+         * Actuals are matched on date, project, person, role, and workstream. Minutes values represent the total time for the day and overwrite any previous actual with the same `date`, `projectId`, `personId`, `roleId`, and `workstreamId`. When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
+         * @summary Create or overwrite an actual
          * @param {CreateActualAcceptVersionEnum} acceptVersion
          * @param {ActualInput} actualInput
          * @param {*} [options] Override http request option.
@@ -950,8 +1055,8 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * Create or update up to 100 \'actuals\' in a single API call. [Learn more](https://developer.runn.io/docs/actuals-notes).
-         * @summary Create or update actuals in bulk
+         * Create or overwrite up to 100 \'actuals\' in a single API call. Each actual is matched on date, project, person, role, and workstream, and its minutes overwrite any previous actual for that combination. [Learn more](https://developer.runn.io/docs/actuals-notes).
+         * @summary Create or overwrite actuals in bulk
          * @param {CreateActualsBulkAcceptVersionEnum} acceptVersion
          * @param {CreateActualsBulkRequest} createActualsBulkRequest
          * @param {*} [options] Override http request option.
@@ -990,7 +1095,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * Creates a new assignment and returns a list of assignments. If the specified time period of the assignment overlaps with scheduled leave, the assignment is split into multiple segments. Each segment is returned as a separate assignment in the response.
+         * Creates a new assignment covering every working day between `startDate` and `endDate`, and returns it in an array. The same `minutesPerDay` applies to each of those days, and is never derived from the person\'s contract. For people, `minutesPerDay` must be between 0 and 1440; placeholders can go up to 99999999. [Learn more](https://developer.runn.io/docs/assignments).
          * @summary Create an assignment
          * @param {CreateAssignmentAcceptVersionEnum} acceptVersion
          * @param {CreateAssignmentRequest} createAssignmentRequest
@@ -1151,6 +1256,46 @@ const DefaultApiAxiosParamCreator = function (configuration) {
         },
         /**
          *
+         * @summary Add a new contract to a person
+         * @param {CreateContractAcceptVersionEnum} acceptVersion
+         * @param {CreateContractRequest} createContractRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        createContract: async (acceptVersion, createContractRequest, options = {}) => {
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('createContract', 'acceptVersion', acceptVersion);
+            // verify required parameter 'createContractRequest' is not null or undefined
+            (0, common_1.assertParamExists)('createContract', 'createContractRequest', createContractRequest);
+            const localVarPath = `/contracts/`;
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'POST' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createContractRequest, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         *
          * @summary Create a date custom field
          * @param {CreateDateCustomFieldAcceptVersionEnum} acceptVersion
          * @param {CreateDateCustomFieldRequest} createDateCustomFieldRequest
@@ -1184,46 +1329,6 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createDateCustomFieldRequest, localVarRequestOptions, configuration);
-            return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
-                options: localVarRequestOptions,
-            };
-        },
-        /**
-         *
-         * @summary Create a holiday time off
-         * @param {CreateHolidayTimeOffAcceptVersionEnum} acceptVersion
-         * @param {TimeOffHolidayInput} timeOffHolidayInput
-         * @param {*} [options] Override http request option.
-         * @throws {RequiredError}
-         */
-        createHolidayTimeOff: async (acceptVersion, timeOffHolidayInput, options = {}) => {
-            // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createHolidayTimeOff', 'acceptVersion', acceptVersion);
-            // verify required parameter 'timeOffHolidayInput' is not null or undefined
-            (0, common_1.assertParamExists)('createHolidayTimeOff', 'timeOffHolidayInput', timeOffHolidayInput);
-            const localVarPath = `/time-offs/holidays/`;
-            // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
-            let baseOptions;
-            if (configuration) {
-                baseOptions = configuration.baseOptions;
-            }
-            const localVarRequestOptions = Object.assign(Object.assign({ method: 'POST' }, baseOptions), options);
-            const localVarHeaderParameter = {};
-            const localVarQueryParameter = {};
-            // authentication bearerAuth required
-            // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
-            localVarHeaderParameter['Content-Type'] = 'application/json';
-            localVarHeaderParameter['Accept'] = 'application/json';
-            if (acceptVersion != null) {
-                localVarHeaderParameter['accept-version'] = String(acceptVersion);
-            }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
-            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
-            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(timeOffHolidayInput, localVarRequestOptions, configuration);
             return {
                 url: (0, common_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
@@ -1394,6 +1499,46 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
+         * Adds every skill in the list or none: if one entry names a person or skill that doesn\'t exist, or a skill the person already has, nothing is added and the error names the entries. Use it for one person and one skill, or to give several people a skill in one request.
+         * @summary Add skills to people or placeholders
+         * @param {CreatePeopleSkillsAcceptVersionEnum} acceptVersion
+         * @param {Array<CreatePeopleSkillsRequestInner>} createPeopleSkillsRequestInner
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        createPeopleSkills: async (acceptVersion, createPeopleSkillsRequestInner, options = {}) => {
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('createPeopleSkills', 'acceptVersion', acceptVersion);
+            // verify required parameter 'createPeopleSkillsRequestInner' is not null or undefined
+            (0, common_1.assertParamExists)('createPeopleSkills', 'createPeopleSkillsRequestInner', createPeopleSkillsRequestInner);
+            const localVarPath = `/people/skills/`;
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'POST' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createPeopleSkillsRequestInner, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
          *
          * @summary Create a people tag
          * @param {CreatePeopleTagAcceptVersionEnum} acceptVersion
@@ -1518,7 +1663,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * Also creates a contract that defaults to the role cost. Please note that placeholders with no project or assignments will be deleted within 24 hours.
+         * Also creates a contract that defaults to the role cost. Please note that placeholders that are not assigned to a project will be deleted within 24 hours.
          * @summary Create a placeholder
          * @param {CreatePlaceholderAcceptVersionEnum} acceptVersion
          * @param {CreatePlaceholderRequest} createPlaceholderRequest
@@ -1812,6 +1957,94 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createProjectPhaseRequest, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * Budget minutes, or an amount, for a role on a phase of a project, or on its \'No Phase\' budget with a null phaseId. A second budget for the same phase and role is a conflict: update it instead. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Create a phase budget role
+         * @param {number} projectId
+         * @param {CreateProjectPhaseBudgetRoleAcceptVersionEnum} acceptVersion
+         * @param {CreateProjectPhaseBudgetRoleRequest} createProjectPhaseBudgetRoleRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        createProjectPhaseBudgetRole: async (projectId, acceptVersion, createProjectPhaseBudgetRoleRequest, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('createProjectPhaseBudgetRole', 'projectId', projectId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('createProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
+            // verify required parameter 'createProjectPhaseBudgetRoleRequest' is not null or undefined
+            (0, common_1.assertParamExists)('createProjectPhaseBudgetRole', 'createProjectPhaseBudgetRoleRequest', createProjectPhaseBudgetRoleRequest);
+            const localVarPath = `/projects/{projectId}/phase-budget-roles/`
+                .replace('{projectId}', encodeURIComponent(String(projectId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'POST' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createProjectPhaseBudgetRoleRequest, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * Set a role\'s rate on the project, overriding the rate card. 409 if it has one. A role not yet on the project is added to it, with no hours, so the app lists the rate.
+         * @summary Create a rate for a role on a project
+         * @param {number} projectId
+         * @param {CreateProjectRateAcceptVersionEnum} acceptVersion
+         * @param {CreateProjectRateRequest} createProjectRateRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        createProjectRate: async (projectId, acceptVersion, createProjectRateRequest, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('createProjectRate', 'projectId', projectId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('createProjectRate', 'acceptVersion', acceptVersion);
+            // verify required parameter 'createProjectRateRequest' is not null or undefined
+            (0, common_1.assertParamExists)('createProjectRate', 'createProjectRateRequest', createProjectRateRequest);
+            const localVarPath = `/projects/{projectId}/project-rates/`
+                .replace('{projectId}', encodeURIComponent(String(projectId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'POST' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createProjectRateRequest, localVarRequestOptions, configuration);
             return {
                 url: (0, common_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
@@ -2300,19 +2533,19 @@ const DefaultApiAxiosParamCreator = function (configuration) {
         },
         /**
          *
-         * @summary Delete a date custom field
-         * @param {number} dateFieldId
-         * @param {DeleteDateCustomFieldAcceptVersionEnum} acceptVersion
+         * @summary Delete a contract
+         * @param {number} contractId
+         * @param {DeleteContractAcceptVersionEnum} acceptVersion
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        deleteDateCustomField: async (dateFieldId, acceptVersion, options = {}) => {
-            // verify required parameter 'dateFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteDateCustomField', 'dateFieldId', dateFieldId);
+        deleteContract: async (contractId, acceptVersion, options = {}) => {
+            // verify required parameter 'contractId' is not null or undefined
+            (0, common_1.assertParamExists)('deleteContract', 'contractId', contractId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteDateCustomField', 'acceptVersion', acceptVersion);
-            const localVarPath = `/custom-fields/date/{dateFieldId}`
-                .replace('{dateFieldId}', encodeURIComponent(String(dateFieldId)));
+            (0, common_1.assertParamExists)('deleteContract', 'acceptVersion', acceptVersion);
+            const localVarPath = `/contracts/{contractId}`
+                .replace('{contractId}', encodeURIComponent(String(contractId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
             const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
             let baseOptions;
@@ -2339,19 +2572,19 @@ const DefaultApiAxiosParamCreator = function (configuration) {
         },
         /**
          *
-         * @summary Delete a holiday time off
-         * @param {number} timeOffId The unique identifier for the time-off.
-         * @param {DeleteHolidayTimeOffAcceptVersionEnum} acceptVersion
+         * @summary Delete a date custom field
+         * @param {number} dateFieldId
+         * @param {DeleteDateCustomFieldAcceptVersionEnum} acceptVersion
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        deleteHolidayTimeOff: async (timeOffId, acceptVersion, options = {}) => {
-            // verify required parameter 'timeOffId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteHolidayTimeOff', 'timeOffId', timeOffId);
+        deleteDateCustomField: async (dateFieldId, acceptVersion, options = {}) => {
+            // verify required parameter 'dateFieldId' is not null or undefined
+            (0, common_1.assertParamExists)('deleteDateCustomField', 'dateFieldId', dateFieldId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteHolidayTimeOff', 'acceptVersion', acceptVersion);
-            const localVarPath = `/time-offs/holidays/{timeOffId}`
-                .replace('{timeOffId}', encodeURIComponent(String(timeOffId)));
+            (0, common_1.assertParamExists)('deleteDateCustomField', 'acceptVersion', acceptVersion);
+            const localVarPath = `/custom-fields/date/{dateFieldId}`
+                .replace('{dateFieldId}', encodeURIComponent(String(dateFieldId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
             const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
             let baseOptions;
@@ -2489,6 +2722,53 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(deleteLeaveTimeOffsBulkRequest, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         *
+         * @summary Remove a skill from a person or placeholder
+         * @param {number} personId
+         * @param {number} skillId
+         * @param {DeletePeopleSkillAcceptVersionEnum} acceptVersion
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        deletePeopleSkill: async (personId, skillId, acceptVersion, options = {}) => {
+            // verify required parameter 'personId' is not null or undefined
+            (0, common_1.assertParamExists)('deletePeopleSkill', 'personId', personId);
+            // verify required parameter 'skillId' is not null or undefined
+            (0, common_1.assertParamExists)('deletePeopleSkill', 'skillId', skillId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('deletePeopleSkill', 'acceptVersion', acceptVersion);
+            const localVarPath = `/people/skills/`;
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'DELETE' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            if (personId !== undefined) {
+                localVarQueryParameter['personId'] = personId;
+            }
+            if (skillId !== undefined) {
+                localVarQueryParameter['skillId'] = skillId;
+            }
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
                 url: (0, common_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
@@ -2748,6 +3028,49 @@ const DefaultApiAxiosParamCreator = function (configuration) {
         },
         /**
          *
+         * @summary Delete an other expense on a project
+         * @param {number} projectId
+         * @param {number} otherExpenseId
+         * @param {DeleteProjectOtherExpenseAcceptVersionEnum} acceptVersion
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        deleteProjectOtherExpense: async (projectId, otherExpenseId, acceptVersion, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectOtherExpense', 'projectId', projectId);
+            // verify required parameter 'otherExpenseId' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectOtherExpense', 'otherExpenseId', otherExpenseId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectOtherExpense', 'acceptVersion', acceptVersion);
+            const localVarPath = `/projects/{projectId}/other-expenses/{otherExpenseId}/`
+                .replace('{projectId}', encodeURIComponent(String(projectId)))
+                .replace('{otherExpenseId}', encodeURIComponent(String(otherExpenseId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'DELETE' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         *
          * @summary Delete a phase for a project
          * @param {number} projectId
          * @param {number} phaseId
@@ -2765,6 +3088,136 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarPath = `/projects/{projectId}/phases/{phaseId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{phaseId}', encodeURIComponent(String(phaseId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'DELETE' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * Remove the budget for a role on a phase. The role stays on the project. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Delete a phase budget role
+         * @param {number} projectId
+         * @param {number} phaseBudgetRoleId
+         * @param {DeleteProjectPhaseBudgetRoleAcceptVersionEnum} acceptVersion
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        deleteProjectPhaseBudgetRole: async (projectId, phaseBudgetRoleId, acceptVersion, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRole', 'projectId', projectId);
+            // verify required parameter 'phaseBudgetRoleId' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRole', 'phaseBudgetRoleId', phaseBudgetRoleId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
+            const localVarPath = `/projects/{projectId}/phase-budget-roles/{phaseBudgetRoleId}`
+                .replace('{projectId}', encodeURIComponent(String(projectId)))
+                .replace('{phaseBudgetRoleId}', encodeURIComponent(String(phaseBudgetRoleId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'DELETE' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * Remove several phase budget roles of a project in one call. Every id must be a phase budget role of the project, or nothing is removed and a 404 lists every id that isn\'t. The roles stay on the project. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Delete phase budget roles in bulk
+         * @param {number} projectId
+         * @param {DeleteProjectPhaseBudgetRolesBulkAcceptVersionEnum} acceptVersion
+         * @param {DeleteProjectPhaseBudgetRolesBulkRequest} deleteProjectPhaseBudgetRolesBulkRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        deleteProjectPhaseBudgetRolesBulk: async (projectId, acceptVersion, deleteProjectPhaseBudgetRolesBulkRequest, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRolesBulk', 'projectId', projectId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRolesBulk', 'acceptVersion', acceptVersion);
+            // verify required parameter 'deleteProjectPhaseBudgetRolesBulkRequest' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRolesBulk', 'deleteProjectPhaseBudgetRolesBulkRequest', deleteProjectPhaseBudgetRolesBulkRequest);
+            const localVarPath = `/projects/{projectId}/phase-budget-roles/bulk/`
+                .replace('{projectId}', encodeURIComponent(String(projectId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'DELETE' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(deleteProjectPhaseBudgetRolesBulkRequest, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * The role falls back to the rate card. 409 if people on the project have the role.
+         * @summary Delete a rate for a role on a project
+         * @param {number} projectId
+         * @param {number} projectRateId
+         * @param {DeleteProjectRateAcceptVersionEnum} acceptVersion
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        deleteProjectRate: async (projectId, projectRateId, acceptVersion, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectRate', 'projectId', projectId);
+            // verify required parameter 'projectRateId' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectRate', 'projectRateId', projectRateId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('deleteProjectRate', 'acceptVersion', acceptVersion);
+            const localVarPath = `/projects/{projectId}/project-rates/{projectRateId}/`
+                .replace('{projectId}', encodeURIComponent(String(projectId)))
+                .replace('{projectRateId}', encodeURIComponent(String(projectRateId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
             const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
             let baseOptions;
@@ -3184,7 +3637,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * Get information about the currently authenticated user.
+         * Get information about the currently authenticated token and the account it acts on.
          * @summary Who am I?
          * @param {GetCurrentUserAcceptVersionEnum} acceptVersion
          * @param {*} [options] Override http request option.
@@ -3521,7 +3974,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * Get a report for a person containing data from the People Overview Report. Available under the Advanced Plan only. Contact help@runn.io to request beta access.
+         * Get a report for a person containing data from the People Overview Report. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
          * @summary Show metrics (beta)
          * @param {number} personId
          * @param {GetPersonReportAcceptVersionEnum} acceptVersion
@@ -3797,7 +4250,50 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * Get a report for a project containing data from the Project Overview report. Available under the Advanced Plan only. Contact help@runn.io to request beta access.
+         * Get the budget for a role on a phase of a project, or on its \'No Phase\' budget when phaseId is null. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Get a phase budget role
+         * @param {number} projectId
+         * @param {number} phaseBudgetRoleId
+         * @param {GetProjectPhaseBudgetRoleAcceptVersionEnum} acceptVersion
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        getProjectPhaseBudgetRole: async (projectId, phaseBudgetRoleId, acceptVersion, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('getProjectPhaseBudgetRole', 'projectId', projectId);
+            // verify required parameter 'phaseBudgetRoleId' is not null or undefined
+            (0, common_1.assertParamExists)('getProjectPhaseBudgetRole', 'phaseBudgetRoleId', phaseBudgetRoleId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('getProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
+            const localVarPath = `/projects/{projectId}/phase-budget-roles/{phaseBudgetRoleId}`
+                .replace('{projectId}', encodeURIComponent(String(projectId)))
+                .replace('{phaseBudgetRoleId}', encodeURIComponent(String(phaseBudgetRoleId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'GET' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * Get a report for a project containing data from the Project Overview Report. Tentative projects are included: as in the in-app report, hours scheduled before today are treated as not having materialised and are excluded from a tentative project\'s metrics, while actuals logged before today still count. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
          * @summary Show metrics (beta)
          * @param {number} projectId
          * @param {GetProjectReportAcceptVersionEnum} acceptVersion
@@ -4245,6 +4741,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {ListActualsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {boolean} [includeTotal] If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it.
          * @param {ListActualsSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id
          * @param {ListActualsOrderEnum} [order] Sort order: asc or desc
          * @param {string} [minDate] Start date to filter by. Format: YYYY-MM-DD
@@ -4257,7 +4754,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listActuals: async (acceptVersion, cursor, limit, sortBy, order, minDate, maxDate, projectId, roleId, personId, workstreamId, modifiedAfter, options = {}) => {
+        listActuals: async (acceptVersion, cursor, limit, includeTotal, sortBy, order, minDate, maxDate, projectId, roleId, personId, workstreamId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listActuals', 'acceptVersion', acceptVersion);
             const localVarPath = `/actuals/`;
@@ -4278,6 +4775,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (includeTotal !== undefined) {
+                localVarQueryParameter['includeTotal'] = includeTotal;
             }
             if (sortBy !== undefined) {
                 localVarQueryParameter['sortBy'] = sortBy;
@@ -4325,11 +4825,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * Get a list of assignments, paginated
+         * Get a list of assignments, paginated. [Learn more](https://developer.runn.io/docs/assignments).
          * @summary List assignments
          * @param {ListAssignmentsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {boolean} [includeTotal] If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it.
          * @param {ListAssignmentsSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id
          * @param {ListAssignmentsOrderEnum} [order] Sort order: asc or desc
          * @param {number} [personId]
@@ -4341,7 +4842,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listAssignments: async (acceptVersion, cursor, limit, sortBy, order, personId, roleId, projectId, startDate, endDate, modifiedAfter, options = {}) => {
+        listAssignments: async (acceptVersion, cursor, limit, includeTotal, sortBy, order, personId, roleId, projectId, startDate, endDate, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listAssignments', 'acceptVersion', acceptVersion);
             const localVarPath = `/assignments/`;
@@ -4362,6 +4863,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (includeTotal !== undefined) {
+                localVarQueryParameter['includeTotal'] = includeTotal;
             }
             if (sortBy !== undefined) {
                 localVarQueryParameter['sortBy'] = sortBy;
@@ -4406,16 +4910,17 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * List all budget roles across all projects
+         * List budget roles across all projects, or only those of the projects in `projectId`.
          * @summary List budget roles
          * @param {ListBudgetRolesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listBudgetRoles: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
+        listBudgetRoles: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listBudgetRoles', 'acceptVersion', acceptVersion);
             const localVarPath = `/budget-roles/`;
@@ -4436,6 +4941,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (projectId) {
+                localVarQueryParameter['projectId'] = projectId;
             }
             if (modifiedAfter !== undefined) {
                 for (const [key, value] of Object.entries(modifiedAfter)) {
@@ -4624,18 +5132,19 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * See GET /people/{personId}/contracts to view all contracts for a specific person. See POST /people/{personId}/contracts to create a new contract for a person
+         * List contracts across all people, or only those of the people in `personId`.
          * @summary List contracts
          * @param {ListContractsSortByEnum} sortBy
          * @param {ListContractsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [personId] Only rows for these people. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {SortOrder} [order]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listContracts: async (sortBy, acceptVersion, cursor, limit, modifiedAfter, order, options = {}) => {
+        listContracts: async (sortBy, acceptVersion, cursor, limit, personId, modifiedAfter, order, options = {}) => {
             // verify required parameter 'sortBy' is not null or undefined
             (0, common_1.assertParamExists)('listContracts', 'sortBy', sortBy);
             // verify required parameter 'acceptVersion' is not null or undefined
@@ -4658,6 +5167,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (personId) {
+                localVarQueryParameter['personId'] = personId;
             }
             if (modifiedAfter !== undefined) {
                 for (const [key, value] of Object.entries(modifiedAfter)) {
@@ -4730,7 +5242,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * Get a list of events that have occurred. Expand the RESPONSES (200) panel below to see supported events from live accounts. Test accounts are not supported. More events will be added in the future.
+         * Get a list of events that have occurred. Expand the RESPONSES (200) panel below to see supported events. Test accounts are not supported. More events will be added in the future.
          * @summary List events
          * @param {ListEventsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
@@ -5005,6 +5517,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {ListLeaveTimeOffsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {boolean} [includeTotal] If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it.
          * @param {SortOrder} [order]
          * @param {number} [personId]
          * @param {string} [startDate] Format: YYYY-MM-DD
@@ -5013,7 +5526,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listLeaveTimeOffs: async (sortBy, acceptVersion, cursor, limit, order, personId, startDate, endDate, modifiedAfter, options = {}) => {
+        listLeaveTimeOffs: async (sortBy, acceptVersion, cursor, limit, includeTotal, order, personId, startDate, endDate, modifiedAfter, options = {}) => {
             // verify required parameter 'sortBy' is not null or undefined
             (0, common_1.assertParamExists)('listLeaveTimeOffs', 'sortBy', sortBy);
             // verify required parameter 'acceptVersion' is not null or undefined
@@ -5036,6 +5549,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (includeTotal !== undefined) {
+                localVarQueryParameter['includeTotal'] = includeTotal;
             }
             if (sortBy !== undefined) {
                 localVarQueryParameter['sortBy'] = sortBy;
@@ -5074,16 +5590,19 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * List all milestones across all projects
+         * List milestones across all projects, or only those of the projects in `projectId`. Milestones of template projects are left out unless `projectId` names the template.
          * @summary List project milestones
          * @param {ListMilestonesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
+         * @param {string} [startDate] Milestones on this date or later. Format: YYYY-MM-DD.
+         * @param {string} [endDate] Milestones on this date or earlier. Format: YYYY-MM-DD.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listMilestones: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
+        listMilestones: async (acceptVersion, cursor, limit, projectId, startDate, endDate, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listMilestones', 'acceptVersion', acceptVersion);
             const localVarPath = `/milestones/`;
@@ -5104,6 +5623,19 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (projectId) {
+                localVarQueryParameter['projectId'] = projectId;
+            }
+            if (startDate !== undefined) {
+                localVarQueryParameter['startDate'] = (startDate instanceof Date) ?
+                    startDate.toISOString().substring(0, 10) :
+                    startDate;
+            }
+            if (endDate !== undefined) {
+                localVarQueryParameter['endDate'] = (endDate instanceof Date) ?
+                    endDate.toISOString().substring(0, 10) :
+                    endDate;
             }
             if (modifiedAfter !== undefined) {
                 for (const [key, value] of Object.entries(modifiedAfter)) {
@@ -5129,60 +5661,17 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {ListNotesForProjectAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listNotesForProject: async (projectId, acceptVersion, cursor, limit, options = {}) => {
+        listNotesForProject: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
             (0, common_1.assertParamExists)('listNotesForProject', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listNotesForProject', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/notes/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
-            // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
-            let baseOptions;
-            if (configuration) {
-                baseOptions = configuration.baseOptions;
-            }
-            const localVarRequestOptions = Object.assign(Object.assign({ method: 'GET' }, baseOptions), options);
-            const localVarHeaderParameter = {};
-            const localVarQueryParameter = {};
-            // authentication bearerAuth required
-            // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
-            if (cursor !== undefined) {
-                localVarQueryParameter['cursor'] = cursor;
-            }
-            if (limit !== undefined) {
-                localVarQueryParameter['limit'] = limit;
-            }
-            localVarHeaderParameter['Accept'] = 'application/json';
-            if (acceptVersion != null) {
-                localVarHeaderParameter['accept-version'] = String(acceptVersion);
-            }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
-            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
-            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
-                options: localVarRequestOptions,
-            };
-        },
-        /**
-         * List all other expenses across all projects
-         * @summary List other expenses
-         * @param {ListOtherExpensesAcceptVersionEnum} acceptVersion
-         * @param {string} [cursor] Cursor for paginated requests
-         * @param {number} [limit] The number of results per page
-         * @param {ModifiedAfter} [modifiedAfter]
-         * @param {*} [options] Override http request option.
-         * @throws {RequiredError}
-         */
-        listOtherExpenses: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
-            // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listOtherExpenses', 'acceptVersion', acceptVersion);
-            const localVarPath = `/other-expenses/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
             const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
             let baseOptions;
@@ -5219,14 +5708,73 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
+         * List other expenses across all projects, or only those of the projects in `projectId`.
+         * @summary List other expenses
+         * @param {ListOtherExpensesAcceptVersionEnum} acceptVersion
+         * @param {string} [cursor] Cursor for paginated requests
+         * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
+         * @param {ModifiedAfter} [modifiedAfter]
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        listOtherExpenses: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('listOtherExpenses', 'acceptVersion', acceptVersion);
+            const localVarPath = `/other-expenses/`;
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'GET' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            if (cursor !== undefined) {
+                localVarQueryParameter['cursor'] = cursor;
+            }
+            if (limit !== undefined) {
+                localVarQueryParameter['limit'] = limit;
+            }
+            if (projectId) {
+                localVarQueryParameter['projectId'] = projectId;
+            }
+            if (modifiedAfter !== undefined) {
+                for (const [key, value] of Object.entries(modifiedAfter)) {
+                    localVarQueryParameter[key] = value;
+                }
+            }
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
          *
          * @summary List people
+         * @param {boolean} includeArchived Set to false to leave out archived people.
          * @param {ListPeopleAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
-         * @param {ListPeopleSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id
-         * @param {ListPeopleOrderEnum} [order] Sort order: asc or desc
-         * @param {boolean} [includePlaceholders]
+         * @param {boolean} [includeTotal] If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it.
+         * @param {ListPeopleSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id. Defaults to id, or to best match first when &#x60;query&#x60; is sent.
+         * @param {ListPeopleOrderEnum} [order] Sort order: asc or desc. Ignored when &#x60;query&#x60; is sent without &#x60;sortBy&#x60;.
+         * @param {string} [query] Find rows by a name as a person would type it, matched on first and last name together, and on email. Tolerates typos, a different word order, missing accents and part of a name, but not nicknames (\&quot;Bill\&quot; for \&quot;William\&quot;). One literal term of 2 to 100 characters, with no wildcards or operators; very short terms match unreliably. Combines with every other filter. Results come back best match first, all in one response of up to &#x60;limit&#x60; rows with no &#x60;nextCursor&#x60;; send &#x60;sortBy&#x60; to order and page them like any other list. The response has no score: when more than one result is a plausible match, ask the user which they meant rather than picking one.
+         * @param {boolean} [includePlaceholders] Include placeholders. Set this with &#x60;projectId&#x60; or &#x60;skillId&#x60; to see the placeholders on a project or with a skill.
+         * @param {Array<number>} [projectId] Only people who are members of these projects. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [teamId] Only people in these teams. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [skillId] Only people who have these skills. Repeat the parameter to match any of several ids.
          * @param {string} [email] If provided, will only return people with an email that are a substring of this value (case-insensitive).
          * @param {string} [firstName] If provided, will only return people with a first name that is a substring of this value (case-insensitive).
          * @param {string} [lastName] If provided, will only return people with a last name that is a substring of this value (case-insensitive).
@@ -5235,7 +5783,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listPeople: async (acceptVersion, cursor, limit, sortBy, order, includePlaceholders, email, firstName, lastName, modifiedAfter, externalId, options = {}) => {
+        listPeople: async (includeArchived, acceptVersion, cursor, limit, includeTotal, sortBy, order, query, includePlaceholders, projectId, teamId, skillId, email, firstName, lastName, modifiedAfter, externalId, options = {}) => {
+            // verify required parameter 'includeArchived' is not null or undefined
+            (0, common_1.assertParamExists)('listPeople', 'includeArchived', includeArchived);
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listPeople', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/`;
@@ -5257,14 +5807,32 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
             }
+            if (includeTotal !== undefined) {
+                localVarQueryParameter['includeTotal'] = includeTotal;
+            }
             if (sortBy !== undefined) {
                 localVarQueryParameter['sortBy'] = sortBy;
             }
             if (order !== undefined) {
                 localVarQueryParameter['order'] = order;
             }
+            if (query !== undefined) {
+                localVarQueryParameter['query'] = query;
+            }
             if (includePlaceholders !== undefined) {
                 localVarQueryParameter['includePlaceholders'] = includePlaceholders;
+            }
+            if (includeArchived !== undefined) {
+                localVarQueryParameter['includeArchived'] = includeArchived;
+            }
+            if (projectId) {
+                localVarQueryParameter['projectId'] = projectId;
+            }
+            if (teamId) {
+                localVarQueryParameter['teamId'] = teamId;
+            }
+            if (skillId) {
+                localVarQueryParameter['skillId'] = skillId;
             }
             if (email !== undefined) {
                 localVarQueryParameter['email'] = email;
@@ -5296,16 +5864,17 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * List current contracts across all people
+         * List current contracts across all people, or only those of the people in `personId`. A person with no contract covering today has no row.
          * @summary List people current contracts
          * @param {ListPeopleCurrentContractsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [personId] Only rows for these people. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listPeopleCurrentContracts: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
+        listPeopleCurrentContracts: async (acceptVersion, cursor, limit, personId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listPeopleCurrentContracts', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/contracts/current`;
@@ -5326,6 +5895,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (personId) {
+                localVarQueryParameter['personId'] = personId;
             }
             if (modifiedAfter !== undefined) {
                 for (const [key, value] of Object.entries(modifiedAfter)) {
@@ -5448,12 +6020,14 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {ListPeopleSkillsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
-         * @param {boolean} [includePlaceholders]
+         * @param {Array<number>} [personId] Only rows for these people. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [skillId] Only rows for these skills. Repeat the parameter to match any of several ids.
+         * @param {boolean} [includePlaceholders] Include placeholders\&#39; skills. A placeholder named in &#x60;personId&#x60; is always included.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listPeopleSkills: async (acceptVersion, cursor, limit, includePlaceholders, modifiedAfter, options = {}) => {
+        listPeopleSkills: async (acceptVersion, cursor, limit, personId, skillId, includePlaceholders, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listPeopleSkills', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/skills`;
@@ -5474,6 +6048,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (personId) {
+                localVarQueryParameter['personId'] = personId;
+            }
+            if (skillId) {
+                localVarQueryParameter['skillId'] = skillId;
             }
             if (includePlaceholders !== undefined) {
                 localVarQueryParameter['includePlaceholders'] = includePlaceholders;
@@ -5693,10 +6273,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {ListPersonContractsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listPersonContracts: async (personId, acceptVersion, cursor, limit, options = {}) => {
+        listPersonContracts: async (personId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
             (0, common_1.assertParamExists)('listPersonContracts', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
@@ -5720,6 +6301,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (modifiedAfter !== undefined) {
+                for (const [key, value] of Object.entries(modifiedAfter)) {
+                    localVarQueryParameter[key] = value;
+                }
             }
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
@@ -5875,16 +6461,126 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * List all person requests across all projects
+         * The People report\'s Overview figures, from the same calculation as the People report (new) in the app. With startDate and endDate, the figures come in one period that is exactly the range, or with periodType, the range widened to whole weeks, months or quarters, one period each. Without startDate and endDate, they come in the periods the app\'s period picker opens on: four months from the month today is in, four quarters from the quarter today is in with periodType quarterly, or five weeks from the week holding the 1st of the month today is in with periodType weekly, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\'s today, so a caller sending no range should send its own today, and the same one on every page: a walk that crosses midnight at the end of a month would otherwise switch periods part way through. With groupBy=personName,projectName, each person or placeholder also comes with the figures under them, for each project, in children. Lists the account\'s active people, and its active placeholders that have a contract and an assignment on a project that isn\'t a template, starting by the last period\'s end and ending no earlier than today or the first period\'s start, whichever is later, so it lists no placeholders when the last period ends before today. Unless includeArchived=false, it also lists archived people with work from the first period\'s start on, and archived placeholders that have that contract and assignment. includePlaceholders=false leaves out every placeholder, archived or not. includeArchived and includePlaceholders both default to true. On /reports/projects, includeArchived defaults to false. teamId, tagId, managerId, contractRoleId and contractEmploymentType choose which of them are listed: a person or placeholder must match every one of them sent, and one of the values sent for each is enough. When contractRoleId and contractEmploymentType are both sent, the rule for the two together, below, also applies. teamId keeps only those of them in the teams sent, and tagId those that hold one of the tags sent. managerId keeps those whose own managers include one of the users sent, and on an account with people team permissions turned on, also people, not placeholders, in a team whose people one of them manages. contractRoleId keeps those with a contract in one of the roles sent on the days the periods cover, then counts their hours, money, capacity and time off only on those contracts\' days, and lists only those contracts on their rows. contractEmploymentType does the same for people with a contract of the employment types sent. A placeholder matches it on the placeholder value alone, whatever days its contracts cover, and its figures then count only on the days of its contracts, or with contractRoleId, of its contracts in the roles sent. When both are sent, a person with a contract that matches both is listed only when one such contract overlaps the days the periods cover, and then every contract that matches both, at any date, counts. A person with no contract that matches both is listed, as in the app, when a contract in a role sent and another of a type sent overlap those days, but with no contracts and 0 hours, money, capacity and time off. With ids, lists the account\'s people and placeholders asked for, archived ones included, each with a row even when they have no work; ids that aren\'t the account\'s people or placeholders are left out, and includeArchived, includePlaceholders, teamId, tagId, managerId, contractRoleId and contractEmploymentType can\'t be sent with ids, but includeTentativeWork can. Time on tentative projects counts, as it does in the app\'s People report (new) with tentative projects turned on, unless includeTentativeWork=false leaves it out; on a tentative project a day before today counts only its logged hours. With includeTentativeWork=false, a placeholder left with no counted work in the periods can get no row, even when asked for with ids, as in the app\'s People report (new), so a page can have fewer rows than limit, or none, and still have a nextCursor. With includeTentativeWork=false and any of includeArchived=false, teamId, tagId, managerId, contractRoleId and contractEmploymentType sent, a placeholder is also listed only when it\'s a project member of a confirmed project that isn\'t a template, archived or not, as in the app\'s People report (new). Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived and includePlaceholders count as one each when sent, and includeTentativeWork doesn\'t count. Reports for one account wait their turn, together with /reports/projects: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/people/{personId}, which uses an older calculation, rounds, and takes startDate as the first day of a periodType period rather than one end of a range. Here totalUtilization and billableUtilization aren\'t rounded, and are null rather than 0 when there\'s no effective capacity. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
+         * @summary List people metrics (beta)
+         * @param {ListPersonReportsAcceptVersionEnum} acceptVersion
+         * @param {string} [cursor] Cursor for paginated requests
+         * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [ids] Only these people, all in one page whatever the limit. Repeat the parameter for each id. Can\&#39;t be used with cursor.
+         * @param {string} [today] The day the figures are for, within a day of today in UTC, so a caller can use its own date as the app does. Defaults to today in UTC. Send the same one on every page, or leave it out on every page: a cursor made with a different today, or with today sent on one page and not the other, gets a 400.
+         * @param {string} [startDate] The first day the figures cover. Send both startDate and endDate, or neither for the report\&#39;s default range, which the report\&#39;s description gives. Both dates must be from 1900-01-01 to 2999-12-31, and a range covers at most 731 days, both ends included. Send the same range on every page: a cursor made with a different range gets a 400.
+         * @param {string} [endDate] The last day the figures cover. See startDate.
+         * @param {ListPersonReportsPeriodTypeEnum} [periodType] Splits the figures into ISO weeks (Monday to Sunday), calendar months or calendar quarters, with an entry in metrics for each period. With startDate and endDate, the range widens to whole periods, from the one startDate is in to the one endDate is in, and covers at most 54 periods and 731 days. Without startDate and endDate, the periods are the ones the app\&#39;s period picker opens on: four months from the month today is in, four quarters from the quarter today is in, or five weeks from the week holding the 1st of the month today is in, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\&#39;s today, so a caller sending periodType without a range should send its own today. Send the same periodType on every page: a cursor made with a different one gets a 400.
+         * @param {ListPersonReportsGroupByEnum} [groupBy] Each value names a column of the report: projectName is the project, and personName is the person or placeholder. Both group by id, so two projects or people with the same name stay apart. Send personName,projectName with no space after the comma. personName, the default, gives the same response as sending no groupBy. personName,projectName also gives each person children, as the People report (new) in the app shows them: the figures under them for each project, in project name order, after a noProject group, the app\&#39;s (No Project) row, where the app shows one. They come in the same periods as metrics, and with personName,projectName there can be at most 14 of them: a range split into more gets a 400. See children. With personName,projectName, a page holds at most 10 people: a larger limit, the default included, is lowered to 10, and more than 10 different ids get a 400. The page\&#39;s people get their children from one more query, so the page takes longer.
+         * @param {Array<ListPersonReportsFieldsEnum>} [fields] The fields to give. Without fields, the response has every field, the columns of the report\&#39;s Overview in the app. Repeat the parameter for each name, as with ids. id and name always come, named or not. kind on each child, and startDate and endDate on each period, always come too, but fields doesn\&#39;t take their names. metrics and children come whenever the request gives them, even when fields names nothing in them. The names apply to the rows, each period in metrics, and each child and its periods, so a name only some of them have is fine. A field the caller can\&#39;t see is left out and named in hiddenFields, as without fields. Asking for fewer fields makes the response smaller, not the report faster.
+         * @param {boolean} [includeArchived] false lists only active people and placeholders, as the Person State filter set to Active does in the app\&#39;s People report (new). Defaults to true, which also lists archived people with work from the first period\&#39;s start on: an assignment ending on or after it, or an actual dated on or after it. It never lists an archived person with no work from then on. An archived placeholder is listed only when it meets the rule for every placeholder, under includePlaceholders. On /reports/projects, includeArchived defaults to false. Send the same value on every page: a cursor made with a different one gets a 400. Can\&#39;t be sent with ids, which lists archived people and placeholders anyway.
+         * @param {boolean} [includePlaceholders] false leaves placeholders out and lists only people, as the Person Type filter set to Person does in the app\&#39;s People report (new). Defaults to true, which lists the placeholders the report lists: those with a contract and an assignment on a project that isn\&#39;t a template, starting by the last period\&#39;s end and ending no earlier than today or the first period\&#39;s start, whichever is later. There is no value for placeholders only. On /people, includePlaceholders defaults to false. Send the same value on every page: a cursor made with a different one gets a 400. Can\&#39;t be sent with ids, which lists placeholders anyway.
+         * @param {Array<number>} [teamId] Only people and placeholders whose team is one of these, the team set on the person, as teamId on each person from GET /people gives it. A person or placeholder with no team never matches, and there is no value for \&quot;no team\&quot;. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [tagId] Only people and placeholders that hold one of these people tags, as GET /people-tags gives them. A tag matches by its name ignoring case, as in the app, so a person or placeholder holding the same name in another case matches too. An archived tag still matches the people and placeholders that hold it. The id of a project tag, from GET /project-tags, matches nothing. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [managerId] Only people and placeholders that one of these users manages, as the Manager filter does in the app. The values are user ids, as GET /users gives them, not people ids. A user who is one of a person\&#39;s or placeholder\&#39;s own managers always matches. On an account with people team permissions turned on, a user who manages the people of a person\&#39;s team matches that person too; this never matches a placeholder, or a person with no team. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [contractRoleId] Only people and placeholders with a contract in one of these roles on the days the report covers, as the Default Role filter does in the app\&#39;s People report (new). The days covered are the range sent, with periodType the range widened to whole periods, or without a range the default periods. It changes the figures too, not only who is listed: hours, money, capacity and time off count only on the days of the person\&#39;s contracts in these roles, and contracts on each row lists only those contracts. With contractEmploymentType too, see that parameter for which contracts count. The values are role ids, as GET /roles gives them. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<ListPersonReportsContractEmploymentTypeEnum>} [contractEmploymentType] Only people and placeholders of these employment types, as the Employment Type filter does in the app\&#39;s People report (new). A person matches with a contract of one of the types on the days the report covers, the same days as for contractRoleId. placeholder is the app\&#39;s \&quot;N/A (Placeholders)\&quot; option and the only value a placeholder matches, whatever its contract says and whatever days its contracts cover, so employee and contractor never match a placeholder. Like contractRoleId, it changes the figures too: hours, money, capacity and time off count only on the days of the contracts it keeps, and contracts on each row lists only those contracts. A placeholder keeps all its contracts, or with contractRoleId those in the roles sent, so its work on days none of them covers counts as 0. Sent with contractRoleId, a person with a contract that matches both is listed only when one such contract overlaps the days covered, and then every contract that matches both, at any date, is kept. A person with no contract that matches both is listed, as in the app, when a contract in one of the roles and another of one of the types overlap the days covered, but with no contracts and 0 hours, money, capacity and time off. Repeat the parameter to match any of several, at most 3 times. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400.
+         * @param {boolean} [includeTentativeWork] false leaves work on tentative projects out of every figure, as turning off tentative projects does in the app\&#39;s People report (new): hours, revenue, costs and utilization, and with groupBy&#x3D;personName,projectName the child for a tentative project is left out of children. With false, a contract whose only work is on tentative projects can stop counting towards capacity, as in the app\&#39;s People report (new). Defaults to true, which counts that work. It changes the figures, not who is listed, with two exceptions, both as in the app\&#39;s People report (new). With false, a placeholder left with no counted work in the periods can get no row, even when asked for with ids. And with false and any of includeArchived&#x3D;false, teamId, tagId, managerId, contractRoleId and contractEmploymentType sent, a placeholder is listed only when it\&#39;s a project member of a confirmed project that isn\&#39;t a template, archived or not. Real people always keep a row. So a page can hold fewer rows than limit, or none, and still have a nextCursor. Can be sent with ids. Send the same value on every page: a cursor made with a different one gets a 400.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        listPersonReports: async (acceptVersion, cursor, limit, ids, today, startDate, endDate, periodType, groupBy, fields, includeArchived, includePlaceholders, teamId, tagId, managerId, contractRoleId, contractEmploymentType, includeTentativeWork, options = {}) => {
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('listPersonReports', 'acceptVersion', acceptVersion);
+            const localVarPath = `/reports/people/`;
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'GET' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            if (cursor !== undefined) {
+                localVarQueryParameter['cursor'] = cursor;
+            }
+            if (limit !== undefined) {
+                localVarQueryParameter['limit'] = limit;
+            }
+            if (ids) {
+                localVarQueryParameter['ids'] = ids;
+            }
+            if (today !== undefined) {
+                localVarQueryParameter['today'] = (today instanceof Date) ?
+                    today.toISOString().substring(0, 10) :
+                    today;
+            }
+            if (startDate !== undefined) {
+                localVarQueryParameter['startDate'] = (startDate instanceof Date) ?
+                    startDate.toISOString().substring(0, 10) :
+                    startDate;
+            }
+            if (endDate !== undefined) {
+                localVarQueryParameter['endDate'] = (endDate instanceof Date) ?
+                    endDate.toISOString().substring(0, 10) :
+                    endDate;
+            }
+            if (periodType !== undefined) {
+                localVarQueryParameter['periodType'] = periodType;
+            }
+            if (groupBy !== undefined) {
+                localVarQueryParameter['groupBy'] = groupBy;
+            }
+            if (fields) {
+                localVarQueryParameter['fields'] = fields;
+            }
+            if (includeArchived !== undefined) {
+                localVarQueryParameter['includeArchived'] = includeArchived;
+            }
+            if (includePlaceholders !== undefined) {
+                localVarQueryParameter['includePlaceholders'] = includePlaceholders;
+            }
+            if (teamId) {
+                localVarQueryParameter['teamId'] = teamId;
+            }
+            if (tagId) {
+                localVarQueryParameter['tagId'] = tagId;
+            }
+            if (managerId) {
+                localVarQueryParameter['managerId'] = managerId;
+            }
+            if (contractRoleId) {
+                localVarQueryParameter['contractRoleId'] = contractRoleId;
+            }
+            if (contractEmploymentType) {
+                localVarQueryParameter['contractEmploymentType'] = contractEmploymentType;
+            }
+            if (includeTentativeWork !== undefined) {
+                localVarQueryParameter['includeTentativeWork'] = includeTentativeWork;
+            }
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * List person requests across all projects, or only those of the projects in `projectId`.
          * @summary List person requests
          * @param {ListPersonRequestsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listPersonRequests: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
+        listPersonRequests: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listPersonRequests', 'acceptVersion', acceptVersion);
             const localVarPath = `/person-requests/`;
@@ -5905,6 +6601,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (projectId) {
+                localVarQueryParameter['projectId'] = projectId;
             }
             if (modifiedAfter !== undefined) {
                 for (const [key, value] of Object.entries(modifiedAfter)) {
@@ -6024,16 +6723,74 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * List all phases across all projects
-         * @summary List phases
-         * @param {ListPhasesAcceptVersionEnum} acceptVersion
+         * List the budget for each role on each phase, across all projects or only those in `projectId`. Template projects are left out. A null phaseId is the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. `modifiedAfter` matches a change to estimatedMinutes, but a rate change moves estimatedBudget without moving `updatedAt`. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary List phase budget roles
+         * @param {ListPhaseBudgetRolesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
+         * @param {number} [phaseId] Only return budgets for this phase.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listPhases: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
+        listPhaseBudgetRoles: async (acceptVersion, cursor, limit, projectId, phaseId, modifiedAfter, options = {}) => {
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('listPhaseBudgetRoles', 'acceptVersion', acceptVersion);
+            const localVarPath = `/phase-budget-roles/`;
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'GET' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            if (cursor !== undefined) {
+                localVarQueryParameter['cursor'] = cursor;
+            }
+            if (limit !== undefined) {
+                localVarQueryParameter['limit'] = limit;
+            }
+            if (projectId) {
+                localVarQueryParameter['projectId'] = projectId;
+            }
+            if (phaseId !== undefined) {
+                localVarQueryParameter['phaseId'] = phaseId;
+            }
+            if (modifiedAfter !== undefined) {
+                for (const [key, value] of Object.entries(modifiedAfter)) {
+                    localVarQueryParameter[key] = value;
+                }
+            }
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * List phases across all projects, or only those of the projects in `projectId`. Phases of template projects are left out.
+         * @summary List phases
+         * @param {ListPhasesAcceptVersionEnum} acceptVersion
+         * @param {string} [cursor] Cursor for paginated requests
+         * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
+         * @param {ModifiedAfter} [modifiedAfter]
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        listPhases: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listPhases', 'acceptVersion', acceptVersion);
             const localVarPath = `/phases/`;
@@ -6054,6 +6811,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (projectId) {
+                localVarQueryParameter['projectId'] = projectId;
             }
             if (modifiedAfter !== undefined) {
                 for (const [key, value] of Object.entries(modifiedAfter)) {
@@ -6270,10 +7030,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {ListProjectBudgetRolesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listProjectBudgetRoles: async (projectId, acceptVersion, cursor, limit, options = {}) => {
+        listProjectBudgetRoles: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
             (0, common_1.assertParamExists)('listProjectBudgetRoles', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
@@ -6297,6 +7058,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (modifiedAfter !== undefined) {
+                for (const [key, value] of Object.entries(modifiedAfter)) {
+                    localVarQueryParameter[key] = value;
+                }
             }
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
@@ -6360,16 +7126,17 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * This endpoint excludes changes for when people are removed from a project
+         * This endpoint excludes changes for when people are removed from a project. A person has one row for each role and workstream they hold on a project. Filter by `projectId` to get the roles of the people on one project.
          * @summary List members of projects
          * @param {ListProjectMembersAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
          * @param {ModifiedAfter} [modifiedAfter]
+         * @param {number} [projectId] Only return members of this project
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listProjectMembers: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
+        listProjectMembers: async (acceptVersion, cursor, limit, modifiedAfter, projectId, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listProjectMembers', 'acceptVersion', acceptVersion);
             const localVarPath = `/project-members/`;
@@ -6396,6 +7163,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
                     localVarQueryParameter[key] = value;
                 }
             }
+            if (projectId !== undefined) {
+                localVarQueryParameter['projectId'] = projectId;
+            }
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
@@ -6417,10 +7187,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {number} [limit] The number of results per page
          * @param {string} [startDate] Milestones on this date or newer. Defaults to Monday of the current week. Format: YYYY-MM-DD.
          * @param {string} [endDate] Milestones on this date or older. Format: YYYY-MM-DD.
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listProjectMilestones: async (projectId, acceptVersion, cursor, limit, startDate, endDate, options = {}) => {
+        listProjectMilestones: async (projectId, acceptVersion, cursor, limit, startDate, endDate, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
             (0, common_1.assertParamExists)('listProjectMilestones', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
@@ -6455,6 +7226,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
                     endDate.toISOString().substring(0, 10) :
                     endDate;
             }
+            if (modifiedAfter !== undefined) {
+                for (const [key, value] of Object.entries(modifiedAfter)) {
+                    localVarQueryParameter[key] = value;
+                }
+            }
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
@@ -6468,16 +7244,17 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * List all project notes across all projects
+         * List project notes across all projects, or only those of the projects in `projectId`.
          * @summary List project notes
          * @param {ListProjectNotesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listProjectNotes: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
+        listProjectNotes: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listProjectNotes', 'acceptVersion', acceptVersion);
             const localVarPath = `/project-notes/`;
@@ -6498,6 +7275,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (projectId) {
+                localVarQueryParameter['projectId'] = projectId;
             }
             if (modifiedAfter !== undefined) {
                 for (const [key, value] of Object.entries(modifiedAfter)) {
@@ -6523,10 +7303,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {ListProjectOtherExpensesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listProjectOtherExpenses: async (projectId, acceptVersion, cursor, limit, options = {}) => {
+        listProjectOtherExpenses: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
             (0, common_1.assertParamExists)('listProjectOtherExpenses', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
@@ -6550,6 +7331,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (modifiedAfter !== undefined) {
+                for (const [key, value] of Object.entries(modifiedAfter)) {
+                    localVarQueryParameter[key] = value;
+                }
             }
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
@@ -6623,107 +7409,17 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          * @param {ListProjectPersonRequestsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listProjectPersonRequests: async (projectId, acceptVersion, cursor, limit, options = {}) => {
+        listProjectPersonRequests: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
             (0, common_1.assertParamExists)('listProjectPersonRequests', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listProjectPersonRequests', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/person-requests/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
-            // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
-            let baseOptions;
-            if (configuration) {
-                baseOptions = configuration.baseOptions;
-            }
-            const localVarRequestOptions = Object.assign(Object.assign({ method: 'GET' }, baseOptions), options);
-            const localVarHeaderParameter = {};
-            const localVarQueryParameter = {};
-            // authentication bearerAuth required
-            // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
-            if (cursor !== undefined) {
-                localVarQueryParameter['cursor'] = cursor;
-            }
-            if (limit !== undefined) {
-                localVarQueryParameter['limit'] = limit;
-            }
-            localVarHeaderParameter['Accept'] = 'application/json';
-            if (acceptVersion != null) {
-                localVarHeaderParameter['accept-version'] = String(acceptVersion);
-            }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
-            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
-            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
-                options: localVarRequestOptions,
-            };
-        },
-        /**
-         *
-         * @summary List phases for a project
-         * @param {number} projectId
-         * @param {ListProjectPhasesAcceptVersionEnum} acceptVersion
-         * @param {string} [cursor] Cursor for paginated requests
-         * @param {number} [limit] The number of results per page
-         * @param {*} [options] Override http request option.
-         * @throws {RequiredError}
-         */
-        listProjectPhases: async (projectId, acceptVersion, cursor, limit, options = {}) => {
-            // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectPhases', 'projectId', projectId);
-            // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectPhases', 'acceptVersion', acceptVersion);
-            const localVarPath = `/projects/{projectId}/phases/`
-                .replace('{projectId}', encodeURIComponent(String(projectId)));
-            // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
-            let baseOptions;
-            if (configuration) {
-                baseOptions = configuration.baseOptions;
-            }
-            const localVarRequestOptions = Object.assign(Object.assign({ method: 'GET' }, baseOptions), options);
-            const localVarHeaderParameter = {};
-            const localVarQueryParameter = {};
-            // authentication bearerAuth required
-            // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
-            if (cursor !== undefined) {
-                localVarQueryParameter['cursor'] = cursor;
-            }
-            if (limit !== undefined) {
-                localVarQueryParameter['limit'] = limit;
-            }
-            localVarHeaderParameter['Accept'] = 'application/json';
-            if (acceptVersion != null) {
-                localVarHeaderParameter['accept-version'] = String(acceptVersion);
-            }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
-            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
-            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
-                options: localVarRequestOptions,
-            };
-        },
-        /**
-         * List all role rates across all projects
-         * @summary List role rates
-         * @param {ListProjectRatesAcceptVersionEnum} acceptVersion
-         * @param {string} [cursor] Cursor for paginated requests
-         * @param {number} [limit] The number of results per page
-         * @param {ModifiedAfter} [modifiedAfter]
-         * @param {*} [options] Override http request option.
-         * @throws {RequiredError}
-         */
-        listProjectRates: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
-            // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectRates', 'acceptVersion', acceptVersion);
-            const localVarPath = `/project-rates/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
             const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
             let baseOptions;
@@ -6760,16 +7456,279 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
+         * List the budget for each role on each phase of a project. Budgets with a null phaseId belong to the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary List phase budget roles for a project
+         * @param {number} projectId
+         * @param {ListProjectPhaseBudgetRolesAcceptVersionEnum} acceptVersion
+         * @param {string} [cursor] Cursor for paginated requests
+         * @param {number} [limit] The number of results per page
+         * @param {number} [phaseId] Only return budgets for this phase.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        listProjectPhaseBudgetRoles: async (projectId, acceptVersion, cursor, limit, phaseId, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('listProjectPhaseBudgetRoles', 'projectId', projectId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('listProjectPhaseBudgetRoles', 'acceptVersion', acceptVersion);
+            const localVarPath = `/projects/{projectId}/phase-budget-roles/`
+                .replace('{projectId}', encodeURIComponent(String(projectId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'GET' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            if (cursor !== undefined) {
+                localVarQueryParameter['cursor'] = cursor;
+            }
+            if (limit !== undefined) {
+                localVarQueryParameter['limit'] = limit;
+            }
+            if (phaseId !== undefined) {
+                localVarQueryParameter['phaseId'] = phaseId;
+            }
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         *
+         * @summary List phases for a project
+         * @param {number} projectId
+         * @param {ListProjectPhasesAcceptVersionEnum} acceptVersion
+         * @param {string} [cursor] Cursor for paginated requests
+         * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        listProjectPhases: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('listProjectPhases', 'projectId', projectId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('listProjectPhases', 'acceptVersion', acceptVersion);
+            const localVarPath = `/projects/{projectId}/phases/`
+                .replace('{projectId}', encodeURIComponent(String(projectId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'GET' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            if (cursor !== undefined) {
+                localVarQueryParameter['cursor'] = cursor;
+            }
+            if (limit !== undefined) {
+                localVarQueryParameter['limit'] = limit;
+            }
+            if (modifiedAfter !== undefined) {
+                for (const [key, value] of Object.entries(modifiedAfter)) {
+                    localVarQueryParameter[key] = value;
+                }
+            }
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * List role rates across all projects, or only those of the projects in `projectId`.
+         * @summary List role rates
+         * @param {ListProjectRatesAcceptVersionEnum} acceptVersion
+         * @param {string} [cursor] Cursor for paginated requests
+         * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
+         * @param {ModifiedAfter} [modifiedAfter]
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        listProjectRates: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('listProjectRates', 'acceptVersion', acceptVersion);
+            const localVarPath = `/project-rates/`;
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'GET' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            if (cursor !== undefined) {
+                localVarQueryParameter['cursor'] = cursor;
+            }
+            if (limit !== undefined) {
+                localVarQueryParameter['limit'] = limit;
+            }
+            if (projectId) {
+                localVarQueryParameter['projectId'] = projectId;
+            }
+            if (modifiedAfter !== undefined) {
+                for (const [key, value] of Object.entries(modifiedAfter)) {
+                    localVarQueryParameter[key] = value;
+                }
+            }
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * The Project report\'s Overview figures, from the same calculation as the Project report (new) in the app. Without ids, archived projects are left out unless includeArchived=true, and tentative projects are left out unless isConfirmed=false is sent. On /reports/people, includeArchived defaults to true. isConfirmed, clientId, teamId, pricingModel, tagId and managerId choose the projects listed: a project must match every one of them sent, and one of the values sent for each is enough. Without startDate and endDate, the figures cover each project\'s whole life, taken as 1950-01-01 to the end of the year ten years after today, and the list holds every project the filters choose. With them, the figures cover only the days in the range, and the list holds only the projects the filters choose that have work in it: an assignment running into the range, or an actual or other expense dated in it. A listed project can still show 0 hours, as when the range holds none of its assignments\' working days, or its only work there is an other expense, a placeholder\'s assignment before today, or, on a tentative project, work before today. With periodType, the figures also come split into weeks, months or quarters in metrics, and the range sent widens to whole periods, which the figures, the list and range then cover. With periodType and no startDate and endDate, the figures cover the default periods described under periodType, not each project\'s whole life, and the list holds only the projects the filters choose that have work in them, not every project the filters choose. With groupBy=projectName,personName, each project also comes with the figures under it, for each person and for its other expenses, in children. The budgets remaining always read the project\'s whole life, so they leave out the work in a range or period after the end of the year ten years after today, which the other figures count. With ids, the list holds the projects asked for, archived and tentative ones included, each with a row even when it has no work in the range; ids that aren\'t the account\'s projects, or are project templates, are left out, and includeArchived, isConfirmed, clientId, teamId, pricingModel, tagId and managerId can\'t be sent with ids. Either way a day up to and including today counts its logged hours, a later day its scheduled hours, and a day with only one of them that one; a tentative project\'s days before today count nothing. Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived counts as one when sent. Reports for one account wait their turn, together with /reports/people: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/projects/{projectId}, which uses an older calculation and rounds. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
+         * @summary List project metrics (beta)
+         * @param {ListProjectReportsAcceptVersionEnum} acceptVersion
+         * @param {string} [cursor] Cursor for paginated requests
+         * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [ids] Only these projects, all in one page whatever the limit. Repeat the parameter for each id. Can\&#39;t be used with cursor.
+         * @param {string} [today] The day the figures are for, within a day of today in UTC, so a caller can use its own date as the app does. Defaults to today in UTC. Send the same one on every page, or leave it out on every page: a cursor made with a different today, or with today sent on one page and not the other, gets a 400.
+         * @param {string} [startDate] The first day the figures cover. Send both startDate and endDate, or neither for the report\&#39;s default range, which the report\&#39;s description gives. Both dates must be from 1900-01-01 to 2999-12-31. Send the same range on every page: a cursor made with a different range gets a 400.
+         * @param {string} [endDate] The last day the figures cover. See startDate.
+         * @param {ListProjectReportsPeriodTypeEnum} [periodType] Splits the figures into ISO weeks (Monday to Sunday), calendar months or calendar quarters, with an entry in metrics for each period. With startDate and endDate, the range widens to whole periods, from the one startDate is in to the one endDate is in, and covers at most 54 periods, however many days that is. Without startDate and endDate, the periods are the ones the app\&#39;s period picker opens on: four months from the month today is in, four quarters from the quarter today is in, or five weeks from the week holding the 1st of the month today is in, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\&#39;s today, so a caller sending periodType without a range should send its own today. Send the same periodType on every page: a cursor made with a different one gets a 400.
+         * @param {ListProjectReportsGroupByEnum} [groupBy] Each value names a column of the report: projectName is the project, and personName is the person or placeholder. Both group by id, so two projects or people with the same name stay apart. Send projectName,personName with no space after the comma. projectName, the default, gives the same response as sending no groupBy. projectName,personName also gives each project children: the figures under it for each person or placeholder, and for its other expenses, as the Project report (new) in the app shows them. See children. It can\&#39;t be sent with periodType, as the children aren\&#39;t split into periods. With projectName,personName, a page holds at most 10 projects: a larger limit, the default included, is lowered to 10, and more than 10 different ids get a 400. The page\&#39;s projects get their children from one more query, so the page takes longer.
+         * @param {Array<ListProjectReportsFieldsEnum>} [fields] The fields to give. Without fields, the response has every field, the columns of the report\&#39;s Overview in the app. Repeat the parameter for each name, as with ids. id and name always come, named or not. kind on each child, and startDate and endDate on each period, always come too, but fields doesn\&#39;t take their names. metrics and children come whenever the request gives them, even when fields names nothing in them. The names apply to the rows, each period in metrics, and each child and its periods, so a name only some of them have is fine. A field the caller can\&#39;t see is left out and named in hiddenFields, as without fields. Asking for fewer fields makes the response smaller, not the report faster.
+         * @param {boolean} [includeArchived] true lists archived projects as well as active ones. Defaults to false, active projects only, unlike GET /projects and /reports/people, where it defaults to true. Send the same value on every page: a cursor made with a different one gets a 400. Can\&#39;t be sent with ids, which lists archived projects anyway.
+         * @param {Array<boolean>} [isConfirmed] true lists confirmed projects, false lists tentative projects, and isConfirmed&#x3D;true&amp;isConfirmed&#x3D;false lists both. Send it at most 2 times. Defaults to true, confirmed projects only, unlike GET /projects, which lists both. On a tentative project, a day before today counts nothing. Can\&#39;t be sent with ids, which lists tentative projects anyway. Send the same values on every page: a cursor made with different ones gets a 400.
+         * @param {Array<number>} [clientId] Only projects of these clients. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [teamId] Only projects whose team is one of these, the team set on the project itself. A project with no team never matches, and there is no value for \&quot;no team\&quot;. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<ListProjectReportsPricingModelEnum>} [pricingModel] Only projects with this pricing model: tm for Time and Materials, fp for Fixed Price, nb for Non-Billable, as pricingModel on each project gives it. Repeat the parameter to match any of several, at most 3 times. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400.
+         * @param {Array<number>} [tagId] Only projects that hold one of these project tags, as GET /project-tags gives them. A tag matches by its name ignoring case, as in the app, so a project holding another tag whose name differs only in case matches too. An archived tag still matches the projects that hold it. The id of a people tag, from GET /people-tags, matches nothing. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [managerId] Only projects that one of these users manages, as in the app: a user who is one of the project\&#39;s own managers, or a project manager of its team, the team set on the project itself. The values are user ids, as GET /users gives them, not people ids. A project with no team matches only through its own managers. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        listProjectReports: async (acceptVersion, cursor, limit, ids, today, startDate, endDate, periodType, groupBy, fields, includeArchived, isConfirmed, clientId, teamId, pricingModel, tagId, managerId, options = {}) => {
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('listProjectReports', 'acceptVersion', acceptVersion);
+            const localVarPath = `/reports/projects/`;
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'GET' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            if (cursor !== undefined) {
+                localVarQueryParameter['cursor'] = cursor;
+            }
+            if (limit !== undefined) {
+                localVarQueryParameter['limit'] = limit;
+            }
+            if (ids) {
+                localVarQueryParameter['ids'] = ids;
+            }
+            if (today !== undefined) {
+                localVarQueryParameter['today'] = (today instanceof Date) ?
+                    today.toISOString().substring(0, 10) :
+                    today;
+            }
+            if (startDate !== undefined) {
+                localVarQueryParameter['startDate'] = (startDate instanceof Date) ?
+                    startDate.toISOString().substring(0, 10) :
+                    startDate;
+            }
+            if (endDate !== undefined) {
+                localVarQueryParameter['endDate'] = (endDate instanceof Date) ?
+                    endDate.toISOString().substring(0, 10) :
+                    endDate;
+            }
+            if (periodType !== undefined) {
+                localVarQueryParameter['periodType'] = periodType;
+            }
+            if (groupBy !== undefined) {
+                localVarQueryParameter['groupBy'] = groupBy;
+            }
+            if (fields) {
+                localVarQueryParameter['fields'] = fields;
+            }
+            if (includeArchived !== undefined) {
+                localVarQueryParameter['includeArchived'] = includeArchived;
+            }
+            if (isConfirmed) {
+                localVarQueryParameter['isConfirmed'] = isConfirmed;
+            }
+            if (clientId) {
+                localVarQueryParameter['clientId'] = clientId;
+            }
+            if (teamId) {
+                localVarQueryParameter['teamId'] = teamId;
+            }
+            if (pricingModel) {
+                localVarQueryParameter['pricingModel'] = pricingModel;
+            }
+            if (tagId) {
+                localVarQueryParameter['tagId'] = tagId;
+            }
+            if (managerId) {
+                localVarQueryParameter['managerId'] = managerId;
+            }
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
          *
          * @summary List role rates for a project
          * @param {number} projectId
          * @param {ListProjectRoleRatesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listProjectRoleRates: async (projectId, acceptVersion, cursor, limit, options = {}) => {
+        listProjectRoleRates: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
             (0, common_1.assertParamExists)('listProjectRoleRates', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
@@ -6793,6 +7752,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (modifiedAfter !== undefined) {
+                for (const [key, value] of Object.entries(modifiedAfter)) {
+                    localVarQueryParameter[key] = value;
+                }
             }
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
@@ -6917,16 +7881,20 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * List all project workstreams across all projects
+         * List which workstreams are on which projects, across all projects or only those in `projectId`. Each row is a project and workstream id; read the workstream itself with its id.
          * @summary List project workstreams
+         * @param {boolean} includeArchived Set to false to leave out workstreams of archived projects.
          * @param {ListProjectWorkstreamsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listProjectWorkstreams: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
+        listProjectWorkstreams: async (includeArchived, acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
+            // verify required parameter 'includeArchived' is not null or undefined
+            (0, common_1.assertParamExists)('listProjectWorkstreams', 'includeArchived', includeArchived);
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listProjectWorkstreams', 'acceptVersion', acceptVersion);
             const localVarPath = `/project-workstreams/`;
@@ -6947,6 +7915,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (projectId) {
+                localVarQueryParameter['projectId'] = projectId;
+            }
+            if (includeArchived !== undefined) {
+                localVarQueryParameter['includeArchived'] = includeArchived;
             }
             if (modifiedAfter !== undefined) {
                 for (const [key, value] of Object.entries(modifiedAfter)) {
@@ -7019,21 +7993,25 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * See `GET /people/{id}/projects` for all projects by person
+         * List projects, optionally only those of the clients in `clientId` or with the people in `personId` as members. Template projects are left out.
          * @summary List projects
          * @param {boolean} includeArchived
          * @param {ListProjectsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
-         * @param {ListProjectsSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id
-         * @param {ListProjectsOrderEnum} [order] Sort order: asc or desc
+         * @param {boolean} [includeTotal] If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it.
+         * @param {ListProjectsSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id. Defaults to id, or to best match first when &#x60;query&#x60; is sent.
+         * @param {ListProjectsOrderEnum} [order] Sort order: asc or desc. Ignored when &#x60;query&#x60; is sent without &#x60;sortBy&#x60;.
+         * @param {string} [query] Find rows by a name as a person would type it, matched on project name. Tolerates typos, a different word order, missing accents and part of a name, but not nicknames (\&quot;Bill\&quot; for \&quot;William\&quot;). One literal term of 2 to 100 characters, with no wildcards or operators; very short terms match unreliably. Combines with every other filter. Results come back best match first, all in one response of up to &#x60;limit&#x60; rows with no &#x60;nextCursor&#x60;; send &#x60;sortBy&#x60; to order and page them like any other list. The response has no score: when more than one result is a plausible match, ask the user which they meant rather than picking one.
+         * @param {Array<number>} [clientId] Only rows for these clients. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [personId] Only projects that have these people or placeholders as members. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {string} [externalId] External ID value
          * @param {string} [name] Case-insensitive substring match on project name (e.g. &#x60;Acme&#x60;).
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listProjects: async (includeArchived, acceptVersion, cursor, limit, sortBy, order, modifiedAfter, externalId, name, options = {}) => {
+        listProjects: async (includeArchived, acceptVersion, cursor, limit, includeTotal, sortBy, order, query, clientId, personId, modifiedAfter, externalId, name, options = {}) => {
             // verify required parameter 'includeArchived' is not null or undefined
             (0, common_1.assertParamExists)('listProjects', 'includeArchived', includeArchived);
             // verify required parameter 'acceptVersion' is not null or undefined
@@ -7057,14 +8035,26 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
             }
+            if (includeTotal !== undefined) {
+                localVarQueryParameter['includeTotal'] = includeTotal;
+            }
             if (sortBy !== undefined) {
                 localVarQueryParameter['sortBy'] = sortBy;
             }
             if (order !== undefined) {
                 localVarQueryParameter['order'] = order;
             }
+            if (query !== undefined) {
+                localVarQueryParameter['query'] = query;
+            }
             if (includeArchived !== undefined) {
                 localVarQueryParameter['includeArchived'] = includeArchived;
+            }
+            if (clientId) {
+                localVarQueryParameter['clientId'] = clientId;
+            }
+            if (personId) {
+                localVarQueryParameter['personId'] = personId;
             }
             if (modifiedAfter !== undefined) {
                 for (const [key, value] of Object.entries(modifiedAfter)) {
@@ -7622,16 +8612,17 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * See `POST /invitations` for creating users
+         * See `POST /invitations` for creating users. `order` is ignored: users are always listed by id, ascending.
          * @summary List users
          * @param {ListUsersAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
          * @param {ModifiedAfter} [modifiedAfter]
+         * @param {ListUsersOrderEnum} [order] Ignored. Accepted for compatibility: users are always listed by id, ascending.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listUsers: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
+        listUsers: async (acceptVersion, cursor, limit, modifiedAfter, order, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listUsers', 'acceptVersion', acceptVersion);
             const localVarPath = `/users/`;
@@ -7658,6 +8649,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
                     localVarQueryParameter[key] = value;
                 }
             }
+            if (order !== undefined) {
+                localVarQueryParameter['order'] = order;
+            }
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
@@ -7671,16 +8665,17 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         *
+         * List the account\'s views, or only the views allocated to the users in `userId`. `userId` needs Allocated Views to be enabled for the account.
          * @summary List views
          * @param {ListViewsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [userId] Only views allocated to these users. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        listViews: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
+        listViews: async (acceptVersion, cursor, limit, userId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
             (0, common_1.assertParamExists)('listViews', 'acceptVersion', acceptVersion);
             const localVarPath = `/views/`;
@@ -7701,6 +8696,9 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             }
             if (limit !== undefined) {
                 localVarQueryParameter['limit'] = limit;
+            }
+            if (userId) {
+                localVarQueryParameter['userId'] = userId;
             }
             if (modifiedAfter !== undefined) {
                 for (const [key, value] of Object.entries(modifiedAfter)) {
@@ -8087,8 +9085,56 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * Returns Actual with updated minutes. Creates a new actual when there is none to update [Learn more](https://developer.runn.io/docs/actuals-notes).
-         * @summary Update an actual
+         * Moves a phase to a new start date and moves its assignments by the same number of weekdays, keeping each assignment\'s own weekday length. Assignments marked as non-working days stay where they are, and actuals are never moved. The whole move is applied in one transaction, so either every date changes or none does. To change a phase\'s dates without touching its assignments, use `PATCH /projects/{projectId}/phases/{phaseId}` instead. This endpoint is in limited release and returns 403 for accounts without access. Please contact help@runn.io if you\'d like to use it.
+         * @summary Reschedule a phase and its assignments (beta)
+         * @param {number} projectId
+         * @param {number} phaseId
+         * @param {RescheduleProjectPhaseAcceptVersionEnum} acceptVersion
+         * @param {RescheduleProjectPhaseRequest} rescheduleProjectPhaseRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        rescheduleProjectPhase: async (projectId, phaseId, acceptVersion, rescheduleProjectPhaseRequest, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('rescheduleProjectPhase', 'projectId', projectId);
+            // verify required parameter 'phaseId' is not null or undefined
+            (0, common_1.assertParamExists)('rescheduleProjectPhase', 'phaseId', phaseId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('rescheduleProjectPhase', 'acceptVersion', acceptVersion);
+            // verify required parameter 'rescheduleProjectPhaseRequest' is not null or undefined
+            (0, common_1.assertParamExists)('rescheduleProjectPhase', 'rescheduleProjectPhaseRequest', rescheduleProjectPhaseRequest);
+            const localVarPath = `/projects/{projectId}/phases/{phaseId}/reschedule`
+                .replace('{projectId}', encodeURIComponent(String(projectId)))
+                .replace('{phaseId}', encodeURIComponent(String(phaseId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'PATCH' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(rescheduleProjectPhaseRequest, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * Adds minutes to an existing actual. If no actual matches the date, project, person, role, and workstream, a new one is created. To overwrite the existing minutes instead of adding to them, use [Create or overwrite an actual](https://developer.runn.io/reference/post_actuals). When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
+         * @summary Create or add to an existing actual
          * @param {UpdateActualTimeEntryAcceptVersionEnum} acceptVersion
          * @param {ActualTimeEntry} actualTimeEntry
          * @param {*} [options] Override http request option.
@@ -8304,6 +9350,46 @@ const DefaultApiAxiosParamCreator = function (configuration) {
         },
         /**
          *
+         * @summary Update the level of a person or placeholder\'s skill
+         * @param {UpdatePeopleSkillAcceptVersionEnum} acceptVersion
+         * @param {UpdatePeopleSkillRequest} updatePeopleSkillRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        updatePeopleSkill: async (acceptVersion, updatePeopleSkillRequest, options = {}) => {
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('updatePeopleSkill', 'acceptVersion', acceptVersion);
+            // verify required parameter 'updatePeopleSkillRequest' is not null or undefined
+            (0, common_1.assertParamExists)('updatePeopleSkill', 'updatePeopleSkillRequest', updatePeopleSkillRequest);
+            const localVarPath = `/people/skills/`;
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'PATCH' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePeopleSkillRequest, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         *
          * @summary Update a people tag
          * @param {number} peopleTagId
          * @param {UpdatePeopleTagAcceptVersionEnum} acceptVersion
@@ -8347,7 +9433,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
-         * To add a new role or job title to a person, see POST /people/{personId}/contracts
+         * To add a new role or job title to a person, see POST /people/{personId}/contracts. Archiving a person (isArchived: true) fails while they have ongoing or future contracts. Add an end date to each ongoing contract via PATCH /people/{personId}/contracts/{contractId}, and delete any contract that starts in the future via DELETE /people/{personId}/contracts/{contractId}, before archiving. Setting holidaysGroupId moves the person to that holidays group, and null removes them from their group; either way the person\'s holiday time offs from today onwards are replaced to match, single-day leave on a new holiday date is removed, work scheduled on a date that stops being a holiday becomes normal work (or is removed when other work in the same project, role and workstream already covers it, and also in the same phase when phase rescheduling is on for the account), and past time offs are kept.
          * @summary Update a person or placeholder
          * @param {number} personId
          * @param {UpdatePersonAcceptVersionEnum} acceptVersion
@@ -8429,6 +9515,54 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * Update one of a person\'s contracts. Adding an end date to an ongoing contract here lets the person be archived (see PATCH /people/{personId}).
+         * @summary Update a contract for a person
+         * @param {number} personId
+         * @param {number} contractId
+         * @param {UpdatePersonContractAcceptVersionEnum} acceptVersion
+         * @param {UpdatePersonContractRequest} updatePersonContractRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        updatePersonContract: async (personId, contractId, acceptVersion, updatePersonContractRequest, options = {}) => {
+            // verify required parameter 'personId' is not null or undefined
+            (0, common_1.assertParamExists)('updatePersonContract', 'personId', personId);
+            // verify required parameter 'contractId' is not null or undefined
+            (0, common_1.assertParamExists)('updatePersonContract', 'contractId', contractId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('updatePersonContract', 'acceptVersion', acceptVersion);
+            // verify required parameter 'updatePersonContractRequest' is not null or undefined
+            (0, common_1.assertParamExists)('updatePersonContract', 'updatePersonContractRequest', updatePersonContractRequest);
+            const localVarPath = `/people/{personId}/contracts/{contractId}`
+                .replace('{personId}', encodeURIComponent(String(personId)))
+                .replace('{contractId}', encodeURIComponent(String(contractId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'PATCH' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonContractRequest, localVarRequestOptions, configuration);
             return {
                 url: (0, common_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
@@ -8987,6 +10121,54 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
+         * Change the minutes, or the amount, budgeted for a role on a phase. To remove the budget, delete the phase budget role. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Update a phase budget role
+         * @param {number} projectId
+         * @param {number} phaseBudgetRoleId
+         * @param {UpdateProjectPhaseBudgetRoleAcceptVersionEnum} acceptVersion
+         * @param {UpdateProjectPhaseBudgetRoleRequest} updateProjectPhaseBudgetRoleRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        updateProjectPhaseBudgetRole: async (projectId, phaseBudgetRoleId, acceptVersion, updateProjectPhaseBudgetRoleRequest, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('updateProjectPhaseBudgetRole', 'projectId', projectId);
+            // verify required parameter 'phaseBudgetRoleId' is not null or undefined
+            (0, common_1.assertParamExists)('updateProjectPhaseBudgetRole', 'phaseBudgetRoleId', phaseBudgetRoleId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('updateProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
+            // verify required parameter 'updateProjectPhaseBudgetRoleRequest' is not null or undefined
+            (0, common_1.assertParamExists)('updateProjectPhaseBudgetRole', 'updateProjectPhaseBudgetRoleRequest', updateProjectPhaseBudgetRoleRequest);
+            const localVarPath = `/projects/{projectId}/phase-budget-roles/{phaseBudgetRoleId}`
+                .replace('{projectId}', encodeURIComponent(String(projectId)))
+                .replace('{phaseBudgetRoleId}', encodeURIComponent(String(phaseBudgetRoleId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'PATCH' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateProjectPhaseBudgetRoleRequest, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
          *
          * @summary Update a rate for a role on a project
          * @param {number} projectId
@@ -9523,6 +10705,50 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             };
         },
         /**
+         * Currently supports updating people team access for restricted people managers.
+         * @summary Update a user
+         * @param {number} userId
+         * @param {UpdateUserAcceptVersionEnum} acceptVersion
+         * @param {UpdateUserRequest} updateUserRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        updateUser: async (userId, acceptVersion, updateUserRequest, options = {}) => {
+            // verify required parameter 'userId' is not null or undefined
+            (0, common_1.assertParamExists)('updateUser', 'userId', userId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('updateUser', 'acceptVersion', acceptVersion);
+            // verify required parameter 'updateUserRequest' is not null or undefined
+            (0, common_1.assertParamExists)('updateUser', 'updateUserRequest', updateUserRequest);
+            const localVarPath = `/users/{userId}`
+                .replace('{userId}', encodeURIComponent(String(userId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'PATCH' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateUserRequest, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
          *
          * @summary Update a workstream
          * @param {number} workstreamId
@@ -9561,6 +10787,50 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateWorkstreamRequest, localVarRequestOptions, configuration);
+            return {
+                url: (0, common_1.toPathString)(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * Budget minutes, or amounts, for several roles on phases of a project in one call: a phase and role with no budget yet gets one, and an existing one is updated. All or nothing: if any value is invalid, nothing is saved and a 400 lists every invalid value by its index in `values`, as the other bulk endpoints do. A body that doesn\'t match the schema (a missing field, a wrong type or a null) is refused before the values are checked, with those problems only. A phase and role may appear once per call. Returns the phase budget roles in the order of `values`. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Create or update phase budget roles in bulk
+         * @param {number} projectId
+         * @param {UpsertProjectPhaseBudgetRolesBulkAcceptVersionEnum} acceptVersion
+         * @param {UpsertProjectPhaseBudgetRolesBulkRequest} upsertProjectPhaseBudgetRolesBulkRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        upsertProjectPhaseBudgetRolesBulk: async (projectId, acceptVersion, upsertProjectPhaseBudgetRolesBulkRequest, options = {}) => {
+            // verify required parameter 'projectId' is not null or undefined
+            (0, common_1.assertParamExists)('upsertProjectPhaseBudgetRolesBulk', 'projectId', projectId);
+            // verify required parameter 'acceptVersion' is not null or undefined
+            (0, common_1.assertParamExists)('upsertProjectPhaseBudgetRolesBulk', 'acceptVersion', acceptVersion);
+            // verify required parameter 'upsertProjectPhaseBudgetRolesBulkRequest' is not null or undefined
+            (0, common_1.assertParamExists)('upsertProjectPhaseBudgetRolesBulk', 'upsertProjectPhaseBudgetRolesBulkRequest', upsertProjectPhaseBudgetRolesBulkRequest);
+            const localVarPath = `/projects/{projectId}/phase-budget-roles/bulk/`
+                .replace('{projectId}', encodeURIComponent(String(projectId)));
+            // use dummy base URL string because the URL constructor only accepts absolute URLs.
+            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            let baseOptions;
+            if (configuration) {
+                baseOptions = configuration.baseOptions;
+            }
+            const localVarRequestOptions = Object.assign(Object.assign({ method: 'POST' }, baseOptions), options);
+            const localVarHeaderParameter = {};
+            const localVarQueryParameter = {};
+            // authentication bearerAuth required
+            // http bearer authentication required
+            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+            localVarHeaderParameter['Accept'] = 'application/json';
+            if (acceptVersion != null) {
+                localVarHeaderParameter['accept-version'] = String(acceptVersion);
+            }
+            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
+            localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
+            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(upsertProjectPhaseBudgetRolesBulkRequest, localVarRequestOptions, configuration);
             return {
                 url: (0, common_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
@@ -9747,8 +11017,8 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * Minutes values represent the total time for a day and overwrite any previous actual on the same day (for the same project/person/role/workstream). [Learn more](https://developer.runn.io/docs/actuals-notes).
-         * @summary Create or update an actual
+         * Actuals are matched on date, project, person, role, and workstream. Minutes values represent the total time for the day and overwrite any previous actual with the same `date`, `projectId`, `personId`, `roleId`, and `workstreamId`. When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
+         * @summary Create or overwrite an actual
          * @param {CreateActualAcceptVersionEnum} acceptVersion
          * @param {ActualInput} actualInput
          * @param {*} [options] Override http request option.
@@ -9763,8 +11033,8 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * Create or update up to 100 \'actuals\' in a single API call. [Learn more](https://developer.runn.io/docs/actuals-notes).
-         * @summary Create or update actuals in bulk
+         * Create or overwrite up to 100 \'actuals\' in a single API call. Each actual is matched on date, project, person, role, and workstream, and its minutes overwrite any previous actual for that combination. [Learn more](https://developer.runn.io/docs/actuals-notes).
+         * @summary Create or overwrite actuals in bulk
          * @param {CreateActualsBulkAcceptVersionEnum} acceptVersion
          * @param {CreateActualsBulkRequest} createActualsBulkRequest
          * @param {*} [options] Override http request option.
@@ -9779,7 +11049,7 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * Creates a new assignment and returns a list of assignments. If the specified time period of the assignment overlaps with scheduled leave, the assignment is split into multiple segments. Each segment is returned as a separate assignment in the response.
+         * Creates a new assignment covering every working day between `startDate` and `endDate`, and returns it in an array. The same `minutesPerDay` applies to each of those days, and is never derived from the person\'s contract. For people, `minutesPerDay` must be between 0 and 1440; placeholders can go up to 99999999. [Learn more](https://developer.runn.io/docs/assignments).
          * @summary Create an assignment
          * @param {CreateAssignmentAcceptVersionEnum} acceptVersion
          * @param {CreateAssignmentRequest} createAssignmentRequest
@@ -9844,6 +11114,22 @@ const DefaultApiFp = function (configuration) {
         },
         /**
          *
+         * @summary Add a new contract to a person
+         * @param {CreateContractAcceptVersionEnum} acceptVersion
+         * @param {CreateContractRequest} createContractRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async createContract(acceptVersion, createContractRequest, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.createContract(acceptVersion, createContractRequest, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         *
          * @summary Create a date custom field
          * @param {CreateDateCustomFieldAcceptVersionEnum} acceptVersion
          * @param {CreateDateCustomFieldRequest} createDateCustomFieldRequest
@@ -9856,22 +11142,6 @@ const DefaultApiFp = function (configuration) {
             const localVarAxiosArgs = await localVarAxiosParamCreator.createDateCustomField(acceptVersion, createDateCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
-        },
-        /**
-         *
-         * @summary Create a holiday time off
-         * @param {CreateHolidayTimeOffAcceptVersionEnum} acceptVersion
-         * @param {TimeOffHolidayInput} timeOffHolidayInput
-         * @param {*} [options] Override http request option.
-         * @throws {RequiredError}
-         */
-        async createHolidayTimeOff(acceptVersion, timeOffHolidayInput, options) {
-            var _a, _b;
-            var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.createHolidayTimeOff(acceptVersion, timeOffHolidayInput, options);
-            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createHolidayTimeOff']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
@@ -9940,6 +11210,22 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
+         * Adds every skill in the list or none: if one entry names a person or skill that doesn\'t exist, or a skill the person already has, nothing is added and the error names the entries. Use it for one person and one skill, or to give several people a skill in one request.
+         * @summary Add skills to people or placeholders
+         * @param {CreatePeopleSkillsAcceptVersionEnum} acceptVersion
+         * @param {Array<CreatePeopleSkillsRequestInner>} createPeopleSkillsRequestInner
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async createPeopleSkills(acceptVersion, createPeopleSkillsRequestInner, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.createPeopleSkills(acceptVersion, createPeopleSkillsRequestInner, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createPeopleSkills']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
          *
          * @summary Create a people tag
          * @param {CreatePeopleTagAcceptVersionEnum} acceptVersion
@@ -9989,7 +11275,7 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * Also creates a contract that defaults to the role cost. Please note that placeholders with no project or assignments will be deleted within 24 hours.
+         * Also creates a contract that defaults to the role cost. Please note that placeholders that are not assigned to a project will be deleted within 24 hours.
          * @summary Create a placeholder
          * @param {CreatePlaceholderAcceptVersionEnum} acceptVersion
          * @param {CreatePlaceholderRequest} createPlaceholderRequest
@@ -10103,6 +11389,40 @@ const DefaultApiFp = function (configuration) {
             const localVarAxiosArgs = await localVarAxiosParamCreator.createProjectPhase(projectId, acceptVersion, createProjectPhaseRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * Budget minutes, or an amount, for a role on a phase of a project, or on its \'No Phase\' budget with a null phaseId. A second budget for the same phase and role is a conflict: update it instead. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Create a phase budget role
+         * @param {number} projectId
+         * @param {CreateProjectPhaseBudgetRoleAcceptVersionEnum} acceptVersion
+         * @param {CreateProjectPhaseBudgetRoleRequest} createProjectPhaseBudgetRoleRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async createProjectPhaseBudgetRole(projectId, acceptVersion, createProjectPhaseBudgetRoleRequest, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.createProjectPhaseBudgetRole(projectId, acceptVersion, createProjectPhaseBudgetRoleRequest, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * Set a role\'s rate on the project, overriding the rate card. 409 if it has one. A role not yet on the project is added to it, with no hours, so the app lists the rate.
+         * @summary Create a rate for a role on a project
+         * @param {number} projectId
+         * @param {CreateProjectRateAcceptVersionEnum} acceptVersion
+         * @param {CreateProjectRateRequest} createProjectRateRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async createProjectRate(projectId, acceptVersion, createProjectRateRequest, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.createProjectRate(projectId, acceptVersion, createProjectRateRequest, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProjectRate']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
@@ -10300,6 +11620,22 @@ const DefaultApiFp = function (configuration) {
         },
         /**
          *
+         * @summary Delete a contract
+         * @param {number} contractId
+         * @param {DeleteContractAcceptVersionEnum} acceptVersion
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async deleteContract(contractId, acceptVersion, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.deleteContract(contractId, acceptVersion, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         *
          * @summary Delete a date custom field
          * @param {number} dateFieldId
          * @param {DeleteDateCustomFieldAcceptVersionEnum} acceptVersion
@@ -10312,22 +11648,6 @@ const DefaultApiFp = function (configuration) {
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteDateCustomField(dateFieldId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
-        },
-        /**
-         *
-         * @summary Delete a holiday time off
-         * @param {number} timeOffId The unique identifier for the time-off.
-         * @param {DeleteHolidayTimeOffAcceptVersionEnum} acceptVersion
-         * @param {*} [options] Override http request option.
-         * @throws {RequiredError}
-         */
-        async deleteHolidayTimeOff(timeOffId, acceptVersion, options) {
-            var _a, _b;
-            var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.deleteHolidayTimeOff(timeOffId, acceptVersion, options);
-            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteHolidayTimeOff']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
@@ -10376,6 +11696,23 @@ const DefaultApiFp = function (configuration) {
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteLeaveTimeOffsBulk(acceptVersion, deleteLeaveTimeOffsBulkRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteLeaveTimeOffsBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         *
+         * @summary Remove a skill from a person or placeholder
+         * @param {number} personId
+         * @param {number} skillId
+         * @param {DeletePeopleSkillAcceptVersionEnum} acceptVersion
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async deletePeopleSkill(personId, skillId, acceptVersion, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.deletePeopleSkill(personId, skillId, acceptVersion, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deletePeopleSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
@@ -10480,6 +11817,23 @@ const DefaultApiFp = function (configuration) {
         },
         /**
          *
+         * @summary Delete an other expense on a project
+         * @param {number} projectId
+         * @param {number} otherExpenseId
+         * @param {DeleteProjectOtherExpenseAcceptVersionEnum} acceptVersion
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async deleteProjectOtherExpense(projectId, otherExpenseId, acceptVersion, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectOtherExpense(projectId, otherExpenseId, acceptVersion, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectOtherExpense']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         *
          * @summary Delete a phase for a project
          * @param {number} projectId
          * @param {number} phaseId
@@ -10493,6 +11847,57 @@ const DefaultApiFp = function (configuration) {
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectPhase(projectId, phaseId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * Remove the budget for a role on a phase. The role stays on the project. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Delete a phase budget role
+         * @param {number} projectId
+         * @param {number} phaseBudgetRoleId
+         * @param {DeleteProjectPhaseBudgetRoleAcceptVersionEnum} acceptVersion
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async deleteProjectPhaseBudgetRole(projectId, phaseBudgetRoleId, acceptVersion, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectPhaseBudgetRole(projectId, phaseBudgetRoleId, acceptVersion, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * Remove several phase budget roles of a project in one call. Every id must be a phase budget role of the project, or nothing is removed and a 404 lists every id that isn\'t. The roles stay on the project. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Delete phase budget roles in bulk
+         * @param {number} projectId
+         * @param {DeleteProjectPhaseBudgetRolesBulkAcceptVersionEnum} acceptVersion
+         * @param {DeleteProjectPhaseBudgetRolesBulkRequest} deleteProjectPhaseBudgetRolesBulkRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async deleteProjectPhaseBudgetRolesBulk(projectId, acceptVersion, deleteProjectPhaseBudgetRolesBulkRequest, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectPhaseBudgetRolesBulk(projectId, acceptVersion, deleteProjectPhaseBudgetRolesBulkRequest, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectPhaseBudgetRolesBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * The role falls back to the rate card. 409 if people on the project have the role.
+         * @summary Delete a rate for a role on a project
+         * @param {number} projectId
+         * @param {number} projectRateId
+         * @param {DeleteProjectRateAcceptVersionEnum} acceptVersion
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async deleteProjectRate(projectId, projectRateId, acceptVersion, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectRate(projectId, projectRateId, acceptVersion, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectRate']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
@@ -10657,7 +12062,7 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * Get information about the currently authenticated user.
+         * Get information about the currently authenticated token and the account it acts on.
          * @summary Who am I?
          * @param {GetCurrentUserAcceptVersionEnum} acceptVersion
          * @param {*} [options] Override http request option.
@@ -10791,7 +12196,7 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * Get a report for a person containing data from the People Overview Report. Available under the Advanced Plan only. Contact help@runn.io to request beta access.
+         * Get a report for a person containing data from the People Overview Report. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
          * @summary Show metrics (beta)
          * @param {number} personId
          * @param {GetPersonReportAcceptVersionEnum} acceptVersion
@@ -10896,7 +12301,24 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * Get a report for a project containing data from the Project Overview report. Available under the Advanced Plan only. Contact help@runn.io to request beta access.
+         * Get the budget for a role on a phase of a project, or on its \'No Phase\' budget when phaseId is null. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Get a phase budget role
+         * @param {number} projectId
+         * @param {number} phaseBudgetRoleId
+         * @param {GetProjectPhaseBudgetRoleAcceptVersionEnum} acceptVersion
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async getProjectPhaseBudgetRole(projectId, phaseBudgetRoleId, acceptVersion, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.getProjectPhaseBudgetRole(projectId, phaseBudgetRoleId, acceptVersion, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * Get a report for a project containing data from the Project Overview Report. Tentative projects are included: as in the in-app report, hours scheduled before today are treated as not having materialised and are excluded from a tentative project\'s metrics, while actuals logged before today still count. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
          * @summary Show metrics (beta)
          * @param {number} projectId
          * @param {GetProjectReportAcceptVersionEnum} acceptVersion
@@ -11080,6 +12502,7 @@ const DefaultApiFp = function (configuration) {
          * @param {ListActualsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {boolean} [includeTotal] If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it.
          * @param {ListActualsSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id
          * @param {ListActualsOrderEnum} [order] Sort order: asc or desc
          * @param {string} [minDate] Start date to filter by. Format: YYYY-MM-DD
@@ -11092,20 +12515,21 @@ const DefaultApiFp = function (configuration) {
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listActuals(acceptVersion, cursor, limit, sortBy, order, minDate, maxDate, projectId, roleId, personId, workstreamId, modifiedAfter, options) {
+        async listActuals(acceptVersion, cursor, limit, includeTotal, sortBy, order, minDate, maxDate, projectId, roleId, personId, workstreamId, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listActuals(acceptVersion, cursor, limit, sortBy, order, minDate, maxDate, projectId, roleId, personId, workstreamId, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listActuals(acceptVersion, cursor, limit, includeTotal, sortBy, order, minDate, maxDate, projectId, roleId, personId, workstreamId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listActuals']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * Get a list of assignments, paginated
+         * Get a list of assignments, paginated. [Learn more](https://developer.runn.io/docs/assignments).
          * @summary List assignments
          * @param {ListAssignmentsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {boolean} [includeTotal] If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it.
          * @param {ListAssignmentsSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id
          * @param {ListAssignmentsOrderEnum} [order] Sort order: asc or desc
          * @param {number} [personId]
@@ -11117,28 +12541,29 @@ const DefaultApiFp = function (configuration) {
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listAssignments(acceptVersion, cursor, limit, sortBy, order, personId, roleId, projectId, startDate, endDate, modifiedAfter, options) {
+        async listAssignments(acceptVersion, cursor, limit, includeTotal, sortBy, order, personId, roleId, projectId, startDate, endDate, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listAssignments(acceptVersion, cursor, limit, sortBy, order, personId, roleId, projectId, startDate, endDate, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listAssignments(acceptVersion, cursor, limit, includeTotal, sortBy, order, personId, roleId, projectId, startDate, endDate, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listAssignments']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * List all budget roles across all projects
+         * List budget roles across all projects, or only those of the projects in `projectId`.
          * @summary List budget roles
          * @param {ListBudgetRolesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listBudgetRoles(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listBudgetRoles(acceptVersion, cursor, limit, projectId, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listBudgetRoles(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listBudgetRoles(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11203,21 +12628,22 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * See GET /people/{personId}/contracts to view all contracts for a specific person. See POST /people/{personId}/contracts to create a new contract for a person
+         * List contracts across all people, or only those of the people in `personId`.
          * @summary List contracts
          * @param {ListContractsSortByEnum} sortBy
          * @param {ListContractsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [personId] Only rows for these people. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {SortOrder} [order]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listContracts(sortBy, acceptVersion, cursor, limit, modifiedAfter, order, options) {
+        async listContracts(sortBy, acceptVersion, cursor, limit, personId, modifiedAfter, order, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listContracts(sortBy, acceptVersion, cursor, limit, modifiedAfter, order, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listContracts(sortBy, acceptVersion, cursor, limit, personId, modifiedAfter, order, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listContracts']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11241,7 +12667,7 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * Get a list of events that have occurred. Expand the RESPONSES (200) panel below to see supported events from live accounts. Test accounts are not supported. More events will be added in the future.
+         * Get a list of events that have occurred. Expand the RESPONSES (200) panel below to see supported events. Test accounts are not supported. More events will be added in the future.
          * @summary List events
          * @param {ListEventsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
@@ -11344,6 +12770,7 @@ const DefaultApiFp = function (configuration) {
          * @param {ListLeaveTimeOffsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {boolean} [includeTotal] If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it.
          * @param {SortOrder} [order]
          * @param {number} [personId]
          * @param {string} [startDate] Format: YYYY-MM-DD
@@ -11352,28 +12779,31 @@ const DefaultApiFp = function (configuration) {
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listLeaveTimeOffs(sortBy, acceptVersion, cursor, limit, order, personId, startDate, endDate, modifiedAfter, options) {
+        async listLeaveTimeOffs(sortBy, acceptVersion, cursor, limit, includeTotal, order, personId, startDate, endDate, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listLeaveTimeOffs(sortBy, acceptVersion, cursor, limit, order, personId, startDate, endDate, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listLeaveTimeOffs(sortBy, acceptVersion, cursor, limit, includeTotal, order, personId, startDate, endDate, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listLeaveTimeOffs']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * List all milestones across all projects
+         * List milestones across all projects, or only those of the projects in `projectId`. Milestones of template projects are left out unless `projectId` names the template.
          * @summary List project milestones
          * @param {ListMilestonesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
+         * @param {string} [startDate] Milestones on this date or later. Format: YYYY-MM-DD.
+         * @param {string} [endDate] Milestones on this date or earlier. Format: YYYY-MM-DD.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listMilestones(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listMilestones(acceptVersion, cursor, limit, projectId, startDate, endDate, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listMilestones(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listMilestones(acceptVersion, cursor, limit, projectId, startDate, endDate, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listMilestones']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11385,31 +12815,33 @@ const DefaultApiFp = function (configuration) {
          * @param {ListNotesForProjectAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listNotesForProject(projectId, acceptVersion, cursor, limit, options) {
+        async listNotesForProject(projectId, acceptVersion, cursor, limit, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listNotesForProject(projectId, acceptVersion, cursor, limit, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listNotesForProject(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listNotesForProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * List all other expenses across all projects
+         * List other expenses across all projects, or only those of the projects in `projectId`.
          * @summary List other expenses
          * @param {ListOtherExpensesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listOtherExpenses(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listOtherExpenses(acceptVersion, cursor, limit, projectId, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listOtherExpenses(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listOtherExpenses(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listOtherExpenses']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11417,12 +12849,18 @@ const DefaultApiFp = function (configuration) {
         /**
          *
          * @summary List people
+         * @param {boolean} includeArchived Set to false to leave out archived people.
          * @param {ListPeopleAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
-         * @param {ListPeopleSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id
-         * @param {ListPeopleOrderEnum} [order] Sort order: asc or desc
-         * @param {boolean} [includePlaceholders]
+         * @param {boolean} [includeTotal] If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it.
+         * @param {ListPeopleSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id. Defaults to id, or to best match first when &#x60;query&#x60; is sent.
+         * @param {ListPeopleOrderEnum} [order] Sort order: asc or desc. Ignored when &#x60;query&#x60; is sent without &#x60;sortBy&#x60;.
+         * @param {string} [query] Find rows by a name as a person would type it, matched on first and last name together, and on email. Tolerates typos, a different word order, missing accents and part of a name, but not nicknames (\&quot;Bill\&quot; for \&quot;William\&quot;). One literal term of 2 to 100 characters, with no wildcards or operators; very short terms match unreliably. Combines with every other filter. Results come back best match first, all in one response of up to &#x60;limit&#x60; rows with no &#x60;nextCursor&#x60;; send &#x60;sortBy&#x60; to order and page them like any other list. The response has no score: when more than one result is a plausible match, ask the user which they meant rather than picking one.
+         * @param {boolean} [includePlaceholders] Include placeholders. Set this with &#x60;projectId&#x60; or &#x60;skillId&#x60; to see the placeholders on a project or with a skill.
+         * @param {Array<number>} [projectId] Only people who are members of these projects. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [teamId] Only people in these teams. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [skillId] Only people who have these skills. Repeat the parameter to match any of several ids.
          * @param {string} [email] If provided, will only return people with an email that are a substring of this value (case-insensitive).
          * @param {string} [firstName] If provided, will only return people with a first name that is a substring of this value (case-insensitive).
          * @param {string} [lastName] If provided, will only return people with a last name that is a substring of this value (case-insensitive).
@@ -11431,28 +12869,29 @@ const DefaultApiFp = function (configuration) {
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listPeople(acceptVersion, cursor, limit, sortBy, order, includePlaceholders, email, firstName, lastName, modifiedAfter, externalId, options) {
+        async listPeople(includeArchived, acceptVersion, cursor, limit, includeTotal, sortBy, order, query, includePlaceholders, projectId, teamId, skillId, email, firstName, lastName, modifiedAfter, externalId, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listPeople(acceptVersion, cursor, limit, sortBy, order, includePlaceholders, email, firstName, lastName, modifiedAfter, externalId, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listPeople(includeArchived, acceptVersion, cursor, limit, includeTotal, sortBy, order, query, includePlaceholders, projectId, teamId, skillId, email, firstName, lastName, modifiedAfter, externalId, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPeople']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * List current contracts across all people
+         * List current contracts across all people, or only those of the people in `personId`. A person with no contract covering today has no row.
          * @summary List people current contracts
          * @param {ListPeopleCurrentContractsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [personId] Only rows for these people. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listPeopleCurrentContracts(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listPeopleCurrentContracts(acceptVersion, cursor, limit, personId, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listPeopleCurrentContracts(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listPeopleCurrentContracts(acceptVersion, cursor, limit, personId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPeopleCurrentContracts']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11499,15 +12938,17 @@ const DefaultApiFp = function (configuration) {
          * @param {ListPeopleSkillsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
-         * @param {boolean} [includePlaceholders]
+         * @param {Array<number>} [personId] Only rows for these people. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [skillId] Only rows for these skills. Repeat the parameter to match any of several ids.
+         * @param {boolean} [includePlaceholders] Include placeholders\&#39; skills. A placeholder named in &#x60;personId&#x60; is always included.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listPeopleSkills(acceptVersion, cursor, limit, includePlaceholders, modifiedAfter, options) {
+        async listPeopleSkills(acceptVersion, cursor, limit, personId, skillId, includePlaceholders, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listPeopleSkills(acceptVersion, cursor, limit, includePlaceholders, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listPeopleSkills(acceptVersion, cursor, limit, personId, skillId, includePlaceholders, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPeopleSkills']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11583,13 +13024,14 @@ const DefaultApiFp = function (configuration) {
          * @param {ListPersonContractsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listPersonContracts(personId, acceptVersion, cursor, limit, options) {
+        async listPersonContracts(personId, acceptVersion, cursor, limit, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonContracts(personId, acceptVersion, cursor, limit, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonContracts(personId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonContracts']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11649,19 +13091,52 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * List all person requests across all projects
+         * The People report\'s Overview figures, from the same calculation as the People report (new) in the app. With startDate and endDate, the figures come in one period that is exactly the range, or with periodType, the range widened to whole weeks, months or quarters, one period each. Without startDate and endDate, they come in the periods the app\'s period picker opens on: four months from the month today is in, four quarters from the quarter today is in with periodType quarterly, or five weeks from the week holding the 1st of the month today is in with periodType weekly, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\'s today, so a caller sending no range should send its own today, and the same one on every page: a walk that crosses midnight at the end of a month would otherwise switch periods part way through. With groupBy=personName,projectName, each person or placeholder also comes with the figures under them, for each project, in children. Lists the account\'s active people, and its active placeholders that have a contract and an assignment on a project that isn\'t a template, starting by the last period\'s end and ending no earlier than today or the first period\'s start, whichever is later, so it lists no placeholders when the last period ends before today. Unless includeArchived=false, it also lists archived people with work from the first period\'s start on, and archived placeholders that have that contract and assignment. includePlaceholders=false leaves out every placeholder, archived or not. includeArchived and includePlaceholders both default to true. On /reports/projects, includeArchived defaults to false. teamId, tagId, managerId, contractRoleId and contractEmploymentType choose which of them are listed: a person or placeholder must match every one of them sent, and one of the values sent for each is enough. When contractRoleId and contractEmploymentType are both sent, the rule for the two together, below, also applies. teamId keeps only those of them in the teams sent, and tagId those that hold one of the tags sent. managerId keeps those whose own managers include one of the users sent, and on an account with people team permissions turned on, also people, not placeholders, in a team whose people one of them manages. contractRoleId keeps those with a contract in one of the roles sent on the days the periods cover, then counts their hours, money, capacity and time off only on those contracts\' days, and lists only those contracts on their rows. contractEmploymentType does the same for people with a contract of the employment types sent. A placeholder matches it on the placeholder value alone, whatever days its contracts cover, and its figures then count only on the days of its contracts, or with contractRoleId, of its contracts in the roles sent. When both are sent, a person with a contract that matches both is listed only when one such contract overlaps the days the periods cover, and then every contract that matches both, at any date, counts. A person with no contract that matches both is listed, as in the app, when a contract in a role sent and another of a type sent overlap those days, but with no contracts and 0 hours, money, capacity and time off. With ids, lists the account\'s people and placeholders asked for, archived ones included, each with a row even when they have no work; ids that aren\'t the account\'s people or placeholders are left out, and includeArchived, includePlaceholders, teamId, tagId, managerId, contractRoleId and contractEmploymentType can\'t be sent with ids, but includeTentativeWork can. Time on tentative projects counts, as it does in the app\'s People report (new) with tentative projects turned on, unless includeTentativeWork=false leaves it out; on a tentative project a day before today counts only its logged hours. With includeTentativeWork=false, a placeholder left with no counted work in the periods can get no row, even when asked for with ids, as in the app\'s People report (new), so a page can have fewer rows than limit, or none, and still have a nextCursor. With includeTentativeWork=false and any of includeArchived=false, teamId, tagId, managerId, contractRoleId and contractEmploymentType sent, a placeholder is also listed only when it\'s a project member of a confirmed project that isn\'t a template, archived or not, as in the app\'s People report (new). Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived and includePlaceholders count as one each when sent, and includeTentativeWork doesn\'t count. Reports for one account wait their turn, together with /reports/projects: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/people/{personId}, which uses an older calculation, rounds, and takes startDate as the first day of a periodType period rather than one end of a range. Here totalUtilization and billableUtilization aren\'t rounded, and are null rather than 0 when there\'s no effective capacity. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
+         * @summary List people metrics (beta)
+         * @param {ListPersonReportsAcceptVersionEnum} acceptVersion
+         * @param {string} [cursor] Cursor for paginated requests
+         * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [ids] Only these people, all in one page whatever the limit. Repeat the parameter for each id. Can\&#39;t be used with cursor.
+         * @param {string} [today] The day the figures are for, within a day of today in UTC, so a caller can use its own date as the app does. Defaults to today in UTC. Send the same one on every page, or leave it out on every page: a cursor made with a different today, or with today sent on one page and not the other, gets a 400.
+         * @param {string} [startDate] The first day the figures cover. Send both startDate and endDate, or neither for the report\&#39;s default range, which the report\&#39;s description gives. Both dates must be from 1900-01-01 to 2999-12-31, and a range covers at most 731 days, both ends included. Send the same range on every page: a cursor made with a different range gets a 400.
+         * @param {string} [endDate] The last day the figures cover. See startDate.
+         * @param {ListPersonReportsPeriodTypeEnum} [periodType] Splits the figures into ISO weeks (Monday to Sunday), calendar months or calendar quarters, with an entry in metrics for each period. With startDate and endDate, the range widens to whole periods, from the one startDate is in to the one endDate is in, and covers at most 54 periods and 731 days. Without startDate and endDate, the periods are the ones the app\&#39;s period picker opens on: four months from the month today is in, four quarters from the quarter today is in, or five weeks from the week holding the 1st of the month today is in, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\&#39;s today, so a caller sending periodType without a range should send its own today. Send the same periodType on every page: a cursor made with a different one gets a 400.
+         * @param {ListPersonReportsGroupByEnum} [groupBy] Each value names a column of the report: projectName is the project, and personName is the person or placeholder. Both group by id, so two projects or people with the same name stay apart. Send personName,projectName with no space after the comma. personName, the default, gives the same response as sending no groupBy. personName,projectName also gives each person children, as the People report (new) in the app shows them: the figures under them for each project, in project name order, after a noProject group, the app\&#39;s (No Project) row, where the app shows one. They come in the same periods as metrics, and with personName,projectName there can be at most 14 of them: a range split into more gets a 400. See children. With personName,projectName, a page holds at most 10 people: a larger limit, the default included, is lowered to 10, and more than 10 different ids get a 400. The page\&#39;s people get their children from one more query, so the page takes longer.
+         * @param {Array<ListPersonReportsFieldsEnum>} [fields] The fields to give. Without fields, the response has every field, the columns of the report\&#39;s Overview in the app. Repeat the parameter for each name, as with ids. id and name always come, named or not. kind on each child, and startDate and endDate on each period, always come too, but fields doesn\&#39;t take their names. metrics and children come whenever the request gives them, even when fields names nothing in them. The names apply to the rows, each period in metrics, and each child and its periods, so a name only some of them have is fine. A field the caller can\&#39;t see is left out and named in hiddenFields, as without fields. Asking for fewer fields makes the response smaller, not the report faster.
+         * @param {boolean} [includeArchived] false lists only active people and placeholders, as the Person State filter set to Active does in the app\&#39;s People report (new). Defaults to true, which also lists archived people with work from the first period\&#39;s start on: an assignment ending on or after it, or an actual dated on or after it. It never lists an archived person with no work from then on. An archived placeholder is listed only when it meets the rule for every placeholder, under includePlaceholders. On /reports/projects, includeArchived defaults to false. Send the same value on every page: a cursor made with a different one gets a 400. Can\&#39;t be sent with ids, which lists archived people and placeholders anyway.
+         * @param {boolean} [includePlaceholders] false leaves placeholders out and lists only people, as the Person Type filter set to Person does in the app\&#39;s People report (new). Defaults to true, which lists the placeholders the report lists: those with a contract and an assignment on a project that isn\&#39;t a template, starting by the last period\&#39;s end and ending no earlier than today or the first period\&#39;s start, whichever is later. There is no value for placeholders only. On /people, includePlaceholders defaults to false. Send the same value on every page: a cursor made with a different one gets a 400. Can\&#39;t be sent with ids, which lists placeholders anyway.
+         * @param {Array<number>} [teamId] Only people and placeholders whose team is one of these, the team set on the person, as teamId on each person from GET /people gives it. A person or placeholder with no team never matches, and there is no value for \&quot;no team\&quot;. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [tagId] Only people and placeholders that hold one of these people tags, as GET /people-tags gives them. A tag matches by its name ignoring case, as in the app, so a person or placeholder holding the same name in another case matches too. An archived tag still matches the people and placeholders that hold it. The id of a project tag, from GET /project-tags, matches nothing. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [managerId] Only people and placeholders that one of these users manages, as the Manager filter does in the app. The values are user ids, as GET /users gives them, not people ids. A user who is one of a person\&#39;s or placeholder\&#39;s own managers always matches. On an account with people team permissions turned on, a user who manages the people of a person\&#39;s team matches that person too; this never matches a placeholder, or a person with no team. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [contractRoleId] Only people and placeholders with a contract in one of these roles on the days the report covers, as the Default Role filter does in the app\&#39;s People report (new). The days covered are the range sent, with periodType the range widened to whole periods, or without a range the default periods. It changes the figures too, not only who is listed: hours, money, capacity and time off count only on the days of the person\&#39;s contracts in these roles, and contracts on each row lists only those contracts. With contractEmploymentType too, see that parameter for which contracts count. The values are role ids, as GET /roles gives them. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<ListPersonReportsContractEmploymentTypeEnum>} [contractEmploymentType] Only people and placeholders of these employment types, as the Employment Type filter does in the app\&#39;s People report (new). A person matches with a contract of one of the types on the days the report covers, the same days as for contractRoleId. placeholder is the app\&#39;s \&quot;N/A (Placeholders)\&quot; option and the only value a placeholder matches, whatever its contract says and whatever days its contracts cover, so employee and contractor never match a placeholder. Like contractRoleId, it changes the figures too: hours, money, capacity and time off count only on the days of the contracts it keeps, and contracts on each row lists only those contracts. A placeholder keeps all its contracts, or with contractRoleId those in the roles sent, so its work on days none of them covers counts as 0. Sent with contractRoleId, a person with a contract that matches both is listed only when one such contract overlaps the days covered, and then every contract that matches both, at any date, is kept. A person with no contract that matches both is listed, as in the app, when a contract in one of the roles and another of one of the types overlap the days covered, but with no contracts and 0 hours, money, capacity and time off. Repeat the parameter to match any of several, at most 3 times. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400.
+         * @param {boolean} [includeTentativeWork] false leaves work on tentative projects out of every figure, as turning off tentative projects does in the app\&#39;s People report (new): hours, revenue, costs and utilization, and with groupBy&#x3D;personName,projectName the child for a tentative project is left out of children. With false, a contract whose only work is on tentative projects can stop counting towards capacity, as in the app\&#39;s People report (new). Defaults to true, which counts that work. It changes the figures, not who is listed, with two exceptions, both as in the app\&#39;s People report (new). With false, a placeholder left with no counted work in the periods can get no row, even when asked for with ids. And with false and any of includeArchived&#x3D;false, teamId, tagId, managerId, contractRoleId and contractEmploymentType sent, a placeholder is listed only when it\&#39;s a project member of a confirmed project that isn\&#39;t a template, archived or not. Real people always keep a row. So a page can hold fewer rows than limit, or none, and still have a nextCursor. Can be sent with ids. Send the same value on every page: a cursor made with a different one gets a 400.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async listPersonReports(acceptVersion, cursor, limit, ids, today, startDate, endDate, periodType, groupBy, fields, includeArchived, includePlaceholders, teamId, tagId, managerId, contractRoleId, contractEmploymentType, includeTentativeWork, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonReports(acceptVersion, cursor, limit, ids, today, startDate, endDate, periodType, groupBy, fields, includeArchived, includePlaceholders, teamId, tagId, managerId, contractRoleId, contractEmploymentType, includeTentativeWork, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonReports']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * List person requests across all projects, or only those of the projects in `projectId`.
          * @summary List person requests
          * @param {ListPersonRequestsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listPersonRequests(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listPersonRequests(acceptVersion, cursor, limit, projectId, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonRequests(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonRequests(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonRequests']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11704,19 +13179,40 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * List all phases across all projects
-         * @summary List phases
-         * @param {ListPhasesAcceptVersionEnum} acceptVersion
+         * List the budget for each role on each phase, across all projects or only those in `projectId`. Template projects are left out. A null phaseId is the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. `modifiedAfter` matches a change to estimatedMinutes, but a rate change moves estimatedBudget without moving `updatedAt`. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary List phase budget roles
+         * @param {ListPhaseBudgetRolesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
+         * @param {number} [phaseId] Only return budgets for this phase.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listPhases(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listPhaseBudgetRoles(acceptVersion, cursor, limit, projectId, phaseId, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listPhases(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listPhaseBudgetRoles(acceptVersion, cursor, limit, projectId, phaseId, modifiedAfter, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPhaseBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * List phases across all projects, or only those of the projects in `projectId`. Phases of template projects are left out.
+         * @summary List phases
+         * @param {ListPhasesAcceptVersionEnum} acceptVersion
+         * @param {string} [cursor] Cursor for paginated requests
+         * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
+         * @param {ModifiedAfter} [modifiedAfter]
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async listPhases(acceptVersion, cursor, limit, projectId, modifiedAfter, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listPhases(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPhases']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11792,13 +13288,14 @@ const DefaultApiFp = function (configuration) {
          * @param {ListProjectBudgetRolesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listProjectBudgetRoles(projectId, acceptVersion, cursor, limit, options) {
+        async listProjectBudgetRoles(projectId, acceptVersion, cursor, limit, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectBudgetRoles(projectId, acceptVersion, cursor, limit, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectBudgetRoles(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11822,19 +13319,20 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * This endpoint excludes changes for when people are removed from a project
+         * This endpoint excludes changes for when people are removed from a project. A person has one row for each role and workstream they hold on a project. Filter by `projectId` to get the roles of the people on one project.
          * @summary List members of projects
          * @param {ListProjectMembersAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
          * @param {ModifiedAfter} [modifiedAfter]
+         * @param {number} [projectId] Only return members of this project
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listProjectMembers(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listProjectMembers(acceptVersion, cursor, limit, modifiedAfter, projectId, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectMembers(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectMembers(acceptVersion, cursor, limit, modifiedAfter, projectId, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectMembers']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11848,31 +13346,33 @@ const DefaultApiFp = function (configuration) {
          * @param {number} [limit] The number of results per page
          * @param {string} [startDate] Milestones on this date or newer. Defaults to Monday of the current week. Format: YYYY-MM-DD.
          * @param {string} [endDate] Milestones on this date or older. Format: YYYY-MM-DD.
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listProjectMilestones(projectId, acceptVersion, cursor, limit, startDate, endDate, options) {
+        async listProjectMilestones(projectId, acceptVersion, cursor, limit, startDate, endDate, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectMilestones(projectId, acceptVersion, cursor, limit, startDate, endDate, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectMilestones(projectId, acceptVersion, cursor, limit, startDate, endDate, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectMilestones']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * List all project notes across all projects
+         * List project notes across all projects, or only those of the projects in `projectId`.
          * @summary List project notes
          * @param {ListProjectNotesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listProjectNotes(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listProjectNotes(acceptVersion, cursor, limit, projectId, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectNotes(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectNotes(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectNotes']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11884,13 +13384,14 @@ const DefaultApiFp = function (configuration) {
          * @param {ListProjectOtherExpensesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listProjectOtherExpenses(projectId, acceptVersion, cursor, limit, options) {
+        async listProjectOtherExpenses(projectId, acceptVersion, cursor, limit, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectOtherExpenses(projectId, acceptVersion, cursor, limit, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectOtherExpenses(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectOtherExpenses']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -11921,15 +13422,35 @@ const DefaultApiFp = function (configuration) {
          * @param {ListProjectPersonRequestsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listProjectPersonRequests(projectId, acceptVersion, cursor, limit, options) {
+        async listProjectPersonRequests(projectId, acceptVersion, cursor, limit, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectPersonRequests(projectId, acceptVersion, cursor, limit, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectPersonRequests(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectPersonRequests']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * List the budget for each role on each phase of a project. Budgets with a null phaseId belong to the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary List phase budget roles for a project
+         * @param {number} projectId
+         * @param {ListProjectPhaseBudgetRolesAcceptVersionEnum} acceptVersion
+         * @param {string} [cursor] Cursor for paginated requests
+         * @param {number} [limit] The number of results per page
+         * @param {number} [phaseId] Only return budgets for this phase.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async listProjectPhaseBudgetRoles(projectId, acceptVersion, cursor, limit, phaseId, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectPhaseBudgetRoles(projectId, acceptVersion, cursor, limit, phaseId, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectPhaseBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
@@ -11939,33 +13460,66 @@ const DefaultApiFp = function (configuration) {
          * @param {ListProjectPhasesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listProjectPhases(projectId, acceptVersion, cursor, limit, options) {
+        async listProjectPhases(projectId, acceptVersion, cursor, limit, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectPhases(projectId, acceptVersion, cursor, limit, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectPhases(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectPhases']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * List all role rates across all projects
+         * List role rates across all projects, or only those of the projects in `projectId`.
          * @summary List role rates
          * @param {ListProjectRatesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listProjectRates(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listProjectRates(acceptVersion, cursor, limit, projectId, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectRates(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectRates(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectRates']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * The Project report\'s Overview figures, from the same calculation as the Project report (new) in the app. Without ids, archived projects are left out unless includeArchived=true, and tentative projects are left out unless isConfirmed=false is sent. On /reports/people, includeArchived defaults to true. isConfirmed, clientId, teamId, pricingModel, tagId and managerId choose the projects listed: a project must match every one of them sent, and one of the values sent for each is enough. Without startDate and endDate, the figures cover each project\'s whole life, taken as 1950-01-01 to the end of the year ten years after today, and the list holds every project the filters choose. With them, the figures cover only the days in the range, and the list holds only the projects the filters choose that have work in it: an assignment running into the range, or an actual or other expense dated in it. A listed project can still show 0 hours, as when the range holds none of its assignments\' working days, or its only work there is an other expense, a placeholder\'s assignment before today, or, on a tentative project, work before today. With periodType, the figures also come split into weeks, months or quarters in metrics, and the range sent widens to whole periods, which the figures, the list and range then cover. With periodType and no startDate and endDate, the figures cover the default periods described under periodType, not each project\'s whole life, and the list holds only the projects the filters choose that have work in them, not every project the filters choose. With groupBy=projectName,personName, each project also comes with the figures under it, for each person and for its other expenses, in children. The budgets remaining always read the project\'s whole life, so they leave out the work in a range or period after the end of the year ten years after today, which the other figures count. With ids, the list holds the projects asked for, archived and tentative ones included, each with a row even when it has no work in the range; ids that aren\'t the account\'s projects, or are project templates, are left out, and includeArchived, isConfirmed, clientId, teamId, pricingModel, tagId and managerId can\'t be sent with ids. Either way a day up to and including today counts its logged hours, a later day its scheduled hours, and a day with only one of them that one; a tentative project\'s days before today count nothing. Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived counts as one when sent. Reports for one account wait their turn, together with /reports/people: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/projects/{projectId}, which uses an older calculation and rounds. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
+         * @summary List project metrics (beta)
+         * @param {ListProjectReportsAcceptVersionEnum} acceptVersion
+         * @param {string} [cursor] Cursor for paginated requests
+         * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [ids] Only these projects, all in one page whatever the limit. Repeat the parameter for each id. Can\&#39;t be used with cursor.
+         * @param {string} [today] The day the figures are for, within a day of today in UTC, so a caller can use its own date as the app does. Defaults to today in UTC. Send the same one on every page, or leave it out on every page: a cursor made with a different today, or with today sent on one page and not the other, gets a 400.
+         * @param {string} [startDate] The first day the figures cover. Send both startDate and endDate, or neither for the report\&#39;s default range, which the report\&#39;s description gives. Both dates must be from 1900-01-01 to 2999-12-31. Send the same range on every page: a cursor made with a different range gets a 400.
+         * @param {string} [endDate] The last day the figures cover. See startDate.
+         * @param {ListProjectReportsPeriodTypeEnum} [periodType] Splits the figures into ISO weeks (Monday to Sunday), calendar months or calendar quarters, with an entry in metrics for each period. With startDate and endDate, the range widens to whole periods, from the one startDate is in to the one endDate is in, and covers at most 54 periods, however many days that is. Without startDate and endDate, the periods are the ones the app\&#39;s period picker opens on: four months from the month today is in, four quarters from the quarter today is in, or five weeks from the week holding the 1st of the month today is in, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\&#39;s today, so a caller sending periodType without a range should send its own today. Send the same periodType on every page: a cursor made with a different one gets a 400.
+         * @param {ListProjectReportsGroupByEnum} [groupBy] Each value names a column of the report: projectName is the project, and personName is the person or placeholder. Both group by id, so two projects or people with the same name stay apart. Send projectName,personName with no space after the comma. projectName, the default, gives the same response as sending no groupBy. projectName,personName also gives each project children: the figures under it for each person or placeholder, and for its other expenses, as the Project report (new) in the app shows them. See children. It can\&#39;t be sent with periodType, as the children aren\&#39;t split into periods. With projectName,personName, a page holds at most 10 projects: a larger limit, the default included, is lowered to 10, and more than 10 different ids get a 400. The page\&#39;s projects get their children from one more query, so the page takes longer.
+         * @param {Array<ListProjectReportsFieldsEnum>} [fields] The fields to give. Without fields, the response has every field, the columns of the report\&#39;s Overview in the app. Repeat the parameter for each name, as with ids. id and name always come, named or not. kind on each child, and startDate and endDate on each period, always come too, but fields doesn\&#39;t take their names. metrics and children come whenever the request gives them, even when fields names nothing in them. The names apply to the rows, each period in metrics, and each child and its periods, so a name only some of them have is fine. A field the caller can\&#39;t see is left out and named in hiddenFields, as without fields. Asking for fewer fields makes the response smaller, not the report faster.
+         * @param {boolean} [includeArchived] true lists archived projects as well as active ones. Defaults to false, active projects only, unlike GET /projects and /reports/people, where it defaults to true. Send the same value on every page: a cursor made with a different one gets a 400. Can\&#39;t be sent with ids, which lists archived projects anyway.
+         * @param {Array<boolean>} [isConfirmed] true lists confirmed projects, false lists tentative projects, and isConfirmed&#x3D;true&amp;isConfirmed&#x3D;false lists both. Send it at most 2 times. Defaults to true, confirmed projects only, unlike GET /projects, which lists both. On a tentative project, a day before today counts nothing. Can\&#39;t be sent with ids, which lists tentative projects anyway. Send the same values on every page: a cursor made with different ones gets a 400.
+         * @param {Array<number>} [clientId] Only projects of these clients. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [teamId] Only projects whose team is one of these, the team set on the project itself. A project with no team never matches, and there is no value for \&quot;no team\&quot;. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<ListProjectReportsPricingModelEnum>} [pricingModel] Only projects with this pricing model: tm for Time and Materials, fp for Fixed Price, nb for Non-Billable, as pricingModel on each project gives it. Repeat the parameter to match any of several, at most 3 times. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400.
+         * @param {Array<number>} [tagId] Only projects that hold one of these project tags, as GET /project-tags gives them. A tag matches by its name ignoring case, as in the app, so a project holding another tag whose name differs only in case matches too. An archived tag still matches the projects that hold it. The id of a people tag, from GET /people-tags, matches nothing. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [managerId] Only projects that one of these users manages, as in the app: a user who is one of the project\&#39;s own managers, or a project manager of its team, the team set on the project itself. The values are user ids, as GET /users gives them, not people ids. A project with no team matches only through its own managers. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async listProjectReports(acceptVersion, cursor, limit, ids, today, startDate, endDate, periodType, groupBy, fields, includeArchived, isConfirmed, clientId, teamId, pricingModel, tagId, managerId, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectReports(acceptVersion, cursor, limit, ids, today, startDate, endDate, periodType, groupBy, fields, includeArchived, isConfirmed, clientId, teamId, pricingModel, tagId, managerId, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectReports']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
@@ -11975,13 +13529,14 @@ const DefaultApiFp = function (configuration) {
          * @param {ListProjectRoleRatesAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listProjectRoleRates(projectId, acceptVersion, cursor, limit, options) {
+        async listProjectRoleRates(projectId, acceptVersion, cursor, limit, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectRoleRates(projectId, acceptVersion, cursor, limit, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectRoleRates(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectRoleRates']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -12026,19 +13581,21 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * List all project workstreams across all projects
+         * List which workstreams are on which projects, across all projects or only those in `projectId`. Each row is a project and workstream id; read the workstream itself with its id.
          * @summary List project workstreams
+         * @param {boolean} includeArchived Set to false to leave out workstreams of archived projects.
          * @param {ListProjectWorkstreamsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [projectId] Only rows for these projects. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listProjectWorkstreams(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listProjectWorkstreams(includeArchived, acceptVersion, cursor, limit, projectId, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectWorkstreams(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectWorkstreams(includeArchived, acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectWorkstreams']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -12063,24 +13620,28 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * See `GET /people/{id}/projects` for all projects by person
+         * List projects, optionally only those of the clients in `clientId` or with the people in `personId` as members. Template projects are left out.
          * @summary List projects
          * @param {boolean} includeArchived
          * @param {ListProjectsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
-         * @param {ListProjectsSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id
-         * @param {ListProjectsOrderEnum} [order] Sort order: asc or desc
+         * @param {boolean} [includeTotal] If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it.
+         * @param {ListProjectsSortByEnum} [sortBy] Field to sort by: createdAt or updatedAt or id. Defaults to id, or to best match first when &#x60;query&#x60; is sent.
+         * @param {ListProjectsOrderEnum} [order] Sort order: asc or desc. Ignored when &#x60;query&#x60; is sent without &#x60;sortBy&#x60;.
+         * @param {string} [query] Find rows by a name as a person would type it, matched on project name. Tolerates typos, a different word order, missing accents and part of a name, but not nicknames (\&quot;Bill\&quot; for \&quot;William\&quot;). One literal term of 2 to 100 characters, with no wildcards or operators; very short terms match unreliably. Combines with every other filter. Results come back best match first, all in one response of up to &#x60;limit&#x60; rows with no &#x60;nextCursor&#x60;; send &#x60;sortBy&#x60; to order and page them like any other list. The response has no score: when more than one result is a plausible match, ask the user which they meant rather than picking one.
+         * @param {Array<number>} [clientId] Only rows for these clients. Repeat the parameter to match any of several ids.
+         * @param {Array<number>} [personId] Only projects that have these people or placeholders as members. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {string} [externalId] External ID value
          * @param {string} [name] Case-insensitive substring match on project name (e.g. &#x60;Acme&#x60;).
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listProjects(includeArchived, acceptVersion, cursor, limit, sortBy, order, modifiedAfter, externalId, name, options) {
+        async listProjects(includeArchived, acceptVersion, cursor, limit, includeTotal, sortBy, order, query, clientId, personId, modifiedAfter, externalId, name, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjects(includeArchived, acceptVersion, cursor, limit, sortBy, order, modifiedAfter, externalId, name, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listProjects(includeArchived, acceptVersion, cursor, limit, includeTotal, sortBy, order, query, clientId, personId, modifiedAfter, externalId, name, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjects']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -12278,37 +13839,39 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * See `POST /invitations` for creating users
+         * See `POST /invitations` for creating users. `order` is ignored: users are always listed by id, ascending.
          * @summary List users
          * @param {ListUsersAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
          * @param {ModifiedAfter} [modifiedAfter]
+         * @param {ListUsersOrderEnum} [order] Ignored. Accepted for compatibility: users are always listed by id, ascending.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listUsers(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listUsers(acceptVersion, cursor, limit, modifiedAfter, order, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listUsers(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listUsers(acceptVersion, cursor, limit, modifiedAfter, order, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listUsers']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         *
+         * List the account\'s views, or only the views allocated to the users in `userId`. `userId` needs Allocated Views to be enabled for the account.
          * @summary List views
          * @param {ListViewsAcceptVersionEnum} acceptVersion
          * @param {string} [cursor] Cursor for paginated requests
          * @param {number} [limit] The number of results per page
+         * @param {Array<number>} [userId] Only views allocated to these users. Repeat the parameter to match any of several ids.
          * @param {ModifiedAfter} [modifiedAfter]
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
-        async listViews(acceptVersion, cursor, limit, modifiedAfter, options) {
+        async listViews(acceptVersion, cursor, limit, userId, modifiedAfter, options) {
             var _a, _b;
             var _c;
-            const localVarAxiosArgs = await localVarAxiosParamCreator.listViews(acceptVersion, cursor, limit, modifiedAfter, options);
+            const localVarAxiosArgs = await localVarAxiosParamCreator.listViews(acceptVersion, cursor, limit, userId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listViews']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
@@ -12456,8 +14019,26 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * Returns Actual with updated minutes. Creates a new actual when there is none to update [Learn more](https://developer.runn.io/docs/actuals-notes).
-         * @summary Update an actual
+         * Moves a phase to a new start date and moves its assignments by the same number of weekdays, keeping each assignment\'s own weekday length. Assignments marked as non-working days stay where they are, and actuals are never moved. The whole move is applied in one transaction, so either every date changes or none does. To change a phase\'s dates without touching its assignments, use `PATCH /projects/{projectId}/phases/{phaseId}` instead. This endpoint is in limited release and returns 403 for accounts without access. Please contact help@runn.io if you\'d like to use it.
+         * @summary Reschedule a phase and its assignments (beta)
+         * @param {number} projectId
+         * @param {number} phaseId
+         * @param {RescheduleProjectPhaseAcceptVersionEnum} acceptVersion
+         * @param {RescheduleProjectPhaseRequest} rescheduleProjectPhaseRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async rescheduleProjectPhase(projectId, phaseId, acceptVersion, rescheduleProjectPhaseRequest, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.rescheduleProjectPhase(projectId, phaseId, acceptVersion, rescheduleProjectPhaseRequest, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.rescheduleProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * Adds minutes to an existing actual. If no actual matches the date, project, person, role, and workstream, a new one is created. To overwrite the existing minutes instead of adding to them, use [Create or overwrite an actual](https://developer.runn.io/reference/post_actuals). When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
+         * @summary Create or add to an existing actual
          * @param {UpdateActualTimeEntryAcceptVersionEnum} acceptVersion
          * @param {ActualTimeEntry} actualTimeEntry
          * @param {*} [options] Override http request option.
@@ -12541,6 +14122,22 @@ const DefaultApiFp = function (configuration) {
         },
         /**
          *
+         * @summary Update the level of a person or placeholder\'s skill
+         * @param {UpdatePeopleSkillAcceptVersionEnum} acceptVersion
+         * @param {UpdatePeopleSkillRequest} updatePeopleSkillRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async updatePeopleSkill(acceptVersion, updatePeopleSkillRequest, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.updatePeopleSkill(acceptVersion, updatePeopleSkillRequest, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePeopleSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         *
          * @summary Update a people tag
          * @param {number} peopleTagId
          * @param {UpdatePeopleTagAcceptVersionEnum} acceptVersion
@@ -12557,7 +14154,7 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
-         * To add a new role or job title to a person, see POST /people/{personId}/contracts
+         * To add a new role or job title to a person, see POST /people/{personId}/contracts. Archiving a person (isArchived: true) fails while they have ongoing or future contracts. Add an end date to each ongoing contract via PATCH /people/{personId}/contracts/{contractId}, and delete any contract that starts in the future via DELETE /people/{personId}/contracts/{contractId}, before archiving. Setting holidaysGroupId moves the person to that holidays group, and null removes them from their group; either way the person\'s holiday time offs from today onwards are replaced to match, single-day leave on a new holiday date is removed, work scheduled on a date that stops being a holiday becomes normal work (or is removed when other work in the same project, role and workstream already covers it, and also in the same phase when phase rescheduling is on for the account), and past time offs are kept.
          * @summary Update a person or placeholder
          * @param {number} personId
          * @param {UpdatePersonAcceptVersionEnum} acceptVersion
@@ -12588,6 +14185,24 @@ const DefaultApiFp = function (configuration) {
             const localVarAxiosArgs = await localVarAxiosParamCreator.updatePersonCheckboxCustomField(personId, acceptVersion, updatePersonCheckboxCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePersonCheckboxCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * Update one of a person\'s contracts. Adding an end date to an ongoing contract here lets the person be archived (see PATCH /people/{personId}).
+         * @summary Update a contract for a person
+         * @param {number} personId
+         * @param {number} contractId
+         * @param {UpdatePersonContractAcceptVersionEnum} acceptVersion
+         * @param {UpdatePersonContractRequest} updatePersonContractRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async updatePersonContract(personId, contractId, acceptVersion, updatePersonContractRequest, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.updatePersonContract(personId, contractId, acceptVersion, updatePersonContractRequest, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePersonContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
@@ -12801,6 +14416,24 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
+         * Change the minutes, or the amount, budgeted for a role on a phase. To remove the budget, delete the phase budget role. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Update a phase budget role
+         * @param {number} projectId
+         * @param {number} phaseBudgetRoleId
+         * @param {UpdateProjectPhaseBudgetRoleAcceptVersionEnum} acceptVersion
+         * @param {UpdateProjectPhaseBudgetRoleRequest} updateProjectPhaseBudgetRoleRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async updateProjectPhaseBudgetRole(projectId, phaseBudgetRoleId, acceptVersion, updateProjectPhaseBudgetRoleRequest, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectPhaseBudgetRole(projectId, phaseBudgetRoleId, acceptVersion, updateProjectPhaseBudgetRoleRequest, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
          *
          * @summary Update a rate for a role on a project
          * @param {number} projectId
@@ -13007,6 +14640,23 @@ const DefaultApiFp = function (configuration) {
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
+         * Currently supports updating people team access for restricted people managers.
+         * @summary Update a user
+         * @param {number} userId
+         * @param {UpdateUserAcceptVersionEnum} acceptVersion
+         * @param {UpdateUserRequest} updateUserRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async updateUser(userId, acceptVersion, updateUserRequest, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.updateUser(userId, acceptVersion, updateUserRequest, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
          *
          * @summary Update a workstream
          * @param {number} workstreamId
@@ -13021,6 +14671,23 @@ const DefaultApiFp = function (configuration) {
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateWorkstream(workstreamId, acceptVersion, updateWorkstreamRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
             const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateWorkstream']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+        },
+        /**
+         * Budget minutes, or amounts, for several roles on phases of a project in one call: a phase and role with no budget yet gets one, and an existing one is updated. All or nothing: if any value is invalid, nothing is saved and a 400 lists every invalid value by its index in `values`, as the other bulk endpoints do. A body that doesn\'t match the schema (a missing field, a wrong type or a null) is refused before the values are checked, with those problems only. A phase and role may appear once per call. Returns the phase budget roles in the order of `values`. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Create or update phase budget roles in bulk
+         * @param {number} projectId
+         * @param {UpsertProjectPhaseBudgetRolesBulkAcceptVersionEnum} acceptVersion
+         * @param {UpsertProjectPhaseBudgetRolesBulkRequest} upsertProjectPhaseBudgetRolesBulkRequest
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        async upsertProjectPhaseBudgetRolesBulk(projectId, acceptVersion, upsertProjectPhaseBudgetRolesBulkRequest, options) {
+            var _a, _b;
+            var _c;
+            const localVarAxiosArgs = await localVarAxiosParamCreator.upsertProjectPhaseBudgetRolesBulk(projectId, acceptVersion, upsertProjectPhaseBudgetRolesBulkRequest, options);
+            const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
+            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.upsertProjectPhaseBudgetRolesBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
             return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
     };
@@ -13134,8 +14801,8 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.convertLegacyId(requestParameters.model, requestParameters.legacyId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
         },
         /**
-         * Minutes values represent the total time for a day and overwrite any previous actual on the same day (for the same project/person/role/workstream). [Learn more](https://developer.runn.io/docs/actuals-notes).
-         * @summary Create or update an actual
+         * Actuals are matched on date, project, person, role, and workstream. Minutes values represent the total time for the day and overwrite any previous actual with the same `date`, `projectId`, `personId`, `roleId`, and `workstreamId`. When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
+         * @summary Create or overwrite an actual
          * @param {DefaultApiCreateActualRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
@@ -13144,8 +14811,8 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.createActual(requestParameters.acceptVersion, requestParameters.actualInput, options).then((request) => request(axios, basePath));
         },
         /**
-         * Create or update up to 100 \'actuals\' in a single API call. [Learn more](https://developer.runn.io/docs/actuals-notes).
-         * @summary Create or update actuals in bulk
+         * Create or overwrite up to 100 \'actuals\' in a single API call. Each actual is matched on date, project, person, role, and workstream, and its minutes overwrite any previous actual for that combination. [Learn more](https://developer.runn.io/docs/actuals-notes).
+         * @summary Create or overwrite actuals in bulk
          * @param {DefaultApiCreateActualsBulkRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
@@ -13154,7 +14821,7 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.createActualsBulk(requestParameters.acceptVersion, requestParameters.createActualsBulkRequest, options).then((request) => request(axios, basePath));
         },
         /**
-         * Creates a new assignment and returns a list of assignments. If the specified time period of the assignment overlaps with scheduled leave, the assignment is split into multiple segments. Each segment is returned as a separate assignment in the response.
+         * Creates a new assignment covering every working day between `startDate` and `endDate`, and returns it in an array. The same `minutesPerDay` applies to each of those days, and is never derived from the person\'s contract. For people, `minutesPerDay` must be between 0 and 1440; placeholders can go up to 99999999. [Learn more](https://developer.runn.io/docs/assignments).
          * @summary Create an assignment
          * @param {DefaultApiCreateAssignmentRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
@@ -13195,6 +14862,16 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
         },
         /**
          *
+         * @summary Add a new contract to a person
+         * @param {DefaultApiCreateContractRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        createContract(requestParameters, options) {
+            return localVarFp.createContract(requestParameters.acceptVersion, requestParameters.createContractRequest, options).then((request) => request(axios, basePath));
+        },
+        /**
+         *
          * @summary Create a date custom field
          * @param {DefaultApiCreateDateCustomFieldRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
@@ -13202,16 +14879,6 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          */
         createDateCustomField(requestParameters, options) {
             return localVarFp.createDateCustomField(requestParameters.acceptVersion, requestParameters.createDateCustomFieldRequest, options).then((request) => request(axios, basePath));
-        },
-        /**
-         *
-         * @summary Create a holiday time off
-         * @param {DefaultApiCreateHolidayTimeOffRequest} requestParameters Request parameters.
-         * @param {*} [options] Override http request option.
-         * @throws {RequiredError}
-         */
-        createHolidayTimeOff(requestParameters, options) {
-            return localVarFp.createHolidayTimeOff(requestParameters.acceptVersion, requestParameters.timeOffHolidayInput, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -13254,6 +14921,16 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.createNoteForProject(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.createNoteForProjectRequest, options).then((request) => request(axios, basePath));
         },
         /**
+         * Adds every skill in the list or none: if one entry names a person or skill that doesn\'t exist, or a skill the person already has, nothing is added and the error names the entries. Use it for one person and one skill, or to give several people a skill in one request.
+         * @summary Add skills to people or placeholders
+         * @param {DefaultApiCreatePeopleSkillsRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        createPeopleSkills(requestParameters, options) {
+            return localVarFp.createPeopleSkills(requestParameters.acceptVersion, requestParameters.createPeopleSkillsRequestInner, options).then((request) => request(axios, basePath));
+        },
+        /**
          *
          * @summary Create a people tag
          * @param {DefaultApiCreatePeopleTagRequest} requestParameters Request parameters.
@@ -13284,7 +14961,7 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.createPersonContract(requestParameters.personId, requestParameters.acceptVersion, requestParameters.contractInput, options).then((request) => request(axios, basePath));
         },
         /**
-         * Also creates a contract that defaults to the role cost. Please note that placeholders with no project or assignments will be deleted within 24 hours.
+         * Also creates a contract that defaults to the role cost. Please note that placeholders that are not assigned to a project will be deleted within 24 hours.
          * @summary Create a placeholder
          * @param {DefaultApiCreatePlaceholderRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
@@ -13352,6 +15029,26 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          */
         createProjectPhase(requestParameters, options) {
             return localVarFp.createProjectPhase(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.createProjectPhaseRequest, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * Budget minutes, or an amount, for a role on a phase of a project, or on its \'No Phase\' budget with a null phaseId. A second budget for the same phase and role is a conflict: update it instead. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Create a phase budget role
+         * @param {DefaultApiCreateProjectPhaseBudgetRoleRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        createProjectPhaseBudgetRole(requestParameters, options) {
+            return localVarFp.createProjectPhaseBudgetRole(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.createProjectPhaseBudgetRoleRequest, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * Set a role\'s rate on the project, overriding the rate card. 409 if it has one. A role not yet on the project is added to it, with no hours, so the app lists the rate.
+         * @summary Create a rate for a role on a project
+         * @param {DefaultApiCreateProjectRateRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        createProjectRate(requestParameters, options) {
+            return localVarFp.createProjectRate(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.createProjectRateRequest, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -13475,6 +15172,16 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
         },
         /**
          *
+         * @summary Delete a contract
+         * @param {DefaultApiDeleteContractRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        deleteContract(requestParameters, options) {
+            return localVarFp.deleteContract(requestParameters.contractId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
+        },
+        /**
+         *
          * @summary Delete a date custom field
          * @param {DefaultApiDeleteDateCustomFieldRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
@@ -13482,16 +15189,6 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          */
         deleteDateCustomField(requestParameters, options) {
             return localVarFp.deleteDateCustomField(requestParameters.dateFieldId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
-        },
-        /**
-         *
-         * @summary Delete a holiday time off
-         * @param {DefaultApiDeleteHolidayTimeOffRequest} requestParameters Request parameters.
-         * @param {*} [options] Override http request option.
-         * @throws {RequiredError}
-         */
-        deleteHolidayTimeOff(requestParameters, options) {
-            return localVarFp.deleteHolidayTimeOff(requestParameters.timeOffId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -13522,6 +15219,16 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          */
         deleteLeaveTimeOffsBulk(requestParameters, options) {
             return localVarFp.deleteLeaveTimeOffsBulk(requestParameters.acceptVersion, requestParameters.deleteLeaveTimeOffsBulkRequest, options).then((request) => request(axios, basePath));
+        },
+        /**
+         *
+         * @summary Remove a skill from a person or placeholder
+         * @param {DefaultApiDeletePeopleSkillRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        deletePeopleSkill(requestParameters, options) {
+            return localVarFp.deletePeopleSkill(requestParameters.personId, requestParameters.skillId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -13585,6 +15292,16 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
         },
         /**
          *
+         * @summary Delete an other expense on a project
+         * @param {DefaultApiDeleteProjectOtherExpenseRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        deleteProjectOtherExpense(requestParameters, options) {
+            return localVarFp.deleteProjectOtherExpense(requestParameters.projectId, requestParameters.otherExpenseId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
+        },
+        /**
+         *
          * @summary Delete a phase for a project
          * @param {DefaultApiDeleteProjectPhaseRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
@@ -13592,6 +15309,36 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          */
         deleteProjectPhase(requestParameters, options) {
             return localVarFp.deleteProjectPhase(requestParameters.projectId, requestParameters.phaseId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * Remove the budget for a role on a phase. The role stays on the project. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Delete a phase budget role
+         * @param {DefaultApiDeleteProjectPhaseBudgetRoleRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        deleteProjectPhaseBudgetRole(requestParameters, options) {
+            return localVarFp.deleteProjectPhaseBudgetRole(requestParameters.projectId, requestParameters.phaseBudgetRoleId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * Remove several phase budget roles of a project in one call. Every id must be a phase budget role of the project, or nothing is removed and a 404 lists every id that isn\'t. The roles stay on the project. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Delete phase budget roles in bulk
+         * @param {DefaultApiDeleteProjectPhaseBudgetRolesBulkRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        deleteProjectPhaseBudgetRolesBulk(requestParameters, options) {
+            return localVarFp.deleteProjectPhaseBudgetRolesBulk(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.deleteProjectPhaseBudgetRolesBulkRequest, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * The role falls back to the rate card. 409 if people on the project have the role.
+         * @summary Delete a rate for a role on a project
+         * @param {DefaultApiDeleteProjectRateRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        deleteProjectRate(requestParameters, options) {
+            return localVarFp.deleteProjectRate(requestParameters.projectId, requestParameters.projectRateId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
         },
         /**
          * Rate cards that are internal, standard, or have projects cannot be deleted
@@ -13694,7 +15441,7 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.getClient(requestParameters.clientId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
         },
         /**
-         * Get information about the currently authenticated user.
+         * Get information about the currently authenticated token and the account it acts on.
          * @summary Who am I?
          * @param {DefaultApiGetCurrentUserRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
@@ -13775,7 +15522,7 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.getPersonHoursReport(requestParameters.personId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.startDate, requestParameters.endDate, options).then((request) => request(axios, basePath));
         },
         /**
-         * Get a report for a person containing data from the People Overview Report. Available under the Advanced Plan only. Contact help@runn.io to request beta access.
+         * Get a report for a person containing data from the People Overview Report. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
          * @summary Show metrics (beta)
          * @param {DefaultApiGetPersonReportRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
@@ -13835,7 +15582,17 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.getProjectPhase(requestParameters.projectId, requestParameters.phaseId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
         },
         /**
-         * Get a report for a project containing data from the Project Overview report. Available under the Advanced Plan only. Contact help@runn.io to request beta access.
+         * Get the budget for a role on a phase of a project, or on its \'No Phase\' budget when phaseId is null. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Get a phase budget role
+         * @param {DefaultApiGetProjectPhaseBudgetRoleRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        getProjectPhaseBudgetRole(requestParameters, options) {
+            return localVarFp.getProjectPhaseBudgetRole(requestParameters.projectId, requestParameters.phaseBudgetRoleId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * Get a report for a project containing data from the Project Overview Report. Tentative projects are included: as in the in-app report, hours scheduled before today are treated as not having materialised and are excluded from a tentative project\'s metrics, while actuals logged before today still count. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
          * @summary Show metrics (beta)
          * @param {DefaultApiGetProjectReportRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
@@ -13952,27 +15709,27 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listActuals(requestParameters, options) {
-            return localVarFp.listActuals(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.sortBy, requestParameters.order, requestParameters.minDate, requestParameters.maxDate, requestParameters.projectId, requestParameters.roleId, requestParameters.personId, requestParameters.workstreamId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listActuals(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includeTotal, requestParameters.sortBy, requestParameters.order, requestParameters.minDate, requestParameters.maxDate, requestParameters.projectId, requestParameters.roleId, requestParameters.personId, requestParameters.workstreamId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
-         * Get a list of assignments, paginated
+         * Get a list of assignments, paginated. [Learn more](https://developer.runn.io/docs/assignments).
          * @summary List assignments
          * @param {DefaultApiListAssignmentsRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listAssignments(requestParameters, options) {
-            return localVarFp.listAssignments(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.sortBy, requestParameters.order, requestParameters.personId, requestParameters.roleId, requestParameters.projectId, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listAssignments(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includeTotal, requestParameters.sortBy, requestParameters.order, requestParameters.personId, requestParameters.roleId, requestParameters.projectId, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
-         * List all budget roles across all projects
+         * List budget roles across all projects, or only those of the projects in `projectId`.
          * @summary List budget roles
          * @param {DefaultApiListBudgetRolesRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listBudgetRoles(requestParameters, options) {
-            return localVarFp.listBudgetRoles(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listBudgetRoles(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14005,14 +15762,14 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.listClients(requestParameters.sortBy, requestParameters.acceptVersion, requestParameters.name, requestParameters.order, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
-         * See GET /people/{personId}/contracts to view all contracts for a specific person. See POST /people/{personId}/contracts to create a new contract for a person
+         * List contracts across all people, or only those of the people in `personId`.
          * @summary List contracts
          * @param {DefaultApiListContractsRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listContracts(requestParameters, options) {
-            return localVarFp.listContracts(requestParameters.sortBy, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, requestParameters.order, options).then((request) => request(axios, basePath));
+            return localVarFp.listContracts(requestParameters.sortBy, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.personId, requestParameters.modifiedAfter, requestParameters.order, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14025,7 +15782,7 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.listDateCustomFields(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.model, options).then((request) => request(axios, basePath));
         },
         /**
-         * Get a list of events that have occurred. Expand the RESPONSES (200) panel below to see supported events from live accounts. Test accounts are not supported. More events will be added in the future.
+         * Get a list of events that have occurred. Expand the RESPONSES (200) panel below to see supported events. Test accounts are not supported. More events will be added in the future.
          * @summary List events
          * @param {DefaultApiListEventsRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
@@ -14082,17 +15839,17 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listLeaveTimeOffs(requestParameters, options) {
-            return localVarFp.listLeaveTimeOffs(requestParameters.sortBy, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.order, requestParameters.personId, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listLeaveTimeOffs(requestParameters.sortBy, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includeTotal, requestParameters.order, requestParameters.personId, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
-         * List all milestones across all projects
+         * List milestones across all projects, or only those of the projects in `projectId`. Milestones of template projects are left out unless `projectId` names the template.
          * @summary List project milestones
          * @param {DefaultApiListMilestonesRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listMilestones(requestParameters, options) {
-            return localVarFp.listMilestones(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listMilestones(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14102,17 +15859,17 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listNotesForProject(requestParameters, options) {
-            return localVarFp.listNotesForProject(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(axios, basePath));
+            return localVarFp.listNotesForProject(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
-         * List all other expenses across all projects
+         * List other expenses across all projects, or only those of the projects in `projectId`.
          * @summary List other expenses
          * @param {DefaultApiListOtherExpensesRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listOtherExpenses(requestParameters, options) {
-            return localVarFp.listOtherExpenses(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listOtherExpenses(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14122,17 +15879,17 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listPeople(requestParameters, options) {
-            return localVarFp.listPeople(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.sortBy, requestParameters.order, requestParameters.includePlaceholders, requestParameters.email, requestParameters.firstName, requestParameters.lastName, requestParameters.modifiedAfter, requestParameters.externalId, options).then((request) => request(axios, basePath));
+            return localVarFp.listPeople(requestParameters.includeArchived, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includeTotal, requestParameters.sortBy, requestParameters.order, requestParameters.query, requestParameters.includePlaceholders, requestParameters.projectId, requestParameters.teamId, requestParameters.skillId, requestParameters.email, requestParameters.firstName, requestParameters.lastName, requestParameters.modifiedAfter, requestParameters.externalId, options).then((request) => request(axios, basePath));
         },
         /**
-         * List current contracts across all people
+         * List current contracts across all people, or only those of the people in `personId`. A person with no contract covering today has no row.
          * @summary List people current contracts
          * @param {DefaultApiListPeopleCurrentContractsRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listPeopleCurrentContracts(requestParameters, options) {
-            return localVarFp.listPeopleCurrentContracts(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listPeopleCurrentContracts(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.personId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          * List all custom fields across all people
@@ -14162,7 +15919,7 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listPeopleSkills(requestParameters, options) {
-            return localVarFp.listPeopleSkills(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includePlaceholders, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listPeopleSkills(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.personId, requestParameters.skillId, requestParameters.includePlaceholders, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14202,7 +15959,7 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listPersonContracts(requestParameters, options) {
-            return localVarFp.listPersonContracts(requestParameters.personId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(axios, basePath));
+            return localVarFp.listPersonContracts(requestParameters.personId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14235,14 +15992,24 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.listPersonProjects(requestParameters.personId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(axios, basePath));
         },
         /**
-         * List all person requests across all projects
+         * The People report\'s Overview figures, from the same calculation as the People report (new) in the app. With startDate and endDate, the figures come in one period that is exactly the range, or with periodType, the range widened to whole weeks, months or quarters, one period each. Without startDate and endDate, they come in the periods the app\'s period picker opens on: four months from the month today is in, four quarters from the quarter today is in with periodType quarterly, or five weeks from the week holding the 1st of the month today is in with periodType weekly, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\'s today, so a caller sending no range should send its own today, and the same one on every page: a walk that crosses midnight at the end of a month would otherwise switch periods part way through. With groupBy=personName,projectName, each person or placeholder also comes with the figures under them, for each project, in children. Lists the account\'s active people, and its active placeholders that have a contract and an assignment on a project that isn\'t a template, starting by the last period\'s end and ending no earlier than today or the first period\'s start, whichever is later, so it lists no placeholders when the last period ends before today. Unless includeArchived=false, it also lists archived people with work from the first period\'s start on, and archived placeholders that have that contract and assignment. includePlaceholders=false leaves out every placeholder, archived or not. includeArchived and includePlaceholders both default to true. On /reports/projects, includeArchived defaults to false. teamId, tagId, managerId, contractRoleId and contractEmploymentType choose which of them are listed: a person or placeholder must match every one of them sent, and one of the values sent for each is enough. When contractRoleId and contractEmploymentType are both sent, the rule for the two together, below, also applies. teamId keeps only those of them in the teams sent, and tagId those that hold one of the tags sent. managerId keeps those whose own managers include one of the users sent, and on an account with people team permissions turned on, also people, not placeholders, in a team whose people one of them manages. contractRoleId keeps those with a contract in one of the roles sent on the days the periods cover, then counts their hours, money, capacity and time off only on those contracts\' days, and lists only those contracts on their rows. contractEmploymentType does the same for people with a contract of the employment types sent. A placeholder matches it on the placeholder value alone, whatever days its contracts cover, and its figures then count only on the days of its contracts, or with contractRoleId, of its contracts in the roles sent. When both are sent, a person with a contract that matches both is listed only when one such contract overlaps the days the periods cover, and then every contract that matches both, at any date, counts. A person with no contract that matches both is listed, as in the app, when a contract in a role sent and another of a type sent overlap those days, but with no contracts and 0 hours, money, capacity and time off. With ids, lists the account\'s people and placeholders asked for, archived ones included, each with a row even when they have no work; ids that aren\'t the account\'s people or placeholders are left out, and includeArchived, includePlaceholders, teamId, tagId, managerId, contractRoleId and contractEmploymentType can\'t be sent with ids, but includeTentativeWork can. Time on tentative projects counts, as it does in the app\'s People report (new) with tentative projects turned on, unless includeTentativeWork=false leaves it out; on a tentative project a day before today counts only its logged hours. With includeTentativeWork=false, a placeholder left with no counted work in the periods can get no row, even when asked for with ids, as in the app\'s People report (new), so a page can have fewer rows than limit, or none, and still have a nextCursor. With includeTentativeWork=false and any of includeArchived=false, teamId, tagId, managerId, contractRoleId and contractEmploymentType sent, a placeholder is also listed only when it\'s a project member of a confirmed project that isn\'t a template, archived or not, as in the app\'s People report (new). Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived and includePlaceholders count as one each when sent, and includeTentativeWork doesn\'t count. Reports for one account wait their turn, together with /reports/projects: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/people/{personId}, which uses an older calculation, rounds, and takes startDate as the first day of a periodType period rather than one end of a range. Here totalUtilization and billableUtilization aren\'t rounded, and are null rather than 0 when there\'s no effective capacity. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
+         * @summary List people metrics (beta)
+         * @param {DefaultApiListPersonReportsRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        listPersonReports(requestParameters, options) {
+            return localVarFp.listPersonReports(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.ids, requestParameters.today, requestParameters.startDate, requestParameters.endDate, requestParameters.periodType, requestParameters.groupBy, requestParameters.fields, requestParameters.includeArchived, requestParameters.includePlaceholders, requestParameters.teamId, requestParameters.tagId, requestParameters.managerId, requestParameters.contractRoleId, requestParameters.contractEmploymentType, requestParameters.includeTentativeWork, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * List person requests across all projects, or only those of the projects in `projectId`.
          * @summary List person requests
          * @param {DefaultApiListPersonRequestsRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listPersonRequests(requestParameters, options) {
-            return localVarFp.listPersonRequests(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listPersonRequests(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14265,14 +16032,24 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.listPersonSkills(requestParameters.personId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
-         * List all phases across all projects
+         * List the budget for each role on each phase, across all projects or only those in `projectId`. Template projects are left out. A null phaseId is the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. `modifiedAfter` matches a change to estimatedMinutes, but a rate change moves estimatedBudget without moving `updatedAt`. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary List phase budget roles
+         * @param {DefaultApiListPhaseBudgetRolesRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        listPhaseBudgetRoles(requestParameters, options) {
+            return localVarFp.listPhaseBudgetRoles(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.phaseId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * List phases across all projects, or only those of the projects in `projectId`. Phases of template projects are left out.
          * @summary List phases
          * @param {DefaultApiListPhasesRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listPhases(requestParameters, options) {
-            return localVarFp.listPhases(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listPhases(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          * Note: The /people/_* endpoints also allows getting information on placeholders when using the `includePlaceholders` query parameter.
@@ -14312,7 +16089,7 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listProjectBudgetRoles(requestParameters, options) {
-            return localVarFp.listProjectBudgetRoles(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(axios, basePath));
+            return localVarFp.listProjectBudgetRoles(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          * List all custom fields across all projects
@@ -14325,14 +16102,14 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.listProjectCustomFields(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
-         * This endpoint excludes changes for when people are removed from a project
+         * This endpoint excludes changes for when people are removed from a project. A person has one row for each role and workstream they hold on a project. Filter by `projectId` to get the roles of the people on one project.
          * @summary List members of projects
          * @param {DefaultApiListProjectMembersRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listProjectMembers(requestParameters, options) {
-            return localVarFp.listProjectMembers(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listProjectMembers(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, requestParameters.projectId, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14342,17 +16119,17 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listProjectMilestones(requestParameters, options) {
-            return localVarFp.listProjectMilestones(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.startDate, requestParameters.endDate, options).then((request) => request(axios, basePath));
+            return localVarFp.listProjectMilestones(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
-         * List all project notes across all projects
+         * List project notes across all projects, or only those of the projects in `projectId`.
          * @summary List project notes
          * @param {DefaultApiListProjectNotesRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listProjectNotes(requestParameters, options) {
-            return localVarFp.listProjectNotes(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listProjectNotes(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14362,7 +16139,7 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listProjectOtherExpenses(requestParameters, options) {
-            return localVarFp.listProjectOtherExpenses(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(axios, basePath));
+            return localVarFp.listProjectOtherExpenses(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14382,7 +16159,17 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listProjectPersonRequests(requestParameters, options) {
-            return localVarFp.listProjectPersonRequests(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(axios, basePath));
+            return localVarFp.listProjectPersonRequests(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * List the budget for each role on each phase of a project. Budgets with a null phaseId belong to the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary List phase budget roles for a project
+         * @param {DefaultApiListProjectPhaseBudgetRolesRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        listProjectPhaseBudgetRoles(requestParameters, options) {
+            return localVarFp.listProjectPhaseBudgetRoles(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.phaseId, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14392,17 +16179,27 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listProjectPhases(requestParameters, options) {
-            return localVarFp.listProjectPhases(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(axios, basePath));
+            return localVarFp.listProjectPhases(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
-         * List all role rates across all projects
+         * List role rates across all projects, or only those of the projects in `projectId`.
          * @summary List role rates
          * @param {DefaultApiListProjectRatesRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listProjectRates(requestParameters, options) {
-            return localVarFp.listProjectRates(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listProjectRates(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * The Project report\'s Overview figures, from the same calculation as the Project report (new) in the app. Without ids, archived projects are left out unless includeArchived=true, and tentative projects are left out unless isConfirmed=false is sent. On /reports/people, includeArchived defaults to true. isConfirmed, clientId, teamId, pricingModel, tagId and managerId choose the projects listed: a project must match every one of them sent, and one of the values sent for each is enough. Without startDate and endDate, the figures cover each project\'s whole life, taken as 1950-01-01 to the end of the year ten years after today, and the list holds every project the filters choose. With them, the figures cover only the days in the range, and the list holds only the projects the filters choose that have work in it: an assignment running into the range, or an actual or other expense dated in it. A listed project can still show 0 hours, as when the range holds none of its assignments\' working days, or its only work there is an other expense, a placeholder\'s assignment before today, or, on a tentative project, work before today. With periodType, the figures also come split into weeks, months or quarters in metrics, and the range sent widens to whole periods, which the figures, the list and range then cover. With periodType and no startDate and endDate, the figures cover the default periods described under periodType, not each project\'s whole life, and the list holds only the projects the filters choose that have work in them, not every project the filters choose. With groupBy=projectName,personName, each project also comes with the figures under it, for each person and for its other expenses, in children. The budgets remaining always read the project\'s whole life, so they leave out the work in a range or period after the end of the year ten years after today, which the other figures count. With ids, the list holds the projects asked for, archived and tentative ones included, each with a row even when it has no work in the range; ids that aren\'t the account\'s projects, or are project templates, are left out, and includeArchived, isConfirmed, clientId, teamId, pricingModel, tagId and managerId can\'t be sent with ids. Either way a day up to and including today counts its logged hours, a later day its scheduled hours, and a day with only one of them that one; a tentative project\'s days before today count nothing. Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived counts as one when sent. Reports for one account wait their turn, together with /reports/people: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/projects/{projectId}, which uses an older calculation and rounds. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
+         * @summary List project metrics (beta)
+         * @param {DefaultApiListProjectReportsRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        listProjectReports(requestParameters, options) {
+            return localVarFp.listProjectReports(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.ids, requestParameters.today, requestParameters.startDate, requestParameters.endDate, requestParameters.periodType, requestParameters.groupBy, requestParameters.fields, requestParameters.includeArchived, requestParameters.isConfirmed, requestParameters.clientId, requestParameters.teamId, requestParameters.pricingModel, requestParameters.tagId, requestParameters.managerId, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14412,7 +16209,7 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          * @throws {RequiredError}
          */
         listProjectRoleRates(requestParameters, options) {
-            return localVarFp.listProjectRoleRates(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(axios, basePath));
+            return localVarFp.listProjectRoleRates(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14435,14 +16232,14 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.listProjectTotalsReport(requestParameters.includeArchived, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(axios, basePath));
         },
         /**
-         * List all project workstreams across all projects
+         * List which workstreams are on which projects, across all projects or only those in `projectId`. Each row is a project and workstream id; read the workstream itself with its id.
          * @summary List project workstreams
          * @param {DefaultApiListProjectWorkstreamsRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listProjectWorkstreams(requestParameters, options) {
-            return localVarFp.listProjectWorkstreams(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listProjectWorkstreams(requestParameters.includeArchived, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14455,14 +16252,14 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.listProjectWorkstreamsForProject(requestParameters.includeArchived, requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(axios, basePath));
         },
         /**
-         * See `GET /people/{id}/projects` for all projects by person
+         * List projects, optionally only those of the clients in `clientId` or with the people in `personId` as members. Template projects are left out.
          * @summary List projects
          * @param {DefaultApiListProjectsRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listProjects(requestParameters, options) {
-            return localVarFp.listProjects(requestParameters.includeArchived, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.sortBy, requestParameters.order, requestParameters.modifiedAfter, requestParameters.externalId, requestParameters.name, options).then((request) => request(axios, basePath));
+            return localVarFp.listProjects(requestParameters.includeArchived, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includeTotal, requestParameters.sortBy, requestParameters.order, requestParameters.query, requestParameters.clientId, requestParameters.personId, requestParameters.modifiedAfter, requestParameters.externalId, requestParameters.name, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14565,24 +16362,24 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.listUserViews(requestParameters.userId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(axios, basePath));
         },
         /**
-         * See `POST /invitations` for creating users
+         * See `POST /invitations` for creating users. `order` is ignored: users are always listed by id, ascending.
          * @summary List users
          * @param {DefaultApiListUsersRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listUsers(requestParameters, options) {
-            return localVarFp.listUsers(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listUsers(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, requestParameters.order, options).then((request) => request(axios, basePath));
         },
         /**
-         *
+         * List the account\'s views, or only the views allocated to the users in `userId`. `userId` needs Allocated Views to be enabled for the account.
          * @summary List views
          * @param {DefaultApiListViewsRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
          */
         listViews(requestParameters, options) {
-            return localVarFp.listViews(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
+            return localVarFp.listViews(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.userId, requestParameters.modifiedAfter, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14666,8 +16463,18 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.removeWorkstreamFromProject(requestParameters.projectId, requestParameters.workstreamId, requestParameters.acceptVersion, options).then((request) => request(axios, basePath));
         },
         /**
-         * Returns Actual with updated minutes. Creates a new actual when there is none to update [Learn more](https://developer.runn.io/docs/actuals-notes).
-         * @summary Update an actual
+         * Moves a phase to a new start date and moves its assignments by the same number of weekdays, keeping each assignment\'s own weekday length. Assignments marked as non-working days stay where they are, and actuals are never moved. The whole move is applied in one transaction, so either every date changes or none does. To change a phase\'s dates without touching its assignments, use `PATCH /projects/{projectId}/phases/{phaseId}` instead. This endpoint is in limited release and returns 403 for accounts without access. Please contact help@runn.io if you\'d like to use it.
+         * @summary Reschedule a phase and its assignments (beta)
+         * @param {DefaultApiRescheduleProjectPhaseRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        rescheduleProjectPhase(requestParameters, options) {
+            return localVarFp.rescheduleProjectPhase(requestParameters.projectId, requestParameters.phaseId, requestParameters.acceptVersion, requestParameters.rescheduleProjectPhaseRequest, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * Adds minutes to an existing actual. If no actual matches the date, project, person, role, and workstream, a new one is created. To overwrite the existing minutes instead of adding to them, use [Create or overwrite an actual](https://developer.runn.io/reference/post_actuals). When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
+         * @summary Create or add to an existing actual
          * @param {DefaultApiUpdateActualTimeEntryRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
@@ -14717,6 +16524,16 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
         },
         /**
          *
+         * @summary Update the level of a person or placeholder\'s skill
+         * @param {DefaultApiUpdatePeopleSkillRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        updatePeopleSkill(requestParameters, options) {
+            return localVarFp.updatePeopleSkill(requestParameters.acceptVersion, requestParameters.updatePeopleSkillRequest, options).then((request) => request(axios, basePath));
+        },
+        /**
+         *
          * @summary Update a people tag
          * @param {DefaultApiUpdatePeopleTagRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
@@ -14726,7 +16543,7 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.updatePeopleTag(requestParameters.peopleTagId, requestParameters.acceptVersion, requestParameters.updatePeopleTagRequest, options).then((request) => request(axios, basePath));
         },
         /**
-         * To add a new role or job title to a person, see POST /people/{personId}/contracts
+         * To add a new role or job title to a person, see POST /people/{personId}/contracts. Archiving a person (isArchived: true) fails while they have ongoing or future contracts. Add an end date to each ongoing contract via PATCH /people/{personId}/contracts/{contractId}, and delete any contract that starts in the future via DELETE /people/{personId}/contracts/{contractId}, before archiving. Setting holidaysGroupId moves the person to that holidays group, and null removes them from their group; either way the person\'s holiday time offs from today onwards are replaced to match, single-day leave on a new holiday date is removed, work scheduled on a date that stops being a holiday becomes normal work (or is removed when other work in the same project, role and workstream already covers it, and also in the same phase when phase rescheduling is on for the account), and past time offs are kept.
          * @summary Update a person or placeholder
          * @param {DefaultApiUpdatePersonRequest} requestParameters Request parameters.
          * @param {*} [options] Override http request option.
@@ -14744,6 +16561,16 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          */
         updatePersonCheckboxCustomField(requestParameters, options) {
             return localVarFp.updatePersonCheckboxCustomField(requestParameters.personId, requestParameters.acceptVersion, requestParameters.updatePersonCheckboxCustomFieldRequest, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * Update one of a person\'s contracts. Adding an end date to an ongoing contract here lets the person be archived (see PATCH /people/{personId}).
+         * @summary Update a contract for a person
+         * @param {DefaultApiUpdatePersonContractRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        updatePersonContract(requestParameters, options) {
+            return localVarFp.updatePersonContract(requestParameters.personId, requestParameters.contractId, requestParameters.acceptVersion, requestParameters.updatePersonContractRequest, options).then((request) => request(axios, basePath));
         },
         /**
          *
@@ -14866,6 +16693,16 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.updateProjectPhase(requestParameters.projectId, requestParameters.phaseId, requestParameters.acceptVersion, requestParameters.updateProjectPhaseRequest, options).then((request) => request(axios, basePath));
         },
         /**
+         * Change the minutes, or the amount, budgeted for a role on a phase. To remove the budget, delete the phase budget role. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Update a phase budget role
+         * @param {DefaultApiUpdateProjectPhaseBudgetRoleRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        updateProjectPhaseBudgetRole(requestParameters, options) {
+            return localVarFp.updateProjectPhaseBudgetRole(requestParameters.projectId, requestParameters.phaseBudgetRoleId, requestParameters.acceptVersion, requestParameters.updateProjectPhaseBudgetRoleRequest, options).then((request) => request(axios, basePath));
+        },
+        /**
          *
          * @summary Update a rate for a role on a project
          * @param {DefaultApiUpdateProjectRoleRateRequest} requestParameters Request parameters.
@@ -14986,6 +16823,16 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
             return localVarFp.updateTextCustomField(requestParameters.textFieldId, requestParameters.acceptVersion, requestParameters.updateCheckboxCustomFieldRequest, options).then((request) => request(axios, basePath));
         },
         /**
+         * Currently supports updating people team access for restricted people managers.
+         * @summary Update a user
+         * @param {DefaultApiUpdateUserRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        updateUser(requestParameters, options) {
+            return localVarFp.updateUser(requestParameters.userId, requestParameters.acceptVersion, requestParameters.updateUserRequest, options).then((request) => request(axios, basePath));
+        },
+        /**
          *
          * @summary Update a workstream
          * @param {DefaultApiUpdateWorkstreamRequest} requestParameters Request parameters.
@@ -14994,6 +16841,16 @@ const DefaultApiFactory = function (configuration, basePath, axios) {
          */
         updateWorkstream(requestParameters, options) {
             return localVarFp.updateWorkstream(requestParameters.workstreamId, requestParameters.acceptVersion, requestParameters.updateWorkstreamRequest, options).then((request) => request(axios, basePath));
+        },
+        /**
+         * Budget minutes, or amounts, for several roles on phases of a project in one call: a phase and role with no budget yet gets one, and an existing one is updated. All or nothing: if any value is invalid, nothing is saved and a 400 lists every invalid value by its index in `values`, as the other bulk endpoints do. A body that doesn\'t match the schema (a missing field, a wrong type or a null) is refused before the values are checked, with those problems only. A phase and role may appear once per call. Returns the phase budget roles in the order of `values`. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+         * @summary Create or update phase budget roles in bulk
+         * @param {DefaultApiUpsertProjectPhaseBudgetRolesBulkRequest} requestParameters Request parameters.
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        upsertProjectPhaseBudgetRolesBulk(requestParameters, options) {
+            return localVarFp.upsertProjectPhaseBudgetRolesBulk(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.upsertProjectPhaseBudgetRolesBulkRequest, options).then((request) => request(axios, basePath));
         },
     };
 };
@@ -15104,8 +16961,8 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).convertLegacyId(requestParameters.model, requestParameters.legacyId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * Minutes values represent the total time for a day and overwrite any previous actual on the same day (for the same project/person/role/workstream). [Learn more](https://developer.runn.io/docs/actuals-notes).
-     * @summary Create or update an actual
+     * Actuals are matched on date, project, person, role, and workstream. Minutes values represent the total time for the day and overwrite any previous actual with the same `date`, `projectId`, `personId`, `roleId`, and `workstreamId`. When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
+     * @summary Create or overwrite an actual
      * @param {DefaultApiCreateActualRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
@@ -15114,8 +16971,8 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).createActual(requestParameters.acceptVersion, requestParameters.actualInput, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * Create or update up to 100 \'actuals\' in a single API call. [Learn more](https://developer.runn.io/docs/actuals-notes).
-     * @summary Create or update actuals in bulk
+     * Create or overwrite up to 100 \'actuals\' in a single API call. Each actual is matched on date, project, person, role, and workstream, and its minutes overwrite any previous actual for that combination. [Learn more](https://developer.runn.io/docs/actuals-notes).
+     * @summary Create or overwrite actuals in bulk
      * @param {DefaultApiCreateActualsBulkRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
@@ -15124,7 +16981,7 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).createActualsBulk(requestParameters.acceptVersion, requestParameters.createActualsBulkRequest, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * Creates a new assignment and returns a list of assignments. If the specified time period of the assignment overlaps with scheduled leave, the assignment is split into multiple segments. Each segment is returned as a separate assignment in the response.
+     * Creates a new assignment covering every working day between `startDate` and `endDate`, and returns it in an array. The same `minutesPerDay` applies to each of those days, and is never derived from the person\'s contract. For people, `minutesPerDay` must be between 0 and 1440; placeholders can go up to 99999999. [Learn more](https://developer.runn.io/docs/assignments).
      * @summary Create an assignment
      * @param {DefaultApiCreateAssignmentRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
@@ -15165,6 +17022,16 @@ class DefaultApi extends base_1.BaseAPI {
     }
     /**
      *
+     * @summary Add a new contract to a person
+     * @param {DefaultApiCreateContractRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    createContract(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).createContract(requestParameters.acceptVersion, requestParameters.createContractRequest, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     *
      * @summary Create a date custom field
      * @param {DefaultApiCreateDateCustomFieldRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
@@ -15172,16 +17039,6 @@ class DefaultApi extends base_1.BaseAPI {
      */
     createDateCustomField(requestParameters, options) {
         return (0, exports.DefaultApiFp)(this.configuration).createDateCustomField(requestParameters.acceptVersion, requestParameters.createDateCustomFieldRequest, options).then((request) => request(this.axios, this.basePath));
-    }
-    /**
-     *
-     * @summary Create a holiday time off
-     * @param {DefaultApiCreateHolidayTimeOffRequest} requestParameters Request parameters.
-     * @param {*} [options] Override http request option.
-     * @throws {RequiredError}
-     */
-    createHolidayTimeOff(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).createHolidayTimeOff(requestParameters.acceptVersion, requestParameters.timeOffHolidayInput, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -15224,6 +17081,16 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).createNoteForProject(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.createNoteForProjectRequest, options).then((request) => request(this.axios, this.basePath));
     }
     /**
+     * Adds every skill in the list or none: if one entry names a person or skill that doesn\'t exist, or a skill the person already has, nothing is added and the error names the entries. Use it for one person and one skill, or to give several people a skill in one request.
+     * @summary Add skills to people or placeholders
+     * @param {DefaultApiCreatePeopleSkillsRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    createPeopleSkills(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).createPeopleSkills(requestParameters.acceptVersion, requestParameters.createPeopleSkillsRequestInner, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
      *
      * @summary Create a people tag
      * @param {DefaultApiCreatePeopleTagRequest} requestParameters Request parameters.
@@ -15254,7 +17121,7 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).createPersonContract(requestParameters.personId, requestParameters.acceptVersion, requestParameters.contractInput, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * Also creates a contract that defaults to the role cost. Please note that placeholders with no project or assignments will be deleted within 24 hours.
+     * Also creates a contract that defaults to the role cost. Please note that placeholders that are not assigned to a project will be deleted within 24 hours.
      * @summary Create a placeholder
      * @param {DefaultApiCreatePlaceholderRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
@@ -15322,6 +17189,26 @@ class DefaultApi extends base_1.BaseAPI {
      */
     createProjectPhase(requestParameters, options) {
         return (0, exports.DefaultApiFp)(this.configuration).createProjectPhase(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.createProjectPhaseRequest, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * Budget minutes, or an amount, for a role on a phase of a project, or on its \'No Phase\' budget with a null phaseId. A second budget for the same phase and role is a conflict: update it instead. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+     * @summary Create a phase budget role
+     * @param {DefaultApiCreateProjectPhaseBudgetRoleRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    createProjectPhaseBudgetRole(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).createProjectPhaseBudgetRole(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.createProjectPhaseBudgetRoleRequest, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * Set a role\'s rate on the project, overriding the rate card. 409 if it has one. A role not yet on the project is added to it, with no hours, so the app lists the rate.
+     * @summary Create a rate for a role on a project
+     * @param {DefaultApiCreateProjectRateRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    createProjectRate(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).createProjectRate(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.createProjectRateRequest, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -15445,6 +17332,16 @@ class DefaultApi extends base_1.BaseAPI {
     }
     /**
      *
+     * @summary Delete a contract
+     * @param {DefaultApiDeleteContractRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    deleteContract(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).deleteContract(requestParameters.contractId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     *
      * @summary Delete a date custom field
      * @param {DefaultApiDeleteDateCustomFieldRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
@@ -15452,16 +17349,6 @@ class DefaultApi extends base_1.BaseAPI {
      */
     deleteDateCustomField(requestParameters, options) {
         return (0, exports.DefaultApiFp)(this.configuration).deleteDateCustomField(requestParameters.dateFieldId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
-    }
-    /**
-     *
-     * @summary Delete a holiday time off
-     * @param {DefaultApiDeleteHolidayTimeOffRequest} requestParameters Request parameters.
-     * @param {*} [options] Override http request option.
-     * @throws {RequiredError}
-     */
-    deleteHolidayTimeOff(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).deleteHolidayTimeOff(requestParameters.timeOffId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -15492,6 +17379,16 @@ class DefaultApi extends base_1.BaseAPI {
      */
     deleteLeaveTimeOffsBulk(requestParameters, options) {
         return (0, exports.DefaultApiFp)(this.configuration).deleteLeaveTimeOffsBulk(requestParameters.acceptVersion, requestParameters.deleteLeaveTimeOffsBulkRequest, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     *
+     * @summary Remove a skill from a person or placeholder
+     * @param {DefaultApiDeletePeopleSkillRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    deletePeopleSkill(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).deletePeopleSkill(requestParameters.personId, requestParameters.skillId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -15555,6 +17452,16 @@ class DefaultApi extends base_1.BaseAPI {
     }
     /**
      *
+     * @summary Delete an other expense on a project
+     * @param {DefaultApiDeleteProjectOtherExpenseRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    deleteProjectOtherExpense(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).deleteProjectOtherExpense(requestParameters.projectId, requestParameters.otherExpenseId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     *
      * @summary Delete a phase for a project
      * @param {DefaultApiDeleteProjectPhaseRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
@@ -15562,6 +17469,36 @@ class DefaultApi extends base_1.BaseAPI {
      */
     deleteProjectPhase(requestParameters, options) {
         return (0, exports.DefaultApiFp)(this.configuration).deleteProjectPhase(requestParameters.projectId, requestParameters.phaseId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * Remove the budget for a role on a phase. The role stays on the project. Needs the account\'s plan to include Phase Financials, else 403.
+     * @summary Delete a phase budget role
+     * @param {DefaultApiDeleteProjectPhaseBudgetRoleRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    deleteProjectPhaseBudgetRole(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).deleteProjectPhaseBudgetRole(requestParameters.projectId, requestParameters.phaseBudgetRoleId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * Remove several phase budget roles of a project in one call. Every id must be a phase budget role of the project, or nothing is removed and a 404 lists every id that isn\'t. The roles stay on the project. Needs the account\'s plan to include Phase Financials, else 403.
+     * @summary Delete phase budget roles in bulk
+     * @param {DefaultApiDeleteProjectPhaseBudgetRolesBulkRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    deleteProjectPhaseBudgetRolesBulk(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).deleteProjectPhaseBudgetRolesBulk(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.deleteProjectPhaseBudgetRolesBulkRequest, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * The role falls back to the rate card. 409 if people on the project have the role.
+     * @summary Delete a rate for a role on a project
+     * @param {DefaultApiDeleteProjectRateRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    deleteProjectRate(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).deleteProjectRate(requestParameters.projectId, requestParameters.projectRateId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      * Rate cards that are internal, standard, or have projects cannot be deleted
@@ -15664,7 +17601,7 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).getClient(requestParameters.clientId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * Get information about the currently authenticated user.
+     * Get information about the currently authenticated token and the account it acts on.
      * @summary Who am I?
      * @param {DefaultApiGetCurrentUserRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
@@ -15745,7 +17682,7 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).getPersonHoursReport(requestParameters.personId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.startDate, requestParameters.endDate, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * Get a report for a person containing data from the People Overview Report. Available under the Advanced Plan only. Contact help@runn.io to request beta access.
+     * Get a report for a person containing data from the People Overview Report. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
      * @summary Show metrics (beta)
      * @param {DefaultApiGetPersonReportRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
@@ -15805,7 +17742,17 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).getProjectPhase(requestParameters.projectId, requestParameters.phaseId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * Get a report for a project containing data from the Project Overview report. Available under the Advanced Plan only. Contact help@runn.io to request beta access.
+     * Get the budget for a role on a phase of a project, or on its \'No Phase\' budget when phaseId is null. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+     * @summary Get a phase budget role
+     * @param {DefaultApiGetProjectPhaseBudgetRoleRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    getProjectPhaseBudgetRole(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).getProjectPhaseBudgetRole(requestParameters.projectId, requestParameters.phaseBudgetRoleId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * Get a report for a project containing data from the Project Overview Report. Tentative projects are included: as in the in-app report, hours scheduled before today are treated as not having materialised and are excluded from a tentative project\'s metrics, while actuals logged before today still count. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
      * @summary Show metrics (beta)
      * @param {DefaultApiGetProjectReportRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
@@ -15922,27 +17869,27 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listActuals(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listActuals(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.sortBy, requestParameters.order, requestParameters.minDate, requestParameters.maxDate, requestParameters.projectId, requestParameters.roleId, requestParameters.personId, requestParameters.workstreamId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listActuals(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includeTotal, requestParameters.sortBy, requestParameters.order, requestParameters.minDate, requestParameters.maxDate, requestParameters.projectId, requestParameters.roleId, requestParameters.personId, requestParameters.workstreamId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * Get a list of assignments, paginated
+     * Get a list of assignments, paginated. [Learn more](https://developer.runn.io/docs/assignments).
      * @summary List assignments
      * @param {DefaultApiListAssignmentsRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listAssignments(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listAssignments(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.sortBy, requestParameters.order, requestParameters.personId, requestParameters.roleId, requestParameters.projectId, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listAssignments(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includeTotal, requestParameters.sortBy, requestParameters.order, requestParameters.personId, requestParameters.roleId, requestParameters.projectId, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * List all budget roles across all projects
+     * List budget roles across all projects, or only those of the projects in `projectId`.
      * @summary List budget roles
      * @param {DefaultApiListBudgetRolesRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listBudgetRoles(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listBudgetRoles(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listBudgetRoles(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -15975,14 +17922,14 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).listClients(requestParameters.sortBy, requestParameters.acceptVersion, requestParameters.name, requestParameters.order, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * See GET /people/{personId}/contracts to view all contracts for a specific person. See POST /people/{personId}/contracts to create a new contract for a person
+     * List contracts across all people, or only those of the people in `personId`.
      * @summary List contracts
      * @param {DefaultApiListContractsRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listContracts(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listContracts(requestParameters.sortBy, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, requestParameters.order, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listContracts(requestParameters.sortBy, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.personId, requestParameters.modifiedAfter, requestParameters.order, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -15995,7 +17942,7 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).listDateCustomFields(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.model, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * Get a list of events that have occurred. Expand the RESPONSES (200) panel below to see supported events from live accounts. Test accounts are not supported. More events will be added in the future.
+     * Get a list of events that have occurred. Expand the RESPONSES (200) panel below to see supported events. Test accounts are not supported. More events will be added in the future.
      * @summary List events
      * @param {DefaultApiListEventsRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
@@ -16052,17 +17999,17 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listLeaveTimeOffs(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listLeaveTimeOffs(requestParameters.sortBy, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.order, requestParameters.personId, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listLeaveTimeOffs(requestParameters.sortBy, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includeTotal, requestParameters.order, requestParameters.personId, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * List all milestones across all projects
+     * List milestones across all projects, or only those of the projects in `projectId`. Milestones of template projects are left out unless `projectId` names the template.
      * @summary List project milestones
      * @param {DefaultApiListMilestonesRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listMilestones(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listMilestones(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listMilestones(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16072,17 +18019,17 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listNotesForProject(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listNotesForProject(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listNotesForProject(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * List all other expenses across all projects
+     * List other expenses across all projects, or only those of the projects in `projectId`.
      * @summary List other expenses
      * @param {DefaultApiListOtherExpensesRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listOtherExpenses(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listOtherExpenses(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listOtherExpenses(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16092,17 +18039,17 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listPeople(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listPeople(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.sortBy, requestParameters.order, requestParameters.includePlaceholders, requestParameters.email, requestParameters.firstName, requestParameters.lastName, requestParameters.modifiedAfter, requestParameters.externalId, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listPeople(requestParameters.includeArchived, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includeTotal, requestParameters.sortBy, requestParameters.order, requestParameters.query, requestParameters.includePlaceholders, requestParameters.projectId, requestParameters.teamId, requestParameters.skillId, requestParameters.email, requestParameters.firstName, requestParameters.lastName, requestParameters.modifiedAfter, requestParameters.externalId, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * List current contracts across all people
+     * List current contracts across all people, or only those of the people in `personId`. A person with no contract covering today has no row.
      * @summary List people current contracts
      * @param {DefaultApiListPeopleCurrentContractsRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listPeopleCurrentContracts(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listPeopleCurrentContracts(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listPeopleCurrentContracts(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.personId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      * List all custom fields across all people
@@ -16132,7 +18079,7 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listPeopleSkills(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listPeopleSkills(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includePlaceholders, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listPeopleSkills(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.personId, requestParameters.skillId, requestParameters.includePlaceholders, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16172,7 +18119,7 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listPersonContracts(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listPersonContracts(requestParameters.personId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listPersonContracts(requestParameters.personId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16205,14 +18152,24 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).listPersonProjects(requestParameters.personId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * List all person requests across all projects
+     * The People report\'s Overview figures, from the same calculation as the People report (new) in the app. With startDate and endDate, the figures come in one period that is exactly the range, or with periodType, the range widened to whole weeks, months or quarters, one period each. Without startDate and endDate, they come in the periods the app\'s period picker opens on: four months from the month today is in, four quarters from the quarter today is in with periodType quarterly, or five weeks from the week holding the 1st of the month today is in with periodType weekly, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\'s today, so a caller sending no range should send its own today, and the same one on every page: a walk that crosses midnight at the end of a month would otherwise switch periods part way through. With groupBy=personName,projectName, each person or placeholder also comes with the figures under them, for each project, in children. Lists the account\'s active people, and its active placeholders that have a contract and an assignment on a project that isn\'t a template, starting by the last period\'s end and ending no earlier than today or the first period\'s start, whichever is later, so it lists no placeholders when the last period ends before today. Unless includeArchived=false, it also lists archived people with work from the first period\'s start on, and archived placeholders that have that contract and assignment. includePlaceholders=false leaves out every placeholder, archived or not. includeArchived and includePlaceholders both default to true. On /reports/projects, includeArchived defaults to false. teamId, tagId, managerId, contractRoleId and contractEmploymentType choose which of them are listed: a person or placeholder must match every one of them sent, and one of the values sent for each is enough. When contractRoleId and contractEmploymentType are both sent, the rule for the two together, below, also applies. teamId keeps only those of them in the teams sent, and tagId those that hold one of the tags sent. managerId keeps those whose own managers include one of the users sent, and on an account with people team permissions turned on, also people, not placeholders, in a team whose people one of them manages. contractRoleId keeps those with a contract in one of the roles sent on the days the periods cover, then counts their hours, money, capacity and time off only on those contracts\' days, and lists only those contracts on their rows. contractEmploymentType does the same for people with a contract of the employment types sent. A placeholder matches it on the placeholder value alone, whatever days its contracts cover, and its figures then count only on the days of its contracts, or with contractRoleId, of its contracts in the roles sent. When both are sent, a person with a contract that matches both is listed only when one such contract overlaps the days the periods cover, and then every contract that matches both, at any date, counts. A person with no contract that matches both is listed, as in the app, when a contract in a role sent and another of a type sent overlap those days, but with no contracts and 0 hours, money, capacity and time off. With ids, lists the account\'s people and placeholders asked for, archived ones included, each with a row even when they have no work; ids that aren\'t the account\'s people or placeholders are left out, and includeArchived, includePlaceholders, teamId, tagId, managerId, contractRoleId and contractEmploymentType can\'t be sent with ids, but includeTentativeWork can. Time on tentative projects counts, as it does in the app\'s People report (new) with tentative projects turned on, unless includeTentativeWork=false leaves it out; on a tentative project a day before today counts only its logged hours. With includeTentativeWork=false, a placeholder left with no counted work in the periods can get no row, even when asked for with ids, as in the app\'s People report (new), so a page can have fewer rows than limit, or none, and still have a nextCursor. With includeTentativeWork=false and any of includeArchived=false, teamId, tagId, managerId, contractRoleId and contractEmploymentType sent, a placeholder is also listed only when it\'s a project member of a confirmed project that isn\'t a template, archived or not, as in the app\'s People report (new). Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived and includePlaceholders count as one each when sent, and includeTentativeWork doesn\'t count. Reports for one account wait their turn, together with /reports/projects: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/people/{personId}, which uses an older calculation, rounds, and takes startDate as the first day of a periodType period rather than one end of a range. Here totalUtilization and billableUtilization aren\'t rounded, and are null rather than 0 when there\'s no effective capacity. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
+     * @summary List people metrics (beta)
+     * @param {DefaultApiListPersonReportsRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    listPersonReports(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).listPersonReports(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.ids, requestParameters.today, requestParameters.startDate, requestParameters.endDate, requestParameters.periodType, requestParameters.groupBy, requestParameters.fields, requestParameters.includeArchived, requestParameters.includePlaceholders, requestParameters.teamId, requestParameters.tagId, requestParameters.managerId, requestParameters.contractRoleId, requestParameters.contractEmploymentType, requestParameters.includeTentativeWork, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * List person requests across all projects, or only those of the projects in `projectId`.
      * @summary List person requests
      * @param {DefaultApiListPersonRequestsRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listPersonRequests(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listPersonRequests(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listPersonRequests(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16235,14 +18192,24 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).listPersonSkills(requestParameters.personId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * List all phases across all projects
+     * List the budget for each role on each phase, across all projects or only those in `projectId`. Template projects are left out. A null phaseId is the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. `modifiedAfter` matches a change to estimatedMinutes, but a rate change moves estimatedBudget without moving `updatedAt`. Needs the account\'s plan to include Phase Financials, else 403.
+     * @summary List phase budget roles
+     * @param {DefaultApiListPhaseBudgetRolesRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    listPhaseBudgetRoles(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).listPhaseBudgetRoles(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.phaseId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * List phases across all projects, or only those of the projects in `projectId`. Phases of template projects are left out.
      * @summary List phases
      * @param {DefaultApiListPhasesRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listPhases(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listPhases(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listPhases(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      * Note: The /people/_* endpoints also allows getting information on placeholders when using the `includePlaceholders` query parameter.
@@ -16282,7 +18249,7 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listProjectBudgetRoles(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listProjectBudgetRoles(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectBudgetRoles(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      * List all custom fields across all projects
@@ -16295,14 +18262,14 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).listProjectCustomFields(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * This endpoint excludes changes for when people are removed from a project
+     * This endpoint excludes changes for when people are removed from a project. A person has one row for each role and workstream they hold on a project. Filter by `projectId` to get the roles of the people on one project.
      * @summary List members of projects
      * @param {DefaultApiListProjectMembersRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listProjectMembers(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listProjectMembers(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectMembers(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, requestParameters.projectId, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16312,17 +18279,17 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listProjectMilestones(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listProjectMilestones(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.startDate, requestParameters.endDate, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectMilestones(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.startDate, requestParameters.endDate, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * List all project notes across all projects
+     * List project notes across all projects, or only those of the projects in `projectId`.
      * @summary List project notes
      * @param {DefaultApiListProjectNotesRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listProjectNotes(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listProjectNotes(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectNotes(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16332,7 +18299,7 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listProjectOtherExpenses(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listProjectOtherExpenses(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectOtherExpenses(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16352,7 +18319,17 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listProjectPersonRequests(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listProjectPersonRequests(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectPersonRequests(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * List the budget for each role on each phase of a project. Budgets with a null phaseId belong to the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+     * @summary List phase budget roles for a project
+     * @param {DefaultApiListProjectPhaseBudgetRolesRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    listProjectPhaseBudgetRoles(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectPhaseBudgetRoles(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.phaseId, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16362,17 +18339,27 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listProjectPhases(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listProjectPhases(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectPhases(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * List all role rates across all projects
+     * List role rates across all projects, or only those of the projects in `projectId`.
      * @summary List role rates
      * @param {DefaultApiListProjectRatesRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listProjectRates(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listProjectRates(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectRates(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * The Project report\'s Overview figures, from the same calculation as the Project report (new) in the app. Without ids, archived projects are left out unless includeArchived=true, and tentative projects are left out unless isConfirmed=false is sent. On /reports/people, includeArchived defaults to true. isConfirmed, clientId, teamId, pricingModel, tagId and managerId choose the projects listed: a project must match every one of them sent, and one of the values sent for each is enough. Without startDate and endDate, the figures cover each project\'s whole life, taken as 1950-01-01 to the end of the year ten years after today, and the list holds every project the filters choose. With them, the figures cover only the days in the range, and the list holds only the projects the filters choose that have work in it: an assignment running into the range, or an actual or other expense dated in it. A listed project can still show 0 hours, as when the range holds none of its assignments\' working days, or its only work there is an other expense, a placeholder\'s assignment before today, or, on a tentative project, work before today. With periodType, the figures also come split into weeks, months or quarters in metrics, and the range sent widens to whole periods, which the figures, the list and range then cover. With periodType and no startDate and endDate, the figures cover the default periods described under periodType, not each project\'s whole life, and the list holds only the projects the filters choose that have work in them, not every project the filters choose. With groupBy=projectName,personName, each project also comes with the figures under it, for each person and for its other expenses, in children. The budgets remaining always read the project\'s whole life, so they leave out the work in a range or period after the end of the year ten years after today, which the other figures count. With ids, the list holds the projects asked for, archived and tentative ones included, each with a row even when it has no work in the range; ids that aren\'t the account\'s projects, or are project templates, are left out, and includeArchived, isConfirmed, clientId, teamId, pricingModel, tagId and managerId can\'t be sent with ids. Either way a day up to and including today counts its logged hours, a later day its scheduled hours, and a day with only one of them that one; a tentative project\'s days before today count nothing. Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived counts as one when sent. Reports for one account wait their turn, together with /reports/people: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/projects/{projectId}, which uses an older calculation and rounds. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
+     * @summary List project metrics (beta)
+     * @param {DefaultApiListProjectReportsRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    listProjectReports(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectReports(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.ids, requestParameters.today, requestParameters.startDate, requestParameters.endDate, requestParameters.periodType, requestParameters.groupBy, requestParameters.fields, requestParameters.includeArchived, requestParameters.isConfirmed, requestParameters.clientId, requestParameters.teamId, requestParameters.pricingModel, requestParameters.tagId, requestParameters.managerId, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16382,7 +18369,7 @@ class DefaultApi extends base_1.BaseAPI {
      * @throws {RequiredError}
      */
     listProjectRoleRates(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listProjectRoleRates(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectRoleRates(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16405,14 +18392,14 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).listProjectTotalsReport(requestParameters.includeArchived, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * List all project workstreams across all projects
+     * List which workstreams are on which projects, across all projects or only those in `projectId`. Each row is a project and workstream id; read the workstream itself with its id.
      * @summary List project workstreams
      * @param {DefaultApiListProjectWorkstreamsRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listProjectWorkstreams(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listProjectWorkstreams(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listProjectWorkstreams(requestParameters.includeArchived, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.projectId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16425,14 +18412,14 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).listProjectWorkstreamsForProject(requestParameters.includeArchived, requestParameters.projectId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * See `GET /people/{id}/projects` for all projects by person
+     * List projects, optionally only those of the clients in `clientId` or with the people in `personId` as members. Template projects are left out.
      * @summary List projects
      * @param {DefaultApiListProjectsRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listProjects(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listProjects(requestParameters.includeArchived, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.sortBy, requestParameters.order, requestParameters.modifiedAfter, requestParameters.externalId, requestParameters.name, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listProjects(requestParameters.includeArchived, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.includeTotal, requestParameters.sortBy, requestParameters.order, requestParameters.query, requestParameters.clientId, requestParameters.personId, requestParameters.modifiedAfter, requestParameters.externalId, requestParameters.name, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16535,24 +18522,24 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).listUserViews(requestParameters.userId, requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * See `POST /invitations` for creating users
+     * See `POST /invitations` for creating users. `order` is ignored: users are always listed by id, ascending.
      * @summary List users
      * @param {DefaultApiListUsersRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listUsers(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listUsers(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listUsers(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, requestParameters.order, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     *
+     * List the account\'s views, or only the views allocated to the users in `userId`. `userId` needs Allocated Views to be enabled for the account.
      * @summary List views
      * @param {DefaultApiListViewsRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
      */
     listViews(requestParameters, options) {
-        return (0, exports.DefaultApiFp)(this.configuration).listViews(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
+        return (0, exports.DefaultApiFp)(this.configuration).listViews(requestParameters.acceptVersion, requestParameters.cursor, requestParameters.limit, requestParameters.userId, requestParameters.modifiedAfter, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16636,8 +18623,18 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).removeWorkstreamFromProject(requestParameters.projectId, requestParameters.workstreamId, requestParameters.acceptVersion, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * Returns Actual with updated minutes. Creates a new actual when there is none to update [Learn more](https://developer.runn.io/docs/actuals-notes).
-     * @summary Update an actual
+     * Moves a phase to a new start date and moves its assignments by the same number of weekdays, keeping each assignment\'s own weekday length. Assignments marked as non-working days stay where they are, and actuals are never moved. The whole move is applied in one transaction, so either every date changes or none does. To change a phase\'s dates without touching its assignments, use `PATCH /projects/{projectId}/phases/{phaseId}` instead. This endpoint is in limited release and returns 403 for accounts without access. Please contact help@runn.io if you\'d like to use it.
+     * @summary Reschedule a phase and its assignments (beta)
+     * @param {DefaultApiRescheduleProjectPhaseRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    rescheduleProjectPhase(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).rescheduleProjectPhase(requestParameters.projectId, requestParameters.phaseId, requestParameters.acceptVersion, requestParameters.rescheduleProjectPhaseRequest, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * Adds minutes to an existing actual. If no actual matches the date, project, person, role, and workstream, a new one is created. To overwrite the existing minutes instead of adding to them, use [Create or overwrite an actual](https://developer.runn.io/reference/post_actuals). When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
+     * @summary Create or add to an existing actual
      * @param {DefaultApiUpdateActualTimeEntryRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
      * @throws {RequiredError}
@@ -16687,6 +18684,16 @@ class DefaultApi extends base_1.BaseAPI {
     }
     /**
      *
+     * @summary Update the level of a person or placeholder\'s skill
+     * @param {DefaultApiUpdatePeopleSkillRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    updatePeopleSkill(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).updatePeopleSkill(requestParameters.acceptVersion, requestParameters.updatePeopleSkillRequest, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     *
      * @summary Update a people tag
      * @param {DefaultApiUpdatePeopleTagRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
@@ -16696,7 +18703,7 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).updatePeopleTag(requestParameters.peopleTagId, requestParameters.acceptVersion, requestParameters.updatePeopleTagRequest, options).then((request) => request(this.axios, this.basePath));
     }
     /**
-     * To add a new role or job title to a person, see POST /people/{personId}/contracts
+     * To add a new role or job title to a person, see POST /people/{personId}/contracts. Archiving a person (isArchived: true) fails while they have ongoing or future contracts. Add an end date to each ongoing contract via PATCH /people/{personId}/contracts/{contractId}, and delete any contract that starts in the future via DELETE /people/{personId}/contracts/{contractId}, before archiving. Setting holidaysGroupId moves the person to that holidays group, and null removes them from their group; either way the person\'s holiday time offs from today onwards are replaced to match, single-day leave on a new holiday date is removed, work scheduled on a date that stops being a holiday becomes normal work (or is removed when other work in the same project, role and workstream already covers it, and also in the same phase when phase rescheduling is on for the account), and past time offs are kept.
      * @summary Update a person or placeholder
      * @param {DefaultApiUpdatePersonRequest} requestParameters Request parameters.
      * @param {*} [options] Override http request option.
@@ -16714,6 +18721,16 @@ class DefaultApi extends base_1.BaseAPI {
      */
     updatePersonCheckboxCustomField(requestParameters, options) {
         return (0, exports.DefaultApiFp)(this.configuration).updatePersonCheckboxCustomField(requestParameters.personId, requestParameters.acceptVersion, requestParameters.updatePersonCheckboxCustomFieldRequest, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * Update one of a person\'s contracts. Adding an end date to an ongoing contract here lets the person be archived (see PATCH /people/{personId}).
+     * @summary Update a contract for a person
+     * @param {DefaultApiUpdatePersonContractRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    updatePersonContract(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).updatePersonContract(requestParameters.personId, requestParameters.contractId, requestParameters.acceptVersion, requestParameters.updatePersonContractRequest, options).then((request) => request(this.axios, this.basePath));
     }
     /**
      *
@@ -16836,6 +18853,16 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).updateProjectPhase(requestParameters.projectId, requestParameters.phaseId, requestParameters.acceptVersion, requestParameters.updateProjectPhaseRequest, options).then((request) => request(this.axios, this.basePath));
     }
     /**
+     * Change the minutes, or the amount, budgeted for a role on a phase. To remove the budget, delete the phase budget role. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+     * @summary Update a phase budget role
+     * @param {DefaultApiUpdateProjectPhaseBudgetRoleRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    updateProjectPhaseBudgetRole(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).updateProjectPhaseBudgetRole(requestParameters.projectId, requestParameters.phaseBudgetRoleId, requestParameters.acceptVersion, requestParameters.updateProjectPhaseBudgetRoleRequest, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
      *
      * @summary Update a rate for a role on a project
      * @param {DefaultApiUpdateProjectRoleRateRequest} requestParameters Request parameters.
@@ -16956,6 +18983,16 @@ class DefaultApi extends base_1.BaseAPI {
         return (0, exports.DefaultApiFp)(this.configuration).updateTextCustomField(requestParameters.textFieldId, requestParameters.acceptVersion, requestParameters.updateCheckboxCustomFieldRequest, options).then((request) => request(this.axios, this.basePath));
     }
     /**
+     * Currently supports updating people team access for restricted people managers.
+     * @summary Update a user
+     * @param {DefaultApiUpdateUserRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    updateUser(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).updateUser(requestParameters.userId, requestParameters.acceptVersion, requestParameters.updateUserRequest, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
      *
      * @summary Update a workstream
      * @param {DefaultApiUpdateWorkstreamRequest} requestParameters Request parameters.
@@ -16964,6 +19001,16 @@ class DefaultApi extends base_1.BaseAPI {
      */
     updateWorkstream(requestParameters, options) {
         return (0, exports.DefaultApiFp)(this.configuration).updateWorkstream(requestParameters.workstreamId, requestParameters.acceptVersion, requestParameters.updateWorkstreamRequest, options).then((request) => request(this.axios, this.basePath));
+    }
+    /**
+     * Budget minutes, or amounts, for several roles on phases of a project in one call: a phase and role with no budget yet gets one, and an existing one is updated. All or nothing: if any value is invalid, nothing is saved and a 400 lists every invalid value by its index in `values`, as the other bulk endpoints do. A body that doesn\'t match the schema (a missing field, a wrong type or a null) is refused before the values are checked, with those problems only. A phase and role may appear once per call. Returns the phase budget roles in the order of `values`. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+     * @summary Create or update phase budget roles in bulk
+     * @param {DefaultApiUpsertProjectPhaseBudgetRolesBulkRequest} requestParameters Request parameters.
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     */
+    upsertProjectPhaseBudgetRolesBulk(requestParameters, options) {
+        return (0, exports.DefaultApiFp)(this.configuration).upsertProjectPhaseBudgetRolesBulk(requestParameters.projectId, requestParameters.acceptVersion, requestParameters.upsertProjectPhaseBudgetRolesBulkRequest, options).then((request) => request(this.axios, this.basePath));
     }
 }
 exports.DefaultApi = DefaultApi;
@@ -17043,10 +19090,10 @@ exports.CreateClientAcceptVersionEnum = {
 exports.CreateClientsBulkAcceptVersionEnum = {
     _100: '1.0.0',
 };
-exports.CreateDateCustomFieldAcceptVersionEnum = {
+exports.CreateContractAcceptVersionEnum = {
     _100: '1.0.0',
 };
-exports.CreateHolidayTimeOffAcceptVersionEnum = {
+exports.CreateDateCustomFieldAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.CreateInvitationAcceptVersionEnum = {
@@ -17059,6 +19106,9 @@ exports.CreateLeaveTimeOffsBulkAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.CreateNoteForProjectAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.CreatePeopleSkillsAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.CreatePeopleTagAcceptVersionEnum = {
@@ -17089,6 +19139,12 @@ exports.CreateProjectPersonRequestAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.CreateProjectPhaseAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.CreateProjectPhaseBudgetRoleAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.CreateProjectRateAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.CreateProjectTagAcceptVersionEnum = {
@@ -17127,10 +19183,10 @@ exports.DeleteAssignmentAcceptVersionEnum = {
 exports.DeleteCheckboxCustomFieldAcceptVersionEnum = {
     _100: '1.0.0',
 };
-exports.DeleteDateCustomFieldAcceptVersionEnum = {
+exports.DeleteContractAcceptVersionEnum = {
     _100: '1.0.0',
 };
-exports.DeleteHolidayTimeOffAcceptVersionEnum = {
+exports.DeleteDateCustomFieldAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.DeleteInvitationAcceptVersionEnum = {
@@ -17140,6 +19196,9 @@ exports.DeleteLeaveTimeOffAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.DeleteLeaveTimeOffsBulkAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.DeletePeopleSkillAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.DeletePeopleTagAcceptVersionEnum = {
@@ -17160,7 +19219,19 @@ exports.DeleteProjectBudgetRoleAcceptVersionEnum = {
 exports.DeleteProjectMilestoneAcceptVersionEnum = {
     _100: '1.0.0',
 };
+exports.DeleteProjectOtherExpenseAcceptVersionEnum = {
+    _100: '1.0.0',
+};
 exports.DeleteProjectPhaseAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.DeleteProjectPhaseBudgetRoleAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.DeleteProjectPhaseBudgetRolesBulkAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.DeleteProjectRateAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.DeleteRateCardAcceptVersionEnum = {
@@ -17238,6 +19309,9 @@ exports.GetProjectPersonRequestAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.GetProjectPhaseAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.GetProjectPhaseBudgetRoleAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.GetProjectReportAcceptVersionEnum = {
@@ -17459,6 +19533,44 @@ exports.ListPersonLeaveAcceptVersionEnum = {
 exports.ListPersonProjectsAcceptVersionEnum = {
     _100: '1.0.0',
 };
+exports.ListPersonReportsAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.ListPersonReportsPeriodTypeEnum = {
+    Weekly: 'weekly',
+    Monthly: 'monthly',
+    Quarterly: 'quarterly',
+};
+exports.ListPersonReportsGroupByEnum = {
+    PersonName: 'personName',
+    PersonNameprojectName: 'personName,projectName',
+};
+exports.ListPersonReportsFieldsEnum = {
+    IsArchived: 'isArchived',
+    IsPlaceholder: 'isPlaceholder',
+    Contracts: 'contracts',
+    ResourcingRequest: 'resourcingRequest',
+    Revenue: 'revenue',
+    ProjectCosts: 'projectCosts',
+    BusinessCost: 'businessCost',
+    TotalHours: 'totalHours',
+    BillableHours: 'billableHours',
+    NonBillableHours: 'nonBillableHours',
+    TotalUtilization: 'totalUtilization',
+    BillableUtilization: 'billableUtilization',
+    ContractCapacity: 'contractCapacity',
+    EffectiveCapacity: 'effectiveCapacity',
+    RemainingAvailability: 'remainingAvailability',
+    TimeOff: 'timeOff',
+    Overtime: 'overtime',
+    Id: 'id',
+    Name: 'name',
+};
+exports.ListPersonReportsContractEmploymentTypeEnum = {
+    Employee: 'employee',
+    Contractor: 'contractor',
+    Placeholder: 'placeholder',
+};
 exports.ListPersonRequestsAcceptVersionEnum = {
     _100: '1.0.0',
 };
@@ -17466,6 +19578,9 @@ exports.ListPersonRosteredTimeOffsAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.ListPersonSkillsAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.ListPhaseBudgetRolesAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.ListPhasesAcceptVersionEnum = {
@@ -17513,11 +19628,57 @@ exports.ListProjectPeopleAcceptVersionEnum = {
 exports.ListProjectPersonRequestsAcceptVersionEnum = {
     _100: '1.0.0',
 };
+exports.ListProjectPhaseBudgetRolesAcceptVersionEnum = {
+    _100: '1.0.0',
+};
 exports.ListProjectPhasesAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.ListProjectRatesAcceptVersionEnum = {
     _100: '1.0.0',
+};
+exports.ListProjectReportsAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.ListProjectReportsPeriodTypeEnum = {
+    Weekly: 'weekly',
+    Monthly: 'monthly',
+    Quarterly: 'quarterly',
+};
+exports.ListProjectReportsGroupByEnum = {
+    ProjectName: 'projectName',
+    ProjectNamepersonName: 'projectName,personName',
+};
+exports.ListProjectReportsFieldsEnum = {
+    ClientName: 'clientName',
+    IsArchived: 'isArchived',
+    IsConfirmed: 'isConfirmed',
+    PricingModel: 'pricingModel',
+    BudgetMethod: 'budgetMethod',
+    ProjectBudget: 'projectBudget',
+    ProjectBudgetRemaining: 'projectBudgetRemaining',
+    PhaseRoleBudget: 'phaseRoleBudget',
+    PhaseRoleBudgetRemaining: 'phaseRoleBudgetRemaining',
+    PhaseRoleBudgetHours: 'phaseRoleBudgetHours',
+    PhaseRoleBudgetRemainingHours: 'phaseRoleBudgetRemainingHours',
+    TmBenchmark: 'tmBenchmark',
+    Revenue: 'revenue',
+    Costs: 'costs',
+    Profit: 'profit',
+    Margin: 'margin',
+    TotalHours: 'totalHours',
+    BillableHours: 'billableHours',
+    NonBillableHours: 'nonBillableHours',
+    IsPlaceholder: 'isPlaceholder',
+    OtherExpensesBudget: 'otherExpensesBudget',
+    OtherExpensesBudgetRemaining: 'otherExpensesBudgetRemaining',
+    Id: 'id',
+    Name: 'name',
+};
+exports.ListProjectReportsPricingModelEnum = {
+    Fp: 'fp',
+    Tm: 'tm',
+    Nb: 'nb',
 };
 exports.ListProjectRoleRatesAcceptVersionEnum = {
     _100: '1.0.0',
@@ -17633,6 +19794,10 @@ exports.ListUserViewsAcceptVersionEnum = {
 exports.ListUsersAcceptVersionEnum = {
     _100: '1.0.0',
 };
+exports.ListUsersOrderEnum = {
+    Asc: 'asc',
+    Desc: 'desc',
+};
 exports.ListViewsAcceptVersionEnum = {
     _100: '1.0.0',
 };
@@ -17669,6 +19834,9 @@ exports.RemoveViewFromUserAcceptVersionEnum = {
 exports.RemoveWorkstreamFromProjectAcceptVersionEnum = {
     _100: '1.0.0',
 };
+exports.RescheduleProjectPhaseAcceptVersionEnum = {
+    _100: '1.0.0',
+};
 exports.UpdateActualTimeEntryAcceptVersionEnum = {
     _100: '1.0.0',
 };
@@ -17684,6 +19852,9 @@ exports.UpdateContractAcceptVersionEnum = {
 exports.UpdateDateCustomFieldAcceptVersionEnum = {
     _100: '1.0.0',
 };
+exports.UpdatePeopleSkillAcceptVersionEnum = {
+    _100: '1.0.0',
+};
 exports.UpdatePeopleTagAcceptVersionEnum = {
     _100: '1.0.0',
 };
@@ -17691,6 +19862,9 @@ exports.UpdatePersonAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.UpdatePersonCheckboxCustomFieldAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.UpdatePersonContractAcceptVersionEnum = {
     _100: '1.0.0',
 };
 exports.UpdatePersonDateCustomFieldAcceptVersionEnum = {
@@ -17729,6 +19903,9 @@ exports.UpdateProjectPersonRequestAcceptVersionEnum = {
 exports.UpdateProjectPhaseAcceptVersionEnum = {
     _100: '1.0.0',
 };
+exports.UpdateProjectPhaseBudgetRoleAcceptVersionEnum = {
+    _100: '1.0.0',
+};
 exports.UpdateProjectRoleRateAcceptVersionEnum = {
     _100: '1.0.0',
 };
@@ -17765,6 +19942,12 @@ exports.UpdateTeamAcceptVersionEnum = {
 exports.UpdateTextCustomFieldAcceptVersionEnum = {
     _100: '1.0.0',
 };
+exports.UpdateUserAcceptVersionEnum = {
+    _100: '1.0.0',
+};
 exports.UpdateWorkstreamAcceptVersionEnum = {
+    _100: '1.0.0',
+};
+exports.UpsertProjectPhaseBudgetRolesBulkAcceptVersionEnum = {
     _100: '1.0.0',
 };

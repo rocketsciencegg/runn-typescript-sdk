@@ -5,7 +5,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**name** | **string** |  | [default to undefined]
+**name** | **string** | The name given to the API token. | [default to undefined]
+**account** | [**GetCurrentUser200ResponseAccount**](GetCurrentUser200ResponseAccount.md) |  | [default to undefined]
 
 ## Example
 
@@ -14,6 +15,7 @@ import { GetCurrentUser200Response } from 'runn-typescript-sdk';
 
 const instance: GetCurrentUser200Response = {
     name,
+    account,
 };
 ```
 

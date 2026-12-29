@@ -8,8 +8,9 @@ Name | Type | Description | Notes
 **firstName** | **string** |  | [optional] [default to undefined]
 **lastName** | **string** |  | [optional] [default to undefined]
 **email** | **string** |  | [optional] [default to undefined]
-**tags** | [**Array&lt;UpdatePersonRequestTagsInner&gt;**](UpdatePersonRequestTagsInner.md) |  | [optional] [default to undefined]
+**tags** | [**Array&lt;CreateInvitationRequestAllOfPeopleTeamsInner&gt;**](CreateInvitationRequestAllOfPeopleTeamsInner.md) |  | [optional] [default to undefined]
 **teamId** | **number** |  | [optional] [default to undefined]
+**holidaysGroupId** | **number** |  | [optional] [default to undefined]
 **references** | [**Array&lt;Reference&gt;**](Reference.md) |  | [optional] [default to undefined]
 **isArchived** | **boolean** |  | [optional] [default to undefined]
 **managers** | [**Array&lt;UpdatePersonRequestManagersInner&gt;**](UpdatePersonRequestManagersInner.md) |  | [optional] [default to undefined]
@@ -25,6 +26,7 @@ const instance: UpdatePersonRequest = {
     email,
     tags,
     teamId,
+    holidaysGroupId,
     references,
     isArchived,
     managers,

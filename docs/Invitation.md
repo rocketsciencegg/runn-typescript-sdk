@@ -16,6 +16,7 @@ Name | Type | Description | Notes
 **manageAccountPermission** | **boolean** | Manage account permission level | [default to undefined]
 **addAllPeopleToProjectsPermission** | **boolean** | Add all people to projects permission level | [default to undefined]
 **viewPlannerPermission** | **boolean** | View planner permission level | [default to undefined]
+**peopleTeams** | [**Array&lt;CreateInvitationRequestAllOfPeopleTeamsInner&gt;**](CreateInvitationRequestAllOfPeopleTeamsInner.md) | Teams staged for this invitation; they become people-management grants when the invitation is accepted. Always returned; empty when none were requested. | [default to undefined]
 **createdAt** | **string** | Timestamp of when the object was created. | [default to undefined]
 **sentAt** | **string** | Date and time when the invitation was last sent | [default to undefined]
 **expiresAt** | **string** | Date and time when the invitation expires | [default to undefined]
@@ -37,6 +38,7 @@ const instance: Invitation = {
     manageAccountPermission,
     addAllPeopleToProjectsPermission,
     viewPlannerPermission,
+    peopleTeams,
     createdAt,
     sentAt,
     expiresAt,

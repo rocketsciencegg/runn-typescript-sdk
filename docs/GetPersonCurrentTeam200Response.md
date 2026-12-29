@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**values** | [**Array&lt;GetPersonCurrentTeam200ResponseValuesInner&gt;**](GetPersonCurrentTeam200ResponseValuesInner.md) |  | [default to undefined]
+**values** | [**Array&lt;PersonTeam&gt;**](PersonTeam.md) |  | [default to undefined]
 **nextCursor** | **string** |  | [default to undefined]
 
 ## Example

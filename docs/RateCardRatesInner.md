@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**role** | [**RateCardRatesInnerRole**](RateCardRatesInnerRole.md) |  | [default to undefined]
+**role** | [**PersonCustomFieldsSelectInnerValuesInner**](PersonCustomFieldsSelectInnerValuesInner.md) |  | [default to undefined]
 **rateHourly** | **number** |  | [default to undefined]
 **rateDaily** | **number** |  | [default to undefined]
 

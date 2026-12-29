@@ -53,6 +53,7 @@ Generated from `runn.json` using [OpenAPI Generator](https://openapi-generator.t
 
 ```bash
 just install-jdk  # System deps (Java)
+just refresh      # Download Runn's latest spec, regenerate + compile
 just build        # Regenerate + compile
 just compile      # TypeScript only
 ```

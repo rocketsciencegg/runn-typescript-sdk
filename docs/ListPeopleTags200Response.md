@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**values** | [**Array&lt;ListPeopleTags200ResponseValuesInner&gt;**](ListPeopleTags200ResponseValuesInner.md) |  | [default to undefined]
+**values** | [**Array&lt;PeopleTag&gt;**](PeopleTag.md) |  | [default to undefined]
 **nextCursor** | **string** |  | [default to undefined]
 
 ## Example

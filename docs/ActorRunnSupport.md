@@ -1,6 +1,6 @@
 # ActorRunnSupport
 
-The Runn Support actor represents an action performed by the Runn supprt team. If you have questions about actions performed by the Runn support team, please contact the Runn team.
+The Runn Support actor represents an action performed by the Runn support team. If you have questions about actions performed by the Runn support team, please contact the Runn team.
 
 ## Properties
 

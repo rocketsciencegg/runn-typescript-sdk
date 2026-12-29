@@ -1,4 +1,4 @@
-# CreatePersonRequestRosteredDays
+# CreateContractRequestRosteredDays
 
 Every value must be the same as minutesPerDay or 0.
 
@@ -15,9 +15,9 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { CreatePersonRequestRosteredDays } from 'runn-typescript-sdk';
+import { CreateContractRequestRosteredDays } from 'runn-typescript-sdk';
 
-const instance: CreatePersonRequestRosteredDays = {
+const instance: CreateContractRequestRosteredDays = {
     monday,
     tuesday,
     wednesday,

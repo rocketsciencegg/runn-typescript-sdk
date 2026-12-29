@@ -9,6 +9,7 @@ Name | Type | Description | Notes
 **name** | **string** | Display name for the custom field text | [default to undefined]
 **description** | **string** |  | [default to undefined]
 **model** | **string** | The field type of the custom field | [default to undefined]
+**appliesTo** | **string** | Who a People custom field shows for: &#x60;PEOPLE_ONLY&#x60; for people only, &#x60;PLACEHOLDERS_ONLY&#x60; for placeholders only, or &#x60;PEOPLE_AND_PLACEHOLDERS&#x60; for both. Projects custom fields are always &#x60;PEOPLE_AND_PLACEHOLDERS&#x60;. It can\&#39;t be changed after the field is created. | [default to undefined]
 **required** | **boolean** | Whether or not the text is a required field | [default to undefined]
 **showInPlanner** | **boolean** | Whether or not the custom field text is shown in the project or person planner in the app UI | [default to undefined]
 **sortOrder** | **number** | The sort order of the custom field text | [default to undefined]
@@ -24,6 +25,7 @@ const instance: CustomFieldText = {
     name,
     description,
     model,
+    appliesTo,
     required,
     showInPlanner,
     sortOrder,

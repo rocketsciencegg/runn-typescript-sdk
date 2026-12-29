@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**status** | **string** |  | [default to undefined]
+**status** | [**PersonRequestStatus**](PersonRequestStatus.md) |  | [default to undefined]
 
 ## Example
 

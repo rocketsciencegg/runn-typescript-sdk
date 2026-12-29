@@ -14,18 +14,19 @@ All URIs are relative to *https://api.runn.io*
 |[**addWorkstreamToProject**](#addworkstreamtoproject) | **POST** /projects/{projectId}/project-workstreams/{workstreamId}/ | Add a workstream to a project|
 |[**allocateViewToUser**](#allocateviewtouser) | **POST** /users/{userId}/views/{viewId} | Allocate a view to a user|
 |[**convertLegacyId**](#convertlegacyid) | **GET** /legacy-id/{model}/{legacyId} | Convert a legacy ID from API v0 to a new ID|
-|[**createActual**](#createactual) | **POST** /actuals/ | Create or update an actual|
-|[**createActualsBulk**](#createactualsbulk) | **POST** /actuals/bulk/ | Create or update actuals in bulk|
+|[**createActual**](#createactual) | **POST** /actuals/ | Create or overwrite an actual|
+|[**createActualsBulk**](#createactualsbulk) | **POST** /actuals/bulk/ | Create or overwrite actuals in bulk|
 |[**createAssignment**](#createassignment) | **POST** /assignments/ | Create an assignment|
 |[**createCheckboxCustomField**](#createcheckboxcustomfield) | **POST** /custom-fields/checkbox/ | Create a checkbox custom field|
 |[**createClient**](#createclient) | **POST** /clients/ | Create a client|
 |[**createClientsBulk**](#createclientsbulk) | **POST** /clients/bulk/ | Create clients in bulk|
+|[**createContract**](#createcontract) | **POST** /contracts/ | Add a new contract to a person|
 |[**createDateCustomField**](#createdatecustomfield) | **POST** /custom-fields/date/ | Create a date custom field|
-|[**createHolidayTimeOff**](#createholidaytimeoff) | **POST** /time-offs/holidays/ | Create a holiday time off|
 |[**createInvitation**](#createinvitation) | **POST** /invitations/ | Create an invitation for a user|
 |[**createLeaveTimeOff**](#createleavetimeoff) | **POST** /time-offs/leave/ | Create a leave time off|
 |[**createLeaveTimeOffsBulk**](#createleavetimeoffsbulk) | **POST** /time-offs/leave/bulk/ | Create leave time offs in bulk|
 |[**createNoteForProject**](#createnoteforproject) | **POST** /projects/{projectId}/notes/ | Create a project note|
+|[**createPeopleSkills**](#createpeopleskills) | **POST** /people/skills/ | Add skills to people or placeholders|
 |[**createPeopleTag**](#createpeopletag) | **POST** /people-tags/ | Create a people tag|
 |[**createPerson**](#createperson) | **POST** /people/ | Create a person|
 |[**createPersonContract**](#createpersoncontract) | **POST** /people/{personId}/contracts/ | Add a new contract to a person|
@@ -36,6 +37,8 @@ All URIs are relative to *https://api.runn.io*
 |[**createProjectOtherExpense**](#createprojectotherexpense) | **POST** /projects/{projectId}/other-expenses/ | Create an other expense for a project|
 |[**createProjectPersonRequest**](#createprojectpersonrequest) | **POST** /projects/{projectId}/person-requests/ | Create a person request on a project|
 |[**createProjectPhase**](#createprojectphase) | **POST** /projects/{projectId}/phases/ | Create a phase for a project|
+|[**createProjectPhaseBudgetRole**](#createprojectphasebudgetrole) | **POST** /projects/{projectId}/phase-budget-roles/ | Create a phase budget role|
+|[**createProjectRate**](#createprojectrate) | **POST** /projects/{projectId}/project-rates/ | Create a rate for a role on a project|
 |[**createProjectTag**](#createprojecttag) | **POST** /project-tags/ | Create a project tag|
 |[**createRateCard**](#createratecard) | **POST** /rate-cards/ | Create a rate card|
 |[**createRole**](#createrole) | **POST** /roles/ | Create a role|
@@ -48,18 +51,23 @@ All URIs are relative to *https://api.runn.io*
 |[**deleteActual**](#deleteactual) | **DELETE** /actuals/{actualId}/ | Delete a specific actual|
 |[**deleteAssignment**](#deleteassignment) | **DELETE** /assignments/{assignmentId}/ | Delete an assignment|
 |[**deleteCheckboxCustomField**](#deletecheckboxcustomfield) | **DELETE** /custom-fields/checkbox/{checkboxFieldId} | Delete a checkbox custom field|
+|[**deleteContract**](#deletecontract) | **DELETE** /contracts/{contractId} | Delete a contract|
 |[**deleteDateCustomField**](#deletedatecustomfield) | **DELETE** /custom-fields/date/{dateFieldId} | Delete a date custom field|
-|[**deleteHolidayTimeOff**](#deleteholidaytimeoff) | **DELETE** /time-offs/holidays/{timeOffId} | Delete a holiday time off|
 |[**deleteInvitation**](#deleteinvitation) | **DELETE** /invitations/{invitationId} | Delete an invitation|
 |[**deleteLeaveTimeOff**](#deleteleavetimeoff) | **DELETE** /time-offs/leave/{timeOffId}/ | Delete a leave time off|
 |[**deleteLeaveTimeOffsBulk**](#deleteleavetimeoffsbulk) | **DELETE** /time-offs/leave/bulk/ | Delete leave time offs in bulk|
+|[**deletePeopleSkill**](#deletepeopleskill) | **DELETE** /people/skills/ | Remove a skill from a person or placeholder|
 |[**deletePeopleTag**](#deletepeopletag) | **DELETE** /people-tags/{peopleTagId} | Delete a people tag|
 |[**deletePerson**](#deleteperson) | **DELETE** /people/{personId} | Delete a person or placeholder|
 |[**deletePersonContract**](#deletepersoncontract) | **DELETE** /people/{personId}/contracts/{contractId} | Delete a contract for a person|
 |[**deleteProject**](#deleteproject) | **DELETE** /projects/{projectId}/ | Delete a project|
 |[**deleteProjectBudgetRole**](#deleteprojectbudgetrole) | **DELETE** /projects/{projectId}/budget-roles/{roleId} | Delete a project budget role|
 |[**deleteProjectMilestone**](#deleteprojectmilestone) | **DELETE** /projects/{projectId}/milestones/{milestoneId} | Delete a milestone for a project|
+|[**deleteProjectOtherExpense**](#deleteprojectotherexpense) | **DELETE** /projects/{projectId}/other-expenses/{otherExpenseId}/ | Delete an other expense on a project|
 |[**deleteProjectPhase**](#deleteprojectphase) | **DELETE** /projects/{projectId}/phases/{phaseId} | Delete a phase for a project|
+|[**deleteProjectPhaseBudgetRole**](#deleteprojectphasebudgetrole) | **DELETE** /projects/{projectId}/phase-budget-roles/{phaseBudgetRoleId} | Delete a phase budget role|
+|[**deleteProjectPhaseBudgetRolesBulk**](#deleteprojectphasebudgetrolesbulk) | **DELETE** /projects/{projectId}/phase-budget-roles/bulk/ | Delete phase budget roles in bulk|
+|[**deleteProjectRate**](#deleteprojectrate) | **DELETE** /projects/{projectId}/project-rates/{projectRateId}/ | Delete a rate for a role on a project|
 |[**deleteRateCard**](#deleteratecard) | **DELETE** /rate-cards/{rateCardId} | Delete a rate card|
 |[**deleteRosteredTimeOff**](#deleterosteredtimeoff) | **DELETE** /time-offs/rostered-off/{timeOffId} | Delete a rostered time off|
 |[**deleteSelectCustomField**](#deleteselectcustomfield) | **DELETE** /custom-fields/select/{selectFieldId} | Delete a select custom field|
@@ -84,6 +92,7 @@ All URIs are relative to *https://api.runn.io*
 |[**getProjectHoursReport**](#getprojecthoursreport) | **GET** /reports/hours/projects/{projectId} | Get by-day entries for a project with assignments and actuals|
 |[**getProjectPersonRequest**](#getprojectpersonrequest) | **GET** /projects/{projectId}/person-requests/{personRequestId} | Show a single person request for a project|
 |[**getProjectPhase**](#getprojectphase) | **GET** /projects/{projectId}/phases/{phaseId} | Show a phase for a project|
+|[**getProjectPhaseBudgetRole**](#getprojectphasebudgetrole) | **GET** /projects/{projectId}/phase-budget-roles/{phaseBudgetRoleId} | Get a phase budget role|
 |[**getProjectReport**](#getprojectreport) | **GET** /reports/projects/{projectId}/ | Show metrics (beta)|
 |[**getProjectTag**](#getprojecttag) | **GET** /project-tags/{projectTagId} | Show a project tag|
 |[**getProjectTimesheetLock**](#getprojecttimesheetlock) | **GET** /projects/{projectId}/timesheet-lock/ | Show a timesheet lock for a project|
@@ -124,9 +133,11 @@ All URIs are relative to *https://api.runn.io*
 |[**listPersonHolidays**](#listpersonholidays) | **GET** /people/{personId}/time-offs/holidays | List holidays for a person|
 |[**listPersonLeave**](#listpersonleave) | **GET** /people/{personId}/time-offs/leave | List leave for a person|
 |[**listPersonProjects**](#listpersonprojects) | **GET** /people/{personId}/projects/ | List projects for a person or placeholder|
+|[**listPersonReports**](#listpersonreports) | **GET** /reports/people/ | List people metrics (beta)|
 |[**listPersonRequests**](#listpersonrequests) | **GET** /person-requests/ | List person requests|
 |[**listPersonRosteredTimeOffs**](#listpersonrosteredtimeoffs) | **GET** /people/{personId}/time-offs/rostered-off | List rostered time offs for a person|
 |[**listPersonSkills**](#listpersonskills) | **GET** /people/{personId}/skills/ | List skills for a person or placeholder|
+|[**listPhaseBudgetRoles**](#listphasebudgetroles) | **GET** /phase-budget-roles/ | List phase budget roles|
 |[**listPhases**](#listphases) | **GET** /phases/ | List phases|
 |[**listPlaceholders**](#listplaceholders) | **GET** /placeholders/ | List placeholders|
 |[**listProjectActuals**](#listprojectactuals) | **GET** /projects/{projectId}/actuals/ | List actuals for a project|
@@ -139,8 +150,10 @@ All URIs are relative to *https://api.runn.io*
 |[**listProjectOtherExpenses**](#listprojectotherexpenses) | **GET** /projects/{projectId}/other-expenses/ | List other expenses for a project|
 |[**listProjectPeople**](#listprojectpeople) | **GET** /projects/{projectId}/people/ | List people assigned to a project|
 |[**listProjectPersonRequests**](#listprojectpersonrequests) | **GET** /projects/{projectId}/person-requests/ | List the person requests for a project|
+|[**listProjectPhaseBudgetRoles**](#listprojectphasebudgetroles) | **GET** /projects/{projectId}/phase-budget-roles/ | List phase budget roles for a project|
 |[**listProjectPhases**](#listprojectphases) | **GET** /projects/{projectId}/phases/ | List phases for a project|
 |[**listProjectRates**](#listprojectrates) | **GET** /project-rates/ | List role rates|
+|[**listProjectReports**](#listprojectreports) | **GET** /reports/projects/ | List project metrics (beta)|
 |[**listProjectRoleRates**](#listprojectrolerates) | **GET** /projects/{projectId}/project-rates/ | List role rates for a project|
 |[**listProjectTags**](#listprojecttags) | **GET** /project-tags/ | List project tags|
 |[**listProjectTotalsReport**](#listprojecttotalsreport) | **GET** /reports/totals/projects/ | List totals for projects with assignments and actuals|
@@ -167,14 +180,17 @@ All URIs are relative to *https://api.runn.io*
 |[**removeProjectTagFromProject**](#removeprojecttagfromproject) | **DELETE** /project-tags/{projectTagId}/project/{projectId} | Remove a project tag from a project|
 |[**removeViewFromUser**](#removeviewfromuser) | **DELETE** /users/{userId}/views/{viewId}/ | Remove allocated view from user|
 |[**removeWorkstreamFromProject**](#removeworkstreamfromproject) | **DELETE** /projects/{projectId}/project-workstreams/{workstreamId}/ | Delete project workstream|
-|[**updateActualTimeEntry**](#updateactualtimeentry) | **POST** /actuals/time-entry | Update an actual|
+|[**rescheduleProjectPhase**](#rescheduleprojectphase) | **PATCH** /projects/{projectId}/phases/{phaseId}/reschedule | Reschedule a phase and its assignments (beta)|
+|[**updateActualTimeEntry**](#updateactualtimeentry) | **POST** /actuals/time-entry | Create or add to an existing actual|
 |[**updateCheckboxCustomField**](#updatecheckboxcustomfield) | **PATCH** /custom-fields/checkbox/{checkboxFieldId} | Update a checkbox custom field|
 |[**updateClient**](#updateclient) | **PATCH** /clients/{clientId} | Update a client|
 |[**updateContract**](#updatecontract) | **PATCH** /contracts/{contractId} | Update a contract|
 |[**updateDateCustomField**](#updatedatecustomfield) | **PATCH** /custom-fields/date/{dateFieldId} | Update a date custom field|
+|[**updatePeopleSkill**](#updatepeopleskill) | **PATCH** /people/skills/ | Update the level of a person or placeholder\&#39;s skill|
 |[**updatePeopleTag**](#updatepeopletag) | **PATCH** /people-tags/{peopleTagId} | Update a people tag|
 |[**updatePerson**](#updateperson) | **PATCH** /people/{personId} | Update a person or placeholder|
 |[**updatePersonCheckboxCustomField**](#updatepersoncheckboxcustomfield) | **PATCH** /people/{personId}/custom-fields/checkbox/ | Add a checkbox custom value to a person or placeholder|
+|[**updatePersonContract**](#updatepersoncontract) | **PATCH** /people/{personId}/contracts/{contractId} | Update a contract for a person|
 |[**updatePersonDateCustomField**](#updatepersondatecustomfield) | **PATCH** /people/{personId}/custom-fields/date/ | Add a date custom value to a person or placeholder|
 |[**updatePersonSelectCustomField**](#updatepersonselectcustomfield) | **PATCH** /people/{personId}/custom-fields/select/ | Add custom select options to a person or placeholder|
 |[**updatePersonSkill**](#updatepersonskill) | **PATCH** /people/{personId}/skills/{skillId} | Update a skill for a person or placeholder|
@@ -187,6 +203,7 @@ All URIs are relative to *https://api.runn.io*
 |[**updateProjectOtherExpense**](#updateprojectotherexpense) | **PATCH** /projects/{projectId}/other-expenses/{otherExpenseId}/ | Update an other expense on a project|
 |[**updateProjectPersonRequest**](#updateprojectpersonrequest) | **PATCH** /projects/{projectId}/person-requests/{personRequestId} | Update the status of a person request on a project|
 |[**updateProjectPhase**](#updateprojectphase) | **PATCH** /projects/{projectId}/phases/{phaseId} | Update a phase for a project|
+|[**updateProjectPhaseBudgetRole**](#updateprojectphasebudgetrole) | **PATCH** /projects/{projectId}/phase-budget-roles/{phaseBudgetRoleId} | Update a phase budget role|
 |[**updateProjectRoleRate**](#updateprojectrolerate) | **PATCH** /projects/{projectId}/project-rates/{projectRateId}/ | Update a rate for a role on a project|
 |[**updateProjectSelectCustomField**](#updateprojectselectcustomfield) | **PATCH** /projects/{projectId}/custom-fields/select/ | Add a select custom field to a project|
 |[**updateProjectTag**](#updateprojecttag) | **PATCH** /project-tags/{projectTagId} | Update a project tag|
@@ -199,7 +216,9 @@ All URIs are relative to *https://api.runn.io*
 |[**updateSkill**](#updateskill) | **PATCH** /skills/{skillId} | Update a skill|
 |[**updateTeam**](#updateteam) | **PATCH** /teams/{teamId}/ | Update a team|
 |[**updateTextCustomField**](#updatetextcustomfield) | **PATCH** /custom-fields/text/{textFieldId} | Update a text custom field|
+|[**updateUser**](#updateuser) | **PATCH** /users/{userId} | Update a user|
 |[**updateWorkstream**](#updateworkstream) | **PATCH** /workstreams/{workstreamId}/ | Update a workstream|
+|[**upsertProjectPhaseBudgetRolesBulk**](#upsertprojectphasebudgetrolesbulk) | **POST** /projects/{projectId}/phase-budget-roles/bulk/ | Create or update phase budget roles in bulk|
 
 # **addPeopleToSkill**
 > AddPeopleToSkill201Response addPeopleToSkill(addPeopleToSkillRequest)
@@ -794,7 +813,7 @@ const { status, data } = await apiInstance.convertLegacyId(
 # **createActual**
 > Actual createActual(actualInput)
 
-Minutes values represent the total time for a day and overwrite any previous actual on the same day (for the same project/person/role/workstream). [Learn more](https://developer.runn.io/docs/actuals-notes).
+Actuals are matched on date, project, person, role, and workstream. Minutes values represent the total time for the day and overwrite any previous actual with the same `date`, `projectId`, `personId`, `roleId`, and `workstreamId`. When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
 
 ### Example
 
@@ -851,7 +870,7 @@ const { status, data } = await apiInstance.createActual(
 # **createActualsBulk**
 > Array<Actual> createActualsBulk(createActualsBulkRequest)
 
-Create or update up to 100 \'actuals\' in a single API call. [Learn more](https://developer.runn.io/docs/actuals-notes).
+Create or overwrite up to 100 \'actuals\' in a single API call. Each actual is matched on date, project, person, role, and workstream, and its minutes overwrite any previous actual for that combination. [Learn more](https://developer.runn.io/docs/actuals-notes).
 
 ### Example
 
@@ -908,7 +927,7 @@ const { status, data } = await apiInstance.createActualsBulk(
 # **createAssignment**
 > Array<Assignment> createAssignment(createAssignmentRequest)
 
-Creates a new assignment and returns a list of assignments. If the specified time period of the assignment overlaps with scheduled leave, the assignment is split into multiple segments. Each segment is returned as a separate assignment in the response.
+Creates a new assignment covering every working day between `startDate` and `endDate`, and returns it in an array. The same `minutesPerDay` applies to each of those days, and is never derived from the person\'s contract. For people, `minutesPerDay` must be between 0 and 1440; placeholders can go up to 99999999. [Learn more](https://developer.runn.io/docs/assignments).
 
 ### Example
 
@@ -956,7 +975,7 @@ const { status, data } = await apiInstance.createAssignment(
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-|**201** | Assignment created successfully. Returns an array of assignment references, possibly multiple if split due to overlapping leave. |  -  |
+|**201** | Assignment created successfully. Returns an array containing the created assignment. |  -  |
 |**400** | Default Response |  -  |
 |**401** | Default Response |  -  |
 
@@ -1130,6 +1149,63 @@ const { status, data } = await apiInstance.createClientsBulk(
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **createContract**
+> Contract createContract(createContractRequest)
+
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    CreateContractRequest
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let createContractRequest: CreateContractRequest; //
+
+const { status, data } = await apiInstance.createContract(
+    acceptVersion,
+    createContractRequest
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **createContractRequest** | **CreateContractRequest**|  | |
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+**Contract**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**201** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **createDateCustomField**
 > CustomFieldDate createDateCustomField(createDateCustomFieldRequest)
 
@@ -1183,63 +1259,6 @@ const { status, data } = await apiInstance.createDateCustomField(
 |**201** | Default Response |  -  |
 |**400** | Default Response |  -  |
 |**401** | Default Response |  -  |
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **createHolidayTimeOff**
-> TimeOff createHolidayTimeOff(timeOffHolidayInput)
-
-
-### Example
-
-```typescript
-import {
-    DefaultApi,
-    Configuration,
-    TimeOffHolidayInput
-} from 'runn-typescript-sdk';
-
-const configuration = new Configuration();
-const apiInstance = new DefaultApi(configuration);
-
-let acceptVersion: '1.0.0'; // (default to '1.0.0')
-let timeOffHolidayInput: TimeOffHolidayInput; //
-
-const { status, data } = await apiInstance.createHolidayTimeOff(
-    acceptVersion,
-    timeOffHolidayInput
-);
-```
-
-### Parameters
-
-|Name | Type | Description  | Notes|
-|------------- | ------------- | ------------- | -------------|
-| **timeOffHolidayInput** | **TimeOffHolidayInput**|  | |
-| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
-
-
-### Return type
-
-**TimeOff**
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-
-### HTTP response details
-| Status code | Description | Response headers |
-|-------------|-------------|------------------|
-|**201** | Default Response |  -  |
-|**400** | Default Response |  -  |
-|**401** | Default Response |  -  |
-|**404** | Default Response |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
@@ -1477,8 +1496,64 @@ const { status, data } = await apiInstance.createNoteForProject(
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **createPeopleSkills**
+> CreatePeopleSkills201Response createPeopleSkills(createPeopleSkillsRequestInner)
+
+Adds every skill in the list or none: if one entry names a person or skill that doesn\'t exist, or a skill the person already has, nothing is added and the error names the entries. Use it for one person and one skill, or to give several people a skill in one request.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let createPeopleSkillsRequestInner: Array<CreatePeopleSkillsRequestInner>; //
+
+const { status, data } = await apiInstance.createPeopleSkills(
+    acceptVersion,
+    createPeopleSkillsRequestInner
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **createPeopleSkillsRequestInner** | **Array<CreatePeopleSkillsRequestInner>**|  | |
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+**CreatePeopleSkills201Response**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**201** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **createPeopleTag**
-> ListPeopleTags200ResponseValuesInner createPeopleTag(updateSelectCustomFieldOptionRequest)
+> CreatePeopleTag201Response createPeopleTag(updateSelectCustomFieldOptionRequest)
 
 
 ### Example
@@ -1512,7 +1587,7 @@ const { status, data } = await apiInstance.createPeopleTag(
 
 ### Return type
 
-**ListPeopleTags200ResponseValuesInner**
+**CreatePeopleTag201Response**
 
 ### Authorization
 
@@ -1653,7 +1728,7 @@ const { status, data } = await apiInstance.createPersonContract(
 # **createPlaceholder**
 > PlaceholderInput createPlaceholder(createPlaceholderRequest)
 
-Also creates a contract that defaults to the role cost. Please note that placeholders with no project or assignments will be deleted within 24 hours.
+Also creates a contract that defaults to the role cost. Please note that placeholders that are not assigned to a project will be deleted within 24 hours.
 
 ### Example
 
@@ -2061,7 +2136,133 @@ const { status, data } = await apiInstance.createProjectPhase(
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 |**201** | Project phases divide your project into smaller sections so you can group similar tasks and assignments together. |  -  |
+|**400** | Default Response |  -  |
 |**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **createProjectPhaseBudgetRole**
+> PhaseBudgetRole createProjectPhaseBudgetRole(createProjectPhaseBudgetRoleRequest)
+
+Budget minutes, or an amount, for a role on a phase of a project, or on its \'No Phase\' budget with a null phaseId. A second budget for the same phase and role is a conflict: update it instead. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    CreateProjectPhaseBudgetRoleRequest
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let projectId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let createProjectPhaseBudgetRoleRequest: CreateProjectPhaseBudgetRoleRequest; //
+
+const { status, data } = await apiInstance.createProjectPhaseBudgetRole(
+    projectId,
+    acceptVersion,
+    createProjectPhaseBudgetRoleRequest
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **createProjectPhaseBudgetRoleRequest** | **CreateProjectPhaseBudgetRoleRequest**|  | |
+| **projectId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+**PhaseBudgetRole**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**201** | The budget for a role on a project phase, or on the project\&#39;s \&#39;No Phase\&#39; budget. Rows can exist whatever the project\&#39;s budget method, as in the app, but only count toward the project\&#39;s budget when its budget method is \&#39;PHASE_AND_ROLE\&#39;. For \&#39;ROLE\&#39; and \&#39;PHASE\&#39; projects estimatedBudget is what the row would be worth, and the phase &#x60;budget&#x60; ignores it; switching the project to \&#39;PHASE_AND_ROLE\&#39; brings the rows back into its budget. |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+|**409** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **createProjectRate**
+> ProjectRate createProjectRate(createProjectRateRequest)
+
+Set a role\'s rate on the project, overriding the rate card. 409 if it has one. A role not yet on the project is added to it, with no hours, so the app lists the rate.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    CreateProjectRateRequest
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let projectId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let createProjectRateRequest: CreateProjectRateRequest; //
+
+const { status, data } = await apiInstance.createProjectRate(
+    projectId,
+    acceptVersion,
+    createProjectRateRequest
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **createProjectRateRequest** | **CreateProjectRateRequest**|  | |
+| **projectId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+**ProjectRate**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**201** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+|**409** | Default Response |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
@@ -2624,7 +2825,7 @@ void (empty response body)
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 |**204** | Successful deletion of the actual record. |  -  |
-|**400** | Invalid actualId format. |  -  |
+|**400** | Invalid actualId, or the actual is dated on or before the project\&#39;s timesheet lock date. |  -  |
 |**401** | Default Response |  -  |
 |**404** | The actual record with the specified ID was not found. |  -  |
 
@@ -2739,6 +2940,62 @@ void (empty response body)
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **deleteContract**
+> deleteContract()
+
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let contractId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+
+const { status, data } = await apiInstance.deleteContract(
+    contractId,
+    acceptVersion
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **contractId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**204** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **deleteDateCustomField**
 > deleteDateCustomField()
 
@@ -2789,61 +3046,6 @@ void (empty response body)
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 |**204** | Default Response |  -  |
-|**401** | Default Response |  -  |
-|**404** | Default Response |  -  |
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **deleteHolidayTimeOff**
-> deleteHolidayTimeOff()
-
-
-### Example
-
-```typescript
-import {
-    DefaultApi,
-    Configuration
-} from 'runn-typescript-sdk';
-
-const configuration = new Configuration();
-const apiInstance = new DefaultApi(configuration);
-
-let timeOffId: number; //The unique identifier for the time-off. (default to undefined)
-let acceptVersion: '1.0.0'; // (default to '1.0.0')
-
-const { status, data } = await apiInstance.deleteHolidayTimeOff(
-    timeOffId,
-    acceptVersion
-);
-```
-
-### Parameters
-
-|Name | Type | Description  | Notes|
-|------------- | ------------- | ------------- | -------------|
-| **timeOffId** | [**number**] | The unique identifier for the time-off. | defaults to undefined|
-| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
-
-
-### Return type
-
-void (empty response body)
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-
-### HTTP response details
-| Status code | Description | Response headers |
-|-------------|-------------|------------------|
-|**202** | Default Response |  -  |
 |**401** | Default Response |  -  |
 |**404** | Default Response |  -  |
 
@@ -3012,6 +3214,64 @@ void (empty response body)
 |-------------|-------------|------------------|
 |**202** | Default Response |  -  |
 |**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **deletePeopleSkill**
+> deletePeopleSkill()
+
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let personId: number; // (default to undefined)
+let skillId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+
+const { status, data } = await apiInstance.deletePeopleSkill(
+    personId,
+    skillId,
+    acceptVersion
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **personId** | [**number**] |  | defaults to undefined|
+| **skillId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**204** | Default Response |  -  |
 |**401** | Default Response |  -  |
 |**404** | Default Response |  -  |
 
@@ -3366,6 +3626,64 @@ void (empty response body)
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **deleteProjectOtherExpense**
+> deleteProjectOtherExpense()
+
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let projectId: number; // (default to undefined)
+let otherExpenseId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+
+const { status, data } = await apiInstance.deleteProjectOtherExpense(
+    projectId,
+    otherExpenseId,
+    acceptVersion
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **projectId** | [**number**] |  | defaults to undefined|
+| **otherExpenseId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**204** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **deleteProjectPhase**
 > ProjectPhase deleteProjectPhase()
 
@@ -3421,6 +3739,186 @@ const { status, data } = await apiInstance.deleteProjectPhase(
 |**204** | Project phases divide your project into smaller sections so you can group similar tasks and assignments together. |  -  |
 |**401** | Default Response |  -  |
 |**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **deleteProjectPhaseBudgetRole**
+> deleteProjectPhaseBudgetRole()
+
+Remove the budget for a role on a phase. The role stays on the project. Needs the account\'s plan to include Phase Financials, else 403.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let projectId: number; // (default to undefined)
+let phaseBudgetRoleId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+
+const { status, data } = await apiInstance.deleteProjectPhaseBudgetRole(
+    projectId,
+    phaseBudgetRoleId,
+    acceptVersion
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **projectId** | [**number**] |  | defaults to undefined|
+| **phaseBudgetRoleId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**204** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **deleteProjectPhaseBudgetRolesBulk**
+> deleteProjectPhaseBudgetRolesBulk(deleteProjectPhaseBudgetRolesBulkRequest)
+
+Remove several phase budget roles of a project in one call. Every id must be a phase budget role of the project, or nothing is removed and a 404 lists every id that isn\'t. The roles stay on the project. Needs the account\'s plan to include Phase Financials, else 403.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    DeleteProjectPhaseBudgetRolesBulkRequest
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let projectId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let deleteProjectPhaseBudgetRolesBulkRequest: DeleteProjectPhaseBudgetRolesBulkRequest; //
+
+const { status, data } = await apiInstance.deleteProjectPhaseBudgetRolesBulk(
+    projectId,
+    acceptVersion,
+    deleteProjectPhaseBudgetRolesBulkRequest
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **deleteProjectPhaseBudgetRolesBulkRequest** | **DeleteProjectPhaseBudgetRolesBulkRequest**|  | |
+| **projectId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**204** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **deleteProjectRate**
+> deleteProjectRate()
+
+The role falls back to the rate card. 409 if people on the project have the role.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let projectId: number; // (default to undefined)
+let projectRateId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+
+const { status, data } = await apiInstance.deleteProjectRate(
+    projectId,
+    projectRateId,
+    acceptVersion
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **projectId** | [**number**] |  | defaults to undefined|
+| **projectRateId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**204** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+|**409** | Default Response |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
@@ -3983,7 +4481,7 @@ const { status, data } = await apiInstance.getClient(
 # **getCurrentUser**
 > GetCurrentUser200Response getCurrentUser()
 
-Get information about the currently authenticated user.
+Get information about the currently authenticated token and the account it acts on.
 
 ### Example
 
@@ -4143,7 +4641,7 @@ const { status, data } = await apiInstance.getLeaveTimeOff(
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **getPeopleTag**
-> ListPeopleTags200ResponseValuesInner getPeopleTag()
+> CreatePeopleTag201Response getPeopleTag()
 
 
 ### Example
@@ -4176,7 +4674,7 @@ const { status, data } = await apiInstance.getPeopleTag(
 
 ### Return type
 
-**ListPeopleTags200ResponseValuesInner**
+**CreatePeopleTag201Response**
 
 ### Authorization
 
@@ -4438,7 +4936,7 @@ const { status, data } = await apiInstance.getPersonHoursReport(
 # **getPersonReport**
 > GetPersonReport200Response getPersonReport()
 
-Get a report for a person containing data from the People Overview Report. Available under the Advanced Plan only. Contact help@runn.io to request beta access.
+Get a report for a person containing data from the People Overview Report. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
 
 ### Example
 
@@ -4792,10 +5290,69 @@ const { status, data } = await apiInstance.getProjectPhase(
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **getProjectPhaseBudgetRole**
+> PhaseBudgetRole getProjectPhaseBudgetRole()
+
+Get the budget for a role on a phase of a project, or on its \'No Phase\' budget when phaseId is null. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let projectId: number; // (default to undefined)
+let phaseBudgetRoleId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+
+const { status, data } = await apiInstance.getProjectPhaseBudgetRole(
+    projectId,
+    phaseBudgetRoleId,
+    acceptVersion
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **projectId** | [**number**] |  | defaults to undefined|
+| **phaseBudgetRoleId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+**PhaseBudgetRole**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**200** | The budget for a role on a project phase, or on the project\&#39;s \&#39;No Phase\&#39; budget. Rows can exist whatever the project\&#39;s budget method, as in the app, but only count toward the project\&#39;s budget when its budget method is \&#39;PHASE_AND_ROLE\&#39;. For \&#39;ROLE\&#39; and \&#39;PHASE\&#39; projects estimatedBudget is what the row would be worth, and the phase &#x60;budget&#x60; ignores it; switching the project to \&#39;PHASE_AND_ROLE\&#39; brings the rows back into its budget. |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **getProjectReport**
 > GetProjectReport200Response getProjectReport()
 
-Get a report for a project containing data from the Project Overview report. Available under the Advanced Plan only. Contact help@runn.io to request beta access.
+Get a report for a project containing data from the Project Overview Report. Tentative projects are included: as in the in-app report, hours scheduled before today are treated as not having materialised and are excluded from a tentative project\'s metrics, while actuals logged before today still count. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
 
 ### Example
 
@@ -5428,6 +5985,7 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 100)
+let includeTotal: boolean; //If true, the response includes `total`: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it. (optional) (default to false)
 let sortBy: 'createdAt' | 'updatedAt' | 'id'; //Field to sort by: createdAt or updatedAt or id (optional) (default to 'id')
 let order: 'asc' | 'desc'; //Sort order: asc or desc (optional) (default to 'asc')
 let minDate: string; //Start date to filter by. Format: YYYY-MM-DD (optional) (default to undefined)
@@ -5442,6 +6000,7 @@ const { status, data } = await apiInstance.listActuals(
     acceptVersion,
     cursor,
     limit,
+    includeTotal,
     sortBy,
     order,
     minDate,
@@ -5461,6 +6020,7 @@ const { status, data } = await apiInstance.listActuals(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **includeTotal** | [**boolean**] | If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it. | (optional) defaults to false|
 | **sortBy** | [**&#39;createdAt&#39; | &#39;updatedAt&#39; | &#39;id&#39;**]**Array<&#39;createdAt&#39; &#124; &#39;updatedAt&#39; &#124; &#39;id&#39;>** | Field to sort by: createdAt or updatedAt or id | (optional) defaults to 'id'|
 | **order** | [**&#39;asc&#39; | &#39;desc&#39;**]**Array<&#39;asc&#39; &#124; &#39;desc&#39;>** | Sort order: asc or desc | (optional) defaults to 'asc'|
 | **minDate** | [**string**] | Start date to filter by. Format: YYYY-MM-DD | (optional) defaults to undefined|
@@ -5498,7 +6058,7 @@ const { status, data } = await apiInstance.listActuals(
 # **listAssignments**
 > ListAssignments200Response listAssignments()
 
-Get a list of assignments, paginated
+Get a list of assignments, paginated. [Learn more](https://developer.runn.io/docs/assignments).
 
 ### Example
 
@@ -5515,6 +6075,7 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 100)
+let includeTotal: boolean; //If true, the response includes `total`: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it. (optional) (default to false)
 let sortBy: 'createdAt' | 'updatedAt' | 'id'; //Field to sort by: createdAt or updatedAt or id (optional) (default to 'id')
 let order: 'asc' | 'desc'; //Sort order: asc or desc (optional) (default to 'asc')
 let personId: number; // (optional) (default to undefined)
@@ -5528,6 +6089,7 @@ const { status, data } = await apiInstance.listAssignments(
     acceptVersion,
     cursor,
     limit,
+    includeTotal,
     sortBy,
     order,
     personId,
@@ -5546,6 +6108,7 @@ const { status, data } = await apiInstance.listAssignments(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **includeTotal** | [**boolean**] | If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it. | (optional) defaults to false|
 | **sortBy** | [**&#39;createdAt&#39; | &#39;updatedAt&#39; | &#39;id&#39;**]**Array<&#39;createdAt&#39; &#124; &#39;updatedAt&#39; &#124; &#39;id&#39;>** | Field to sort by: createdAt or updatedAt or id | (optional) defaults to 'id'|
 | **order** | [**&#39;asc&#39; | &#39;desc&#39;**]**Array<&#39;asc&#39; &#124; &#39;desc&#39;>** | Sort order: asc or desc | (optional) defaults to 'asc'|
 | **personId** | [**number**] |  | (optional) defaults to undefined|
@@ -5582,7 +6145,7 @@ const { status, data } = await apiInstance.listAssignments(
 # **listBudgetRoles**
 > ListBudgetRoles200Response listBudgetRoles()
 
-List all budget roles across all projects
+List budget roles across all projects, or only those of the projects in `projectId`.
 
 ### Example
 
@@ -5599,12 +6162,14 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 100)
+let projectId: Array<number>; //Only rows for these projects. Repeat the parameter to match any of several ids. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listBudgetRoles(
     acceptVersion,
     cursor,
     limit,
+    projectId,
     modifiedAfter
 );
 ```
@@ -5616,6 +6181,7 @@ const { status, data } = await apiInstance.listBudgetRoles(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **projectId** | **Array&lt;number&gt;** | Only rows for these projects. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
@@ -5845,7 +6411,7 @@ const { status, data } = await apiInstance.listClients(
 # **listContracts**
 > ListContracts200Response listContracts()
 
-See GET /people/{personId}/contracts to view all contracts for a specific person. See POST /people/{personId}/contracts to create a new contract for a person
+List contracts across all people, or only those of the people in `personId`.
 
 ### Example
 
@@ -5863,6 +6429,7 @@ let sortBy: 'id' | 'createdAt' | 'updatedAt'; // (default to 'id')
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
+let personId: Array<number>; //Only rows for these people. Repeat the parameter to match any of several ids. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 let order: SortOrder; // (optional) (default to undefined)
 
@@ -5871,6 +6438,7 @@ const { status, data } = await apiInstance.listContracts(
     acceptVersion,
     cursor,
     limit,
+    personId,
     modifiedAfter,
     order
 );
@@ -5884,6 +6452,7 @@ const { status, data } = await apiInstance.listContracts(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
+| **personId** | **Array&lt;number&gt;** | Only rows for these people. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 | **order** | **SortOrder** |  | (optional) defaults to undefined|
 
@@ -5975,7 +6544,7 @@ const { status, data } = await apiInstance.listDateCustomFields(
 # **listEvents**
 > ListEvents200Response listEvents()
 
-Get a list of events that have occurred. Expand the RESPONSES (200) panel below to see supported events from live accounts. Test accounts are not supported. More events will be added in the future.
+Get a list of events that have occurred. Expand the RESPONSES (200) panel below to see supported events. Test accounts are not supported. More events will be added in the future.
 
 ### Example
 
@@ -6304,7 +6873,7 @@ const { status, data } = await apiInstance.listInvitations(
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **listLeaveTimeOffs**
-> ListPersonLeave200Response listLeaveTimeOffs()
+> ListLeaveTimeOffs200Response listLeaveTimeOffs()
 
 
 ### Example
@@ -6323,6 +6892,7 @@ let sortBy: 'id' | 'createdAt' | 'updatedAt'; // (default to 'id')
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
+let includeTotal: boolean; //If true, the response includes `total`: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it. (optional) (default to false)
 let order: SortOrder; // (optional) (default to undefined)
 let personId: number; // (optional) (default to undefined)
 let startDate: string; //Format: YYYY-MM-DD (optional) (default to undefined)
@@ -6334,6 +6904,7 @@ const { status, data } = await apiInstance.listLeaveTimeOffs(
     acceptVersion,
     cursor,
     limit,
+    includeTotal,
     order,
     personId,
     startDate,
@@ -6350,6 +6921,7 @@ const { status, data } = await apiInstance.listLeaveTimeOffs(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
+| **includeTotal** | [**boolean**] | If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it. | (optional) defaults to false|
 | **order** | **SortOrder** |  | (optional) defaults to undefined|
 | **personId** | [**number**] |  | (optional) defaults to undefined|
 | **startDate** | [**string**] | Format: YYYY-MM-DD | (optional) defaults to undefined|
@@ -6359,7 +6931,7 @@ const { status, data } = await apiInstance.listLeaveTimeOffs(
 
 ### Return type
 
-**ListPersonLeave200Response**
+**ListLeaveTimeOffs200Response**
 
 ### Authorization
 
@@ -6383,7 +6955,7 @@ const { status, data } = await apiInstance.listLeaveTimeOffs(
 # **listMilestones**
 > ListMilestones200Response listMilestones()
 
-List all milestones across all projects
+List milestones across all projects, or only those of the projects in `projectId`. Milestones of template projects are left out unless `projectId` names the template.
 
 ### Example
 
@@ -6400,12 +6972,18 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 100)
+let projectId: Array<number>; //Only rows for these projects. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let startDate: string; //Milestones on this date or later. Format: YYYY-MM-DD. (optional) (default to undefined)
+let endDate: string; //Milestones on this date or earlier. Format: YYYY-MM-DD. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listMilestones(
     acceptVersion,
     cursor,
     limit,
+    projectId,
+    startDate,
+    endDate,
     modifiedAfter
 );
 ```
@@ -6417,6 +6995,9 @@ const { status, data } = await apiInstance.listMilestones(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **projectId** | **Array&lt;number&gt;** | Only rows for these projects. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **startDate** | [**string**] | Milestones on this date or later. Format: YYYY-MM-DD. | (optional) defaults to undefined|
+| **endDate** | [**string**] | Milestones on this date or earlier. Format: YYYY-MM-DD. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
@@ -6452,7 +7033,8 @@ const { status, data } = await apiInstance.listMilestones(
 ```typescript
 import {
     DefaultApi,
-    Configuration
+    Configuration,
+    ModifiedAfter
 } from 'runn-typescript-sdk';
 
 const configuration = new Configuration();
@@ -6462,12 +7044,14 @@ let projectId: number; // (default to undefined)
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
+let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listNotesForProject(
     projectId,
     acceptVersion,
     cursor,
-    limit
+    limit,
+    modifiedAfter
 );
 ```
 
@@ -6479,6 +7063,7 @@ const { status, data } = await apiInstance.listNotesForProject(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
+| **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
 ### Return type
@@ -6508,7 +7093,7 @@ const { status, data } = await apiInstance.listNotesForProject(
 # **listOtherExpenses**
 > ListOtherExpenses200Response listOtherExpenses()
 
-List all other expenses across all projects
+List other expenses across all projects, or only those of the projects in `projectId`.
 
 ### Example
 
@@ -6525,12 +7110,14 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 100)
+let projectId: Array<number>; //Only rows for these projects. Repeat the parameter to match any of several ids. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listOtherExpenses(
     acceptVersion,
     cursor,
     limit,
+    projectId,
     modifiedAfter
 );
 ```
@@ -6542,6 +7129,7 @@ const { status, data } = await apiInstance.listOtherExpenses(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **projectId** | **Array&lt;number&gt;** | Only rows for these projects. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
@@ -6584,12 +7172,18 @@ import {
 const configuration = new Configuration();
 const apiInstance = new DefaultApi(configuration);
 
+let includeArchived: boolean; //Set to false to leave out archived people. (default to true)
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
-let sortBy: 'createdAt' | 'updatedAt' | 'id'; //Field to sort by: createdAt or updatedAt or id (optional) (default to 'id')
-let order: 'asc' | 'desc'; //Sort order: asc or desc (optional) (default to 'asc')
-let includePlaceholders: boolean; // (optional) (default to false)
+let includeTotal: boolean; //If true, the response includes `total`: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it. (optional) (default to false)
+let sortBy: 'createdAt' | 'updatedAt' | 'id'; //Field to sort by: createdAt or updatedAt or id. Defaults to id, or to best match first when `query` is sent. (optional) (default to undefined)
+let order: 'asc' | 'desc'; //Sort order: asc or desc. Ignored when `query` is sent without `sortBy`. (optional) (default to 'asc')
+let query: string; //Find rows by a name as a person would type it, matched on first and last name together, and on email. Tolerates typos, a different word order, missing accents and part of a name, but not nicknames (\"Bill\" for \"William\"). One literal term of 2 to 100 characters, with no wildcards or operators; very short terms match unreliably. Combines with every other filter. Results come back best match first, all in one response of up to `limit` rows with no `nextCursor`; send `sortBy` to order and page them like any other list. The response has no score: when more than one result is a plausible match, ask the user which they meant rather than picking one. (optional) (default to undefined)
+let includePlaceholders: boolean; //Include placeholders. Set this with `projectId` or `skillId` to see the placeholders on a project or with a skill. (optional) (default to false)
+let projectId: Array<number>; //Only people who are members of these projects. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let teamId: Array<number>; //Only people in these teams. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let skillId: Array<number>; //Only people who have these skills. Repeat the parameter to match any of several ids. (optional) (default to undefined)
 let email: string; //If provided, will only return people with an email that are a substring of this value (case-insensitive). (optional) (default to undefined)
 let firstName: string; //If provided, will only return people with a first name that is a substring of this value (case-insensitive). (optional) (default to undefined)
 let lastName: string; //If provided, will only return people with a last name that is a substring of this value (case-insensitive). (optional) (default to undefined)
@@ -6597,12 +7191,18 @@ let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 let externalId: string; //External ID value (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listPeople(
+    includeArchived,
     acceptVersion,
     cursor,
     limit,
+    includeTotal,
     sortBy,
     order,
+    query,
     includePlaceholders,
+    projectId,
+    teamId,
+    skillId,
     email,
     firstName,
     lastName,
@@ -6615,12 +7215,18 @@ const { status, data } = await apiInstance.listPeople(
 
 |Name | Type | Description  | Notes|
 |------------- | ------------- | ------------- | -------------|
+| **includeArchived** | [**boolean**] | Set to false to leave out archived people. | defaults to true|
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
-| **sortBy** | [**&#39;createdAt&#39; | &#39;updatedAt&#39; | &#39;id&#39;**]**Array<&#39;createdAt&#39; &#124; &#39;updatedAt&#39; &#124; &#39;id&#39;>** | Field to sort by: createdAt or updatedAt or id | (optional) defaults to 'id'|
-| **order** | [**&#39;asc&#39; | &#39;desc&#39;**]**Array<&#39;asc&#39; &#124; &#39;desc&#39;>** | Sort order: asc or desc | (optional) defaults to 'asc'|
-| **includePlaceholders** | [**boolean**] |  | (optional) defaults to false|
+| **includeTotal** | [**boolean**] | If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it. | (optional) defaults to false|
+| **sortBy** | [**&#39;createdAt&#39; | &#39;updatedAt&#39; | &#39;id&#39;**]**Array<&#39;createdAt&#39; &#124; &#39;updatedAt&#39; &#124; &#39;id&#39;>** | Field to sort by: createdAt or updatedAt or id. Defaults to id, or to best match first when &#x60;query&#x60; is sent. | (optional) defaults to undefined|
+| **order** | [**&#39;asc&#39; | &#39;desc&#39;**]**Array<&#39;asc&#39; &#124; &#39;desc&#39;>** | Sort order: asc or desc. Ignored when &#x60;query&#x60; is sent without &#x60;sortBy&#x60;. | (optional) defaults to 'asc'|
+| **query** | [**string**] | Find rows by a name as a person would type it, matched on first and last name together, and on email. Tolerates typos, a different word order, missing accents and part of a name, but not nicknames (\&quot;Bill\&quot; for \&quot;William\&quot;). One literal term of 2 to 100 characters, with no wildcards or operators; very short terms match unreliably. Combines with every other filter. Results come back best match first, all in one response of up to &#x60;limit&#x60; rows with no &#x60;nextCursor&#x60;; send &#x60;sortBy&#x60; to order and page them like any other list. The response has no score: when more than one result is a plausible match, ask the user which they meant rather than picking one. | (optional) defaults to undefined|
+| **includePlaceholders** | [**boolean**] | Include placeholders. Set this with &#x60;projectId&#x60; or &#x60;skillId&#x60; to see the placeholders on a project or with a skill. | (optional) defaults to false|
+| **projectId** | **Array&lt;number&gt;** | Only people who are members of these projects. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **teamId** | **Array&lt;number&gt;** | Only people in these teams. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **skillId** | **Array&lt;number&gt;** | Only people who have these skills. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **email** | [**string**] | If provided, will only return people with an email that are a substring of this value (case-insensitive). | (optional) defaults to undefined|
 | **firstName** | [**string**] | If provided, will only return people with a first name that is a substring of this value (case-insensitive). | (optional) defaults to undefined|
 | **lastName** | [**string**] | If provided, will only return people with a last name that is a substring of this value (case-insensitive). | (optional) defaults to undefined|
@@ -6655,7 +7261,7 @@ const { status, data } = await apiInstance.listPeople(
 # **listPeopleCurrentContracts**
 > ListContracts200Response listPeopleCurrentContracts()
 
-List current contracts across all people
+List current contracts across all people, or only those of the people in `personId`. A person with no contract covering today has no row.
 
 ### Example
 
@@ -6672,12 +7278,14 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 100)
+let personId: Array<number>; //Only rows for these people. Repeat the parameter to match any of several ids. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listPeopleCurrentContracts(
     acceptVersion,
     cursor,
     limit,
+    personId,
     modifiedAfter
 );
 ```
@@ -6689,6 +7297,7 @@ const { status, data } = await apiInstance.listPeopleCurrentContracts(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **personId** | **Array&lt;number&gt;** | Only rows for these people. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
@@ -6860,13 +7469,17 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
-let includePlaceholders: boolean; // (optional) (default to false)
+let personId: Array<number>; //Only rows for these people. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let skillId: Array<number>; //Only rows for these skills. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let includePlaceholders: boolean; //Include placeholders\' skills. A placeholder named in `personId` is always included. (optional) (default to false)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listPeopleSkills(
     acceptVersion,
     cursor,
     limit,
+    personId,
+    skillId,
     includePlaceholders,
     modifiedAfter
 );
@@ -6879,7 +7492,9 @@ const { status, data } = await apiInstance.listPeopleSkills(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
-| **includePlaceholders** | [**boolean**] |  | (optional) defaults to false|
+| **personId** | **Array&lt;number&gt;** | Only rows for these people. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **skillId** | **Array&lt;number&gt;** | Only rows for these skills. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **includePlaceholders** | [**boolean**] | Include placeholders\&#39; skills. A placeholder named in &#x60;personId&#x60; is always included. | (optional) defaults to false|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
@@ -6976,7 +7591,7 @@ const { status, data } = await apiInstance.listPeopleTags(
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **listPersonActuals**
-> ListActuals200Response listPersonActuals()
+> ListPersonActuals200Response listPersonActuals()
 
 
 ### Example
@@ -7025,7 +7640,7 @@ const { status, data } = await apiInstance.listPersonActuals(
 
 ### Return type
 
-**ListActuals200Response**
+**ListPersonActuals200Response**
 
 ### Authorization
 
@@ -7047,7 +7662,7 @@ const { status, data } = await apiInstance.listPersonActuals(
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **listPersonAssignments**
-> ListAssignments200Response listPersonAssignments()
+> ListPersonAssignments200Response listPersonAssignments()
 
 
 ### Example
@@ -7102,7 +7717,7 @@ const { status, data } = await apiInstance.listPersonAssignments(
 
 ### Return type
 
-**ListAssignments200Response**
+**ListPersonAssignments200Response**
 
 ### Authorization
 
@@ -7133,7 +7748,8 @@ const { status, data } = await apiInstance.listPersonAssignments(
 ```typescript
 import {
     DefaultApi,
-    Configuration
+    Configuration,
+    ModifiedAfter
 } from 'runn-typescript-sdk';
 
 const configuration = new Configuration();
@@ -7143,12 +7759,14 @@ let personId: number; // (default to undefined)
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 20)
+let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listPersonContracts(
     personId,
     acceptVersion,
     cursor,
-    limit
+    limit,
+    modifiedAfter
 );
 ```
 
@@ -7160,6 +7778,7 @@ const { status, data } = await apiInstance.listPersonContracts(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 20|
+| **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
 ### Return type
@@ -7369,10 +7988,114 @@ const { status, data } = await apiInstance.listPersonProjects(
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **listPersonReports**
+> ListPersonReports200Response listPersonReports()
+
+The People report\'s Overview figures, from the same calculation as the People report (new) in the app. With startDate and endDate, the figures come in one period that is exactly the range, or with periodType, the range widened to whole weeks, months or quarters, one period each. Without startDate and endDate, they come in the periods the app\'s period picker opens on: four months from the month today is in, four quarters from the quarter today is in with periodType quarterly, or five weeks from the week holding the 1st of the month today is in with periodType weekly, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\'s today, so a caller sending no range should send its own today, and the same one on every page: a walk that crosses midnight at the end of a month would otherwise switch periods part way through. With groupBy=personName,projectName, each person or placeholder also comes with the figures under them, for each project, in children. Lists the account\'s active people, and its active placeholders that have a contract and an assignment on a project that isn\'t a template, starting by the last period\'s end and ending no earlier than today or the first period\'s start, whichever is later, so it lists no placeholders when the last period ends before today. Unless includeArchived=false, it also lists archived people with work from the first period\'s start on, and archived placeholders that have that contract and assignment. includePlaceholders=false leaves out every placeholder, archived or not. includeArchived and includePlaceholders both default to true. On /reports/projects, includeArchived defaults to false. teamId, tagId, managerId, contractRoleId and contractEmploymentType choose which of them are listed: a person or placeholder must match every one of them sent, and one of the values sent for each is enough. When contractRoleId and contractEmploymentType are both sent, the rule for the two together, below, also applies. teamId keeps only those of them in the teams sent, and tagId those that hold one of the tags sent. managerId keeps those whose own managers include one of the users sent, and on an account with people team permissions turned on, also people, not placeholders, in a team whose people one of them manages. contractRoleId keeps those with a contract in one of the roles sent on the days the periods cover, then counts their hours, money, capacity and time off only on those contracts\' days, and lists only those contracts on their rows. contractEmploymentType does the same for people with a contract of the employment types sent. A placeholder matches it on the placeholder value alone, whatever days its contracts cover, and its figures then count only on the days of its contracts, or with contractRoleId, of its contracts in the roles sent. When both are sent, a person with a contract that matches both is listed only when one such contract overlaps the days the periods cover, and then every contract that matches both, at any date, counts. A person with no contract that matches both is listed, as in the app, when a contract in a role sent and another of a type sent overlap those days, but with no contracts and 0 hours, money, capacity and time off. With ids, lists the account\'s people and placeholders asked for, archived ones included, each with a row even when they have no work; ids that aren\'t the account\'s people or placeholders are left out, and includeArchived, includePlaceholders, teamId, tagId, managerId, contractRoleId and contractEmploymentType can\'t be sent with ids, but includeTentativeWork can. Time on tentative projects counts, as it does in the app\'s People report (new) with tentative projects turned on, unless includeTentativeWork=false leaves it out; on a tentative project a day before today counts only its logged hours. With includeTentativeWork=false, a placeholder left with no counted work in the periods can get no row, even when asked for with ids, as in the app\'s People report (new), so a page can have fewer rows than limit, or none, and still have a nextCursor. With includeTentativeWork=false and any of includeArchived=false, teamId, tagId, managerId, contractRoleId and contractEmploymentType sent, a placeholder is also listed only when it\'s a project member of a confirmed project that isn\'t a template, archived or not, as in the app\'s People report (new). Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived and includePlaceholders count as one each when sent, and includeTentativeWork doesn\'t count. Reports for one account wait their turn, together with /reports/projects: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/people/{personId}, which uses an older calculation, rounds, and takes startDate as the first day of a periodType period rather than one end of a range. Here totalUtilization and billableUtilization aren\'t rounded, and are null rather than 0 when there\'s no effective capacity. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
+let limit: number; //The number of results per page (optional) (default to 50)
+let ids: Array<number>; //Only these people, all in one page whatever the limit. Repeat the parameter for each id. Can\'t be used with cursor. (optional) (default to undefined)
+let today: string; //The day the figures are for, within a day of today in UTC, so a caller can use its own date as the app does. Defaults to today in UTC. Send the same one on every page, or leave it out on every page: a cursor made with a different today, or with today sent on one page and not the other, gets a 400. (optional) (default to undefined)
+let startDate: string; //The first day the figures cover. Send both startDate and endDate, or neither for the report\'s default range, which the report\'s description gives. Both dates must be from 1900-01-01 to 2999-12-31, and a range covers at most 731 days, both ends included. Send the same range on every page: a cursor made with a different range gets a 400. (optional) (default to undefined)
+let endDate: string; //The last day the figures cover. See startDate. (optional) (default to undefined)
+let periodType: 'weekly' | 'monthly' | 'quarterly'; //Splits the figures into ISO weeks (Monday to Sunday), calendar months or calendar quarters, with an entry in metrics for each period. With startDate and endDate, the range widens to whole periods, from the one startDate is in to the one endDate is in, and covers at most 54 periods and 731 days. Without startDate and endDate, the periods are the ones the app\'s period picker opens on: four months from the month today is in, four quarters from the quarter today is in, or five weeks from the week holding the 1st of the month today is in, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\'s today, so a caller sending periodType without a range should send its own today. Send the same periodType on every page: a cursor made with a different one gets a 400. (optional) (default to undefined)
+let groupBy: 'personName' | 'personName,projectName'; //Each value names a column of the report: projectName is the project, and personName is the person or placeholder. Both group by id, so two projects or people with the same name stay apart. Send personName,projectName with no space after the comma. personName, the default, gives the same response as sending no groupBy. personName,projectName also gives each person children, as the People report (new) in the app shows them: the figures under them for each project, in project name order, after a noProject group, the app\'s (No Project) row, where the app shows one. They come in the same periods as metrics, and with personName,projectName there can be at most 14 of them: a range split into more gets a 400. See children. With personName,projectName, a page holds at most 10 people: a larger limit, the default included, is lowered to 10, and more than 10 different ids get a 400. The page\'s people get their children from one more query, so the page takes longer. (optional) (default to undefined)
+let fields: Array<'isArchived' | 'isPlaceholder' | 'contracts' | 'resourcingRequest' | 'revenue' | 'projectCosts' | 'businessCost' | 'totalHours' | 'billableHours' | 'nonBillableHours' | 'totalUtilization' | 'billableUtilization' | 'contractCapacity' | 'effectiveCapacity' | 'remainingAvailability' | 'timeOff' | 'overtime' | 'id' | 'name'>; //The fields to give. Without fields, the response has every field, the columns of the report\'s Overview in the app. Repeat the parameter for each name, as with ids. id and name always come, named or not. kind on each child, and startDate and endDate on each period, always come too, but fields doesn\'t take their names. metrics and children come whenever the request gives them, even when fields names nothing in them. The names apply to the rows, each period in metrics, and each child and its periods, so a name only some of them have is fine. A field the caller can\'t see is left out and named in hiddenFields, as without fields. Asking for fewer fields makes the response smaller, not the report faster. (optional) (default to undefined)
+let includeArchived: boolean; //false lists only active people and placeholders, as the Person State filter set to Active does in the app\'s People report (new). Defaults to true, which also lists archived people with work from the first period\'s start on: an assignment ending on or after it, or an actual dated on or after it. It never lists an archived person with no work from then on. An archived placeholder is listed only when it meets the rule for every placeholder, under includePlaceholders. On /reports/projects, includeArchived defaults to false. Send the same value on every page: a cursor made with a different one gets a 400. Can\'t be sent with ids, which lists archived people and placeholders anyway. (optional) (default to undefined)
+let includePlaceholders: boolean; //false leaves placeholders out and lists only people, as the Person Type filter set to Person does in the app\'s People report (new). Defaults to true, which lists the placeholders the report lists: those with a contract and an assignment on a project that isn\'t a template, starting by the last period\'s end and ending no earlier than today or the first period\'s start, whichever is later. There is no value for placeholders only. On /people, includePlaceholders defaults to false. Send the same value on every page: a cursor made with a different one gets a 400. Can\'t be sent with ids, which lists placeholders anyway. (optional) (default to undefined)
+let teamId: Array<number>; //Only people and placeholders whose team is one of these, the team set on the person, as teamId on each person from GET /people gives it. A person or placeholder with no team never matches, and there is no value for \"no team\". An id that isn\'t one of the account\'s matches nothing, so a mistyped id gives a smaller report, not an error. Can\'t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let tagId: Array<number>; //Only people and placeholders that hold one of these people tags, as GET /people-tags gives them. A tag matches by its name ignoring case, as in the app, so a person or placeholder holding the same name in another case matches too. An archived tag still matches the people and placeholders that hold it. The id of a project tag, from GET /project-tags, matches nothing. An id that isn\'t one of the account\'s matches nothing, so a mistyped id gives a smaller report, not an error. Can\'t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let managerId: Array<number>; //Only people and placeholders that one of these users manages, as the Manager filter does in the app. The values are user ids, as GET /users gives them, not people ids. A user who is one of a person\'s or placeholder\'s own managers always matches. On an account with people team permissions turned on, a user who manages the people of a person\'s team matches that person too; this never matches a placeholder, or a person with no team. An id that isn\'t one of the account\'s matches nothing, so a mistyped id gives a smaller report, not an error. Can\'t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let contractRoleId: Array<number>; //Only people and placeholders with a contract in one of these roles on the days the report covers, as the Default Role filter does in the app\'s People report (new). The days covered are the range sent, with periodType the range widened to whole periods, or without a range the default periods. It changes the figures too, not only who is listed: hours, money, capacity and time off count only on the days of the person\'s contracts in these roles, and contracts on each row lists only those contracts. With contractEmploymentType too, see that parameter for which contracts count. The values are role ids, as GET /roles gives them. An id that isn\'t one of the account\'s matches nothing, so a mistyped id gives a smaller report, not an error. Can\'t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let contractEmploymentType: Array<'employee' | 'contractor' | 'placeholder'>; //Only people and placeholders of these employment types, as the Employment Type filter does in the app\'s People report (new). A person matches with a contract of one of the types on the days the report covers, the same days as for contractRoleId. placeholder is the app\'s \"N/A (Placeholders)\" option and the only value a placeholder matches, whatever its contract says and whatever days its contracts cover, so employee and contractor never match a placeholder. Like contractRoleId, it changes the figures too: hours, money, capacity and time off count only on the days of the contracts it keeps, and contracts on each row lists only those contracts. A placeholder keeps all its contracts, or with contractRoleId those in the roles sent, so its work on days none of them covers counts as 0. Sent with contractRoleId, a person with a contract that matches both is listed only when one such contract overlaps the days covered, and then every contract that matches both, at any date, is kept. A person with no contract that matches both is listed, as in the app, when a contract in one of the roles and another of one of the types overlap the days covered, but with no contracts and 0 hours, money, capacity and time off. Repeat the parameter to match any of several, at most 3 times. Can\'t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. (optional) (default to undefined)
+let includeTentativeWork: boolean; //false leaves work on tentative projects out of every figure, as turning off tentative projects does in the app\'s People report (new): hours, revenue, costs and utilization, and with groupBy=personName,projectName the child for a tentative project is left out of children. With false, a contract whose only work is on tentative projects can stop counting towards capacity, as in the app\'s People report (new). Defaults to true, which counts that work. It changes the figures, not who is listed, with two exceptions, both as in the app\'s People report (new). With false, a placeholder left with no counted work in the periods can get no row, even when asked for with ids. And with false and any of includeArchived=false, teamId, tagId, managerId, contractRoleId and contractEmploymentType sent, a placeholder is listed only when it\'s a project member of a confirmed project that isn\'t a template, archived or not. Real people always keep a row. So a page can hold fewer rows than limit, or none, and still have a nextCursor. Can be sent with ids. Send the same value on every page: a cursor made with a different one gets a 400. (optional) (default to undefined)
+
+const { status, data } = await apiInstance.listPersonReports(
+    acceptVersion,
+    cursor,
+    limit,
+    ids,
+    today,
+    startDate,
+    endDate,
+    periodType,
+    groupBy,
+    fields,
+    includeArchived,
+    includePlaceholders,
+    teamId,
+    tagId,
+    managerId,
+    contractRoleId,
+    contractEmploymentType,
+    includeTentativeWork
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+| **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
+| **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
+| **ids** | **Array&lt;number&gt;** | Only these people, all in one page whatever the limit. Repeat the parameter for each id. Can\&#39;t be used with cursor. | (optional) defaults to undefined|
+| **today** | [**string**] | The day the figures are for, within a day of today in UTC, so a caller can use its own date as the app does. Defaults to today in UTC. Send the same one on every page, or leave it out on every page: a cursor made with a different today, or with today sent on one page and not the other, gets a 400. | (optional) defaults to undefined|
+| **startDate** | [**string**] | The first day the figures cover. Send both startDate and endDate, or neither for the report\&#39;s default range, which the report\&#39;s description gives. Both dates must be from 1900-01-01 to 2999-12-31, and a range covers at most 731 days, both ends included. Send the same range on every page: a cursor made with a different range gets a 400. | (optional) defaults to undefined|
+| **endDate** | [**string**] | The last day the figures cover. See startDate. | (optional) defaults to undefined|
+| **periodType** | [**&#39;weekly&#39; | &#39;monthly&#39; | &#39;quarterly&#39;**]**Array<&#39;weekly&#39; &#124; &#39;monthly&#39; &#124; &#39;quarterly&#39;>** | Splits the figures into ISO weeks (Monday to Sunday), calendar months or calendar quarters, with an entry in metrics for each period. With startDate and endDate, the range widens to whole periods, from the one startDate is in to the one endDate is in, and covers at most 54 periods and 731 days. Without startDate and endDate, the periods are the ones the app\&#39;s period picker opens on: four months from the month today is in, four quarters from the quarter today is in, or five weeks from the week holding the 1st of the month today is in, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\&#39;s today, so a caller sending periodType without a range should send its own today. Send the same periodType on every page: a cursor made with a different one gets a 400. | (optional) defaults to undefined|
+| **groupBy** | [**&#39;personName&#39; | &#39;personName,projectName&#39;**]**Array<&#39;personName&#39; &#124; &#39;personName,projectName&#39;>** | Each value names a column of the report: projectName is the project, and personName is the person or placeholder. Both group by id, so two projects or people with the same name stay apart. Send personName,projectName with no space after the comma. personName, the default, gives the same response as sending no groupBy. personName,projectName also gives each person children, as the People report (new) in the app shows them: the figures under them for each project, in project name order, after a noProject group, the app\&#39;s (No Project) row, where the app shows one. They come in the same periods as metrics, and with personName,projectName there can be at most 14 of them: a range split into more gets a 400. See children. With personName,projectName, a page holds at most 10 people: a larger limit, the default included, is lowered to 10, and more than 10 different ids get a 400. The page\&#39;s people get their children from one more query, so the page takes longer. | (optional) defaults to undefined|
+| **fields** | **Array<&#39;isArchived&#39; &#124; &#39;isPlaceholder&#39; &#124; &#39;contracts&#39; &#124; &#39;resourcingRequest&#39; &#124; &#39;revenue&#39; &#124; &#39;projectCosts&#39; &#124; &#39;businessCost&#39; &#124; &#39;totalHours&#39; &#124; &#39;billableHours&#39; &#124; &#39;nonBillableHours&#39; &#124; &#39;totalUtilization&#39; &#124; &#39;billableUtilization&#39; &#124; &#39;contractCapacity&#39; &#124; &#39;effectiveCapacity&#39; &#124; &#39;remainingAvailability&#39; &#124; &#39;timeOff&#39; &#124; &#39;overtime&#39; &#124; &#39;id&#39; &#124; &#39;name&#39;>** | The fields to give. Without fields, the response has every field, the columns of the report\&#39;s Overview in the app. Repeat the parameter for each name, as with ids. id and name always come, named or not. kind on each child, and startDate and endDate on each period, always come too, but fields doesn\&#39;t take their names. metrics and children come whenever the request gives them, even when fields names nothing in them. The names apply to the rows, each period in metrics, and each child and its periods, so a name only some of them have is fine. A field the caller can\&#39;t see is left out and named in hiddenFields, as without fields. Asking for fewer fields makes the response smaller, not the report faster. | (optional) defaults to undefined|
+| **includeArchived** | [**boolean**] | false lists only active people and placeholders, as the Person State filter set to Active does in the app\&#39;s People report (new). Defaults to true, which also lists archived people with work from the first period\&#39;s start on: an assignment ending on or after it, or an actual dated on or after it. It never lists an archived person with no work from then on. An archived placeholder is listed only when it meets the rule for every placeholder, under includePlaceholders. On /reports/projects, includeArchived defaults to false. Send the same value on every page: a cursor made with a different one gets a 400. Can\&#39;t be sent with ids, which lists archived people and placeholders anyway. | (optional) defaults to undefined|
+| **includePlaceholders** | [**boolean**] | false leaves placeholders out and lists only people, as the Person Type filter set to Person does in the app\&#39;s People report (new). Defaults to true, which lists the placeholders the report lists: those with a contract and an assignment on a project that isn\&#39;t a template, starting by the last period\&#39;s end and ending no earlier than today or the first period\&#39;s start, whichever is later. There is no value for placeholders only. On /people, includePlaceholders defaults to false. Send the same value on every page: a cursor made with a different one gets a 400. Can\&#39;t be sent with ids, which lists placeholders anyway. | (optional) defaults to undefined|
+| **teamId** | **Array&lt;number&gt;** | Only people and placeholders whose team is one of these, the team set on the person, as teamId on each person from GET /people gives it. A person or placeholder with no team never matches, and there is no value for \&quot;no team\&quot;. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **tagId** | **Array&lt;number&gt;** | Only people and placeholders that hold one of these people tags, as GET /people-tags gives them. A tag matches by its name ignoring case, as in the app, so a person or placeholder holding the same name in another case matches too. An archived tag still matches the people and placeholders that hold it. The id of a project tag, from GET /project-tags, matches nothing. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **managerId** | **Array&lt;number&gt;** | Only people and placeholders that one of these users manages, as the Manager filter does in the app. The values are user ids, as GET /users gives them, not people ids. A user who is one of a person\&#39;s or placeholder\&#39;s own managers always matches. On an account with people team permissions turned on, a user who manages the people of a person\&#39;s team matches that person too; this never matches a placeholder, or a person with no team. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **contractRoleId** | **Array&lt;number&gt;** | Only people and placeholders with a contract in one of these roles on the days the report covers, as the Default Role filter does in the app\&#39;s People report (new). The days covered are the range sent, with periodType the range widened to whole periods, or without a range the default periods. It changes the figures too, not only who is listed: hours, money, capacity and time off count only on the days of the person\&#39;s contracts in these roles, and contracts on each row lists only those contracts. With contractEmploymentType too, see that parameter for which contracts count. The values are role ids, as GET /roles gives them. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **contractEmploymentType** | **Array<&#39;employee&#39; &#124; &#39;contractor&#39; &#124; &#39;placeholder&#39;>** | Only people and placeholders of these employment types, as the Employment Type filter does in the app\&#39;s People report (new). A person matches with a contract of one of the types on the days the report covers, the same days as for contractRoleId. placeholder is the app\&#39;s \&quot;N/A (Placeholders)\&quot; option and the only value a placeholder matches, whatever its contract says and whatever days its contracts cover, so employee and contractor never match a placeholder. Like contractRoleId, it changes the figures too: hours, money, capacity and time off count only on the days of the contracts it keeps, and contracts on each row lists only those contracts. A placeholder keeps all its contracts, or with contractRoleId those in the roles sent, so its work on days none of them covers counts as 0. Sent with contractRoleId, a person with a contract that matches both is listed only when one such contract overlaps the days covered, and then every contract that matches both, at any date, is kept. A person with no contract that matches both is listed, as in the app, when a contract in one of the roles and another of one of the types overlap the days covered, but with no contracts and 0 hours, money, capacity and time off. Repeat the parameter to match any of several, at most 3 times. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. | (optional) defaults to undefined|
+| **includeTentativeWork** | [**boolean**] | false leaves work on tentative projects out of every figure, as turning off tentative projects does in the app\&#39;s People report (new): hours, revenue, costs and utilization, and with groupBy&#x3D;personName,projectName the child for a tentative project is left out of children. With false, a contract whose only work is on tentative projects can stop counting towards capacity, as in the app\&#39;s People report (new). Defaults to true, which counts that work. It changes the figures, not who is listed, with two exceptions, both as in the app\&#39;s People report (new). With false, a placeholder left with no counted work in the periods can get no row, even when asked for with ids. And with false and any of includeArchived&#x3D;false, teamId, tagId, managerId, contractRoleId and contractEmploymentType sent, a placeholder is listed only when it\&#39;s a project member of a confirmed project that isn\&#39;t a template, archived or not. Real people always keep a row. So a page can hold fewer rows than limit, or none, and still have a nextCursor. Can be sent with ids. Send the same value on every page: a cursor made with a different one gets a 400. | (optional) defaults to undefined|
+
+
+### Return type
+
+**ListPersonReports200Response**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**200** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **listPersonRequests**
 > ListPersonRequests200Response listPersonRequests()
 
-List all person requests across all projects
+List person requests across all projects, or only those of the projects in `projectId`.
 
 ### Example
 
@@ -7389,12 +8112,14 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 100)
+let projectId: Array<number>; //Only rows for these projects. Repeat the parameter to match any of several ids. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listPersonRequests(
     acceptVersion,
     cursor,
     limit,
+    projectId,
     modifiedAfter
 );
 ```
@@ -7406,6 +8131,7 @@ const { status, data } = await apiInstance.listPersonRequests(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **projectId** | **Array&lt;number&gt;** | Only rows for these projects. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
@@ -7559,10 +8285,10 @@ const { status, data } = await apiInstance.listPersonSkills(
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **listPhases**
-> ListPhases200Response listPhases()
+# **listPhaseBudgetRoles**
+> ListPhaseBudgetRoles200Response listPhaseBudgetRoles()
 
-List all phases across all projects
+List the budget for each role on each phase, across all projects or only those in `projectId`. Template projects are left out. A null phaseId is the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. `modifiedAfter` matches a change to estimatedMinutes, but a rate change moves estimatedBudget without moving `updatedAt`. Needs the account\'s plan to include Phase Financials, else 403.
 
 ### Example
 
@@ -7579,12 +8305,16 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 100)
+let projectId: Array<number>; //Only rows for these projects. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let phaseId: number; //Only return budgets for this phase. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
-const { status, data } = await apiInstance.listPhases(
+const { status, data } = await apiInstance.listPhaseBudgetRoles(
     acceptVersion,
     cursor,
     limit,
+    projectId,
+    phaseId,
     modifiedAfter
 );
 ```
@@ -7596,6 +8326,74 @@ const { status, data } = await apiInstance.listPhases(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **projectId** | **Array&lt;number&gt;** | Only rows for these projects. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **phaseId** | [**number**] | Only return budgets for this phase. | (optional) defaults to undefined|
+| **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
+
+
+### Return type
+
+**ListPhaseBudgetRoles200Response**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**200** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **listPhases**
+> ListPhases200Response listPhases()
+
+List phases across all projects, or only those of the projects in `projectId`. Phases of template projects are left out.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    ModifiedAfter
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
+let limit: number; //The number of results per page (optional) (default to 100)
+let projectId: Array<number>; //Only rows for these projects. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
+
+const { status, data } = await apiInstance.listPhases(
+    acceptVersion,
+    cursor,
+    limit,
+    projectId,
+    modifiedAfter
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+| **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
+| **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **projectId** | **Array&lt;number&gt;** | Only rows for these projects. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
@@ -7693,7 +8491,7 @@ const { status, data } = await apiInstance.listPlaceholders(
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **listProjectActuals**
-> ListActuals200Response listProjectActuals()
+> ListPersonActuals200Response listProjectActuals()
 
 
 ### Example
@@ -7742,7 +8540,7 @@ const { status, data } = await apiInstance.listProjectActuals(
 
 ### Return type
 
-**ListActuals200Response**
+**ListPersonActuals200Response**
 
 ### Authorization
 
@@ -7765,7 +8563,7 @@ const { status, data } = await apiInstance.listProjectActuals(
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **listProjectAssignments**
-> ListAssignments200Response listProjectAssignments()
+> ListPersonAssignments200Response listProjectAssignments()
 
 
 ### Example
@@ -7820,7 +8618,7 @@ const { status, data } = await apiInstance.listProjectAssignments(
 
 ### Return type
 
-**ListAssignments200Response**
+**ListPersonAssignments200Response**
 
 ### Authorization
 
@@ -7851,7 +8649,8 @@ const { status, data } = await apiInstance.listProjectAssignments(
 ```typescript
 import {
     DefaultApi,
-    Configuration
+    Configuration,
+    ModifiedAfter
 } from 'runn-typescript-sdk';
 
 const configuration = new Configuration();
@@ -7861,12 +8660,14 @@ let projectId: number; // (default to undefined)
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
+let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listProjectBudgetRoles(
     projectId,
     acceptVersion,
     cursor,
-    limit
+    limit,
+    modifiedAfter
 );
 ```
 
@@ -7878,6 +8679,7 @@ const { status, data } = await apiInstance.listProjectBudgetRoles(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
+| **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
 ### Return type
@@ -7970,7 +8772,7 @@ const { status, data } = await apiInstance.listProjectCustomFields(
 # **listProjectMembers**
 > ListProjectMembers200Response listProjectMembers()
 
-This endpoint excludes changes for when people are removed from a project
+This endpoint excludes changes for when people are removed from a project. A person has one row for each role and workstream they hold on a project. Filter by `projectId` to get the roles of the people on one project.
 
 ### Example
 
@@ -7988,12 +8790,14 @@ let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 100)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
+let projectId: number; //Only return members of this project (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listProjectMembers(
     acceptVersion,
     cursor,
     limit,
-    modifiedAfter
+    modifiedAfter,
+    projectId
 );
 ```
 
@@ -8005,6 +8809,7 @@ const { status, data } = await apiInstance.listProjectMembers(
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
+| **projectId** | [**number**] | Only return members of this project | (optional) defaults to undefined|
 
 
 ### Return type
@@ -8039,7 +8844,8 @@ const { status, data } = await apiInstance.listProjectMembers(
 ```typescript
 import {
     DefaultApi,
-    Configuration
+    Configuration,
+    ModifiedAfter
 } from 'runn-typescript-sdk';
 
 const configuration = new Configuration();
@@ -8051,6 +8857,7 @@ let cursor: string; //Cursor for paginated requests (optional) (default to undef
 let limit: number; //The number of results per page (optional) (default to 50)
 let startDate: string; //Milestones on this date or newer. Defaults to Monday of the current week. Format: YYYY-MM-DD. (optional) (default to undefined)
 let endDate: string; //Milestones on this date or older. Format: YYYY-MM-DD. (optional) (default to undefined)
+let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listProjectMilestones(
     projectId,
@@ -8058,7 +8865,8 @@ const { status, data } = await apiInstance.listProjectMilestones(
     cursor,
     limit,
     startDate,
-    endDate
+    endDate,
+    modifiedAfter
 );
 ```
 
@@ -8072,6 +8880,7 @@ const { status, data } = await apiInstance.listProjectMilestones(
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
 | **startDate** | [**string**] | Milestones on this date or newer. Defaults to Monday of the current week. Format: YYYY-MM-DD. | (optional) defaults to undefined|
 | **endDate** | [**string**] | Milestones on this date or older. Format: YYYY-MM-DD. | (optional) defaults to undefined|
+| **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
 ### Return type
@@ -8101,7 +8910,7 @@ const { status, data } = await apiInstance.listProjectMilestones(
 # **listProjectNotes**
 > ListProjectNotes200Response listProjectNotes()
 
-List all project notes across all projects
+List project notes across all projects, or only those of the projects in `projectId`.
 
 ### Example
 
@@ -8118,12 +8927,14 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 100)
+let projectId: Array<number>; //Only rows for these projects. Repeat the parameter to match any of several ids. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listProjectNotes(
     acceptVersion,
     cursor,
     limit,
+    projectId,
     modifiedAfter
 );
 ```
@@ -8135,6 +8946,7 @@ const { status, data } = await apiInstance.listProjectNotes(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **projectId** | **Array&lt;number&gt;** | Only rows for these projects. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
@@ -8170,7 +8982,8 @@ const { status, data } = await apiInstance.listProjectNotes(
 ```typescript
 import {
     DefaultApi,
-    Configuration
+    Configuration,
+    ModifiedAfter
 } from 'runn-typescript-sdk';
 
 const configuration = new Configuration();
@@ -8180,12 +8993,14 @@ let projectId: number; //Unique identifier for the project the expenses are for.
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 20)
+let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listProjectOtherExpenses(
     projectId,
     acceptVersion,
     cursor,
-    limit
+    limit,
+    modifiedAfter
 );
 ```
 
@@ -8197,6 +9012,7 @@ const { status, data } = await apiInstance.listProjectOtherExpenses(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 20|
+| **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
 ### Return type
@@ -8224,7 +9040,7 @@ const { status, data } = await apiInstance.listProjectOtherExpenses(
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **listProjectPeople**
-> ListPeople200Response listProjectPeople()
+> ListProjectPeople200Response listProjectPeople()
 
 
 ### Example
@@ -8266,7 +9082,7 @@ const { status, data } = await apiInstance.listProjectPeople(
 
 ### Return type
 
-**ListPeople200Response**
+**ListProjectPeople200Response**
 
 ### Authorization
 
@@ -8296,7 +9112,8 @@ const { status, data } = await apiInstance.listProjectPeople(
 ```typescript
 import {
     DefaultApi,
-    Configuration
+    Configuration,
+    ModifiedAfter
 } from 'runn-typescript-sdk';
 
 const configuration = new Configuration();
@@ -8306,12 +9123,14 @@ let projectId: number; // (default to undefined)
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
+let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listProjectPersonRequests(
     projectId,
     acceptVersion,
     cursor,
-    limit
+    limit,
+    modifiedAfter
 );
 ```
 
@@ -8323,6 +9142,7 @@ const { status, data } = await apiInstance.listProjectPersonRequests(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
+| **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
 ### Return type
@@ -8348,9 +9168,10 @@ const { status, data } = await apiInstance.listProjectPersonRequests(
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **listProjectPhases**
-> ListPhases200Response listProjectPhases()
+# **listProjectPhaseBudgetRoles**
+> ListPhaseBudgetRoles200Response listProjectPhaseBudgetRoles()
 
+List the budget for each role on each phase of a project. Budgets with a null phaseId belong to the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
 
 ### Example
 
@@ -8366,13 +9187,81 @@ const apiInstance = new DefaultApi(configuration);
 let projectId: number; // (default to undefined)
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
+let limit: number; //The number of results per page (optional) (default to 100)
+let phaseId: number; //Only return budgets for this phase. (optional) (default to undefined)
+
+const { status, data } = await apiInstance.listProjectPhaseBudgetRoles(
+    projectId,
+    acceptVersion,
+    cursor,
+    limit,
+    phaseId
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **projectId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+| **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
+| **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **phaseId** | [**number**] | Only return budgets for this phase. | (optional) defaults to undefined|
+
+
+### Return type
+
+**ListPhaseBudgetRoles200Response**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**200** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **listProjectPhases**
+> ListPhases200Response listProjectPhases()
+
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    ModifiedAfter
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let projectId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 20)
+let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listProjectPhases(
     projectId,
     acceptVersion,
     cursor,
-    limit
+    limit,
+    modifiedAfter
 );
 ```
 
@@ -8384,6 +9273,7 @@ const { status, data } = await apiInstance.listProjectPhases(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 20|
+| **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
 ### Return type
@@ -8412,7 +9302,7 @@ const { status, data } = await apiInstance.listProjectPhases(
 # **listProjectRates**
 > ListProjectRates200Response listProjectRates()
 
-List all role rates across all projects
+List role rates across all projects, or only those of the projects in `projectId`.
 
 ### Example
 
@@ -8429,12 +9319,14 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 100)
+let projectId: Array<number>; //Only rows for these projects. Repeat the parameter to match any of several ids. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listProjectRates(
     acceptVersion,
     cursor,
     limit,
+    projectId,
     modifiedAfter
 );
 ```
@@ -8446,6 +9338,7 @@ const { status, data } = await apiInstance.listProjectRates(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 100|
+| **projectId** | **Array&lt;number&gt;** | Only rows for these projects. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
@@ -8471,9 +9364,10 @@ const { status, data } = await apiInstance.listProjectRates(
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **listProjectRoleRates**
-> ListProjectRates200Response listProjectRoleRates()
+# **listProjectReports**
+> ListProjectReports200Response listProjectReports()
 
+The Project report\'s Overview figures, from the same calculation as the Project report (new) in the app. Without ids, archived projects are left out unless includeArchived=true, and tentative projects are left out unless isConfirmed=false is sent. On /reports/people, includeArchived defaults to true. isConfirmed, clientId, teamId, pricingModel, tagId and managerId choose the projects listed: a project must match every one of them sent, and one of the values sent for each is enough. Without startDate and endDate, the figures cover each project\'s whole life, taken as 1950-01-01 to the end of the year ten years after today, and the list holds every project the filters choose. With them, the figures cover only the days in the range, and the list holds only the projects the filters choose that have work in it: an assignment running into the range, or an actual or other expense dated in it. A listed project can still show 0 hours, as when the range holds none of its assignments\' working days, or its only work there is an other expense, a placeholder\'s assignment before today, or, on a tentative project, work before today. With periodType, the figures also come split into weeks, months or quarters in metrics, and the range sent widens to whole periods, which the figures, the list and range then cover. With periodType and no startDate and endDate, the figures cover the default periods described under periodType, not each project\'s whole life, and the list holds only the projects the filters choose that have work in them, not every project the filters choose. With groupBy=projectName,personName, each project also comes with the figures under it, for each person and for its other expenses, in children. The budgets remaining always read the project\'s whole life, so they leave out the work in a range or period after the end of the year ten years after today, which the other figures count. With ids, the list holds the projects asked for, archived and tentative ones included, each with a row even when it has no work in the range; ids that aren\'t the account\'s projects, or are project templates, are left out, and includeArchived, isConfirmed, clientId, teamId, pricingModel, tagId and managerId can\'t be sent with ids. Either way a day up to and including today counts its logged hours, a later day its scheduled hours, and a day with only one of them that one; a tentative project\'s days before today count nothing. Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived counts as one when sent. Reports for one account wait their turn, together with /reports/people: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/projects/{projectId}, which uses an older calculation and rounds. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
 
 ### Example
 
@@ -8486,16 +9380,119 @@ import {
 const configuration = new Configuration();
 const apiInstance = new DefaultApi(configuration);
 
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
+let limit: number; //The number of results per page (optional) (default to 50)
+let ids: Array<number>; //Only these projects, all in one page whatever the limit. Repeat the parameter for each id. Can\'t be used with cursor. (optional) (default to undefined)
+let today: string; //The day the figures are for, within a day of today in UTC, so a caller can use its own date as the app does. Defaults to today in UTC. Send the same one on every page, or leave it out on every page: a cursor made with a different today, or with today sent on one page and not the other, gets a 400. (optional) (default to undefined)
+let startDate: string; //The first day the figures cover. Send both startDate and endDate, or neither for the report\'s default range, which the report\'s description gives. Both dates must be from 1900-01-01 to 2999-12-31. Send the same range on every page: a cursor made with a different range gets a 400. (optional) (default to undefined)
+let endDate: string; //The last day the figures cover. See startDate. (optional) (default to undefined)
+let periodType: 'weekly' | 'monthly' | 'quarterly'; //Splits the figures into ISO weeks (Monday to Sunday), calendar months or calendar quarters, with an entry in metrics for each period. With startDate and endDate, the range widens to whole periods, from the one startDate is in to the one endDate is in, and covers at most 54 periods, however many days that is. Without startDate and endDate, the periods are the ones the app\'s period picker opens on: four months from the month today is in, four quarters from the quarter today is in, or five weeks from the week holding the 1st of the month today is in, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\'s today, so a caller sending periodType without a range should send its own today. Send the same periodType on every page: a cursor made with a different one gets a 400. (optional) (default to undefined)
+let groupBy: 'projectName' | 'projectName,personName'; //Each value names a column of the report: projectName is the project, and personName is the person or placeholder. Both group by id, so two projects or people with the same name stay apart. Send projectName,personName with no space after the comma. projectName, the default, gives the same response as sending no groupBy. projectName,personName also gives each project children: the figures under it for each person or placeholder, and for its other expenses, as the Project report (new) in the app shows them. See children. It can\'t be sent with periodType, as the children aren\'t split into periods. With projectName,personName, a page holds at most 10 projects: a larger limit, the default included, is lowered to 10, and more than 10 different ids get a 400. The page\'s projects get their children from one more query, so the page takes longer. (optional) (default to undefined)
+let fields: Array<'clientName' | 'isArchived' | 'isConfirmed' | 'pricingModel' | 'budgetMethod' | 'projectBudget' | 'projectBudgetRemaining' | 'phaseRoleBudget' | 'phaseRoleBudgetRemaining' | 'phaseRoleBudgetHours' | 'phaseRoleBudgetRemainingHours' | 'tmBenchmark' | 'revenue' | 'costs' | 'profit' | 'margin' | 'totalHours' | 'billableHours' | 'nonBillableHours' | 'isPlaceholder' | 'otherExpensesBudget' | 'otherExpensesBudgetRemaining' | 'id' | 'name'>; //The fields to give. Without fields, the response has every field, the columns of the report\'s Overview in the app. Repeat the parameter for each name, as with ids. id and name always come, named or not. kind on each child, and startDate and endDate on each period, always come too, but fields doesn\'t take their names. metrics and children come whenever the request gives them, even when fields names nothing in them. The names apply to the rows, each period in metrics, and each child and its periods, so a name only some of them have is fine. A field the caller can\'t see is left out and named in hiddenFields, as without fields. Asking for fewer fields makes the response smaller, not the report faster. (optional) (default to undefined)
+let includeArchived: boolean; //true lists archived projects as well as active ones. Defaults to false, active projects only, unlike GET /projects and /reports/people, where it defaults to true. Send the same value on every page: a cursor made with a different one gets a 400. Can\'t be sent with ids, which lists archived projects anyway. (optional) (default to undefined)
+let isConfirmed: Array<boolean>; //true lists confirmed projects, false lists tentative projects, and isConfirmed=true&isConfirmed=false lists both. Send it at most 2 times. Defaults to true, confirmed projects only, unlike GET /projects, which lists both. On a tentative project, a day before today counts nothing. Can\'t be sent with ids, which lists tentative projects anyway. Send the same values on every page: a cursor made with different ones gets a 400. (optional) (default to undefined)
+let clientId: Array<number>; //Only projects of these clients. An id that isn\'t one of the account\'s matches nothing, so a mistyped id gives a smaller report, not an error. Can\'t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let teamId: Array<number>; //Only projects whose team is one of these, the team set on the project itself. A project with no team never matches, and there is no value for \"no team\". An id that isn\'t one of the account\'s matches nothing, so a mistyped id gives a smaller report, not an error. Can\'t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let pricingModel: Array<'fp' | 'tm' | 'nb'>; //Only projects with this pricing model: tm for Time and Materials, fp for Fixed Price, nb for Non-Billable, as pricingModel on each project gives it. Repeat the parameter to match any of several, at most 3 times. Can\'t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. (optional) (default to undefined)
+let tagId: Array<number>; //Only projects that hold one of these project tags, as GET /project-tags gives them. A tag matches by its name ignoring case, as in the app, so a project holding another tag whose name differs only in case matches too. An archived tag still matches the projects that hold it. The id of a people tag, from GET /people-tags, matches nothing. An id that isn\'t one of the account\'s matches nothing, so a mistyped id gives a smaller report, not an error. Can\'t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let managerId: Array<number>; //Only projects that one of these users manages, as in the app: a user who is one of the project\'s own managers, or a project manager of its team, the team set on the project itself. The values are user ids, as GET /users gives them, not people ids. A project with no team matches only through its own managers. An id that isn\'t one of the account\'s matches nothing, so a mistyped id gives a smaller report, not an error. Can\'t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+
+const { status, data } = await apiInstance.listProjectReports(
+    acceptVersion,
+    cursor,
+    limit,
+    ids,
+    today,
+    startDate,
+    endDate,
+    periodType,
+    groupBy,
+    fields,
+    includeArchived,
+    isConfirmed,
+    clientId,
+    teamId,
+    pricingModel,
+    tagId,
+    managerId
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+| **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
+| **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
+| **ids** | **Array&lt;number&gt;** | Only these projects, all in one page whatever the limit. Repeat the parameter for each id. Can\&#39;t be used with cursor. | (optional) defaults to undefined|
+| **today** | [**string**] | The day the figures are for, within a day of today in UTC, so a caller can use its own date as the app does. Defaults to today in UTC. Send the same one on every page, or leave it out on every page: a cursor made with a different today, or with today sent on one page and not the other, gets a 400. | (optional) defaults to undefined|
+| **startDate** | [**string**] | The first day the figures cover. Send both startDate and endDate, or neither for the report\&#39;s default range, which the report\&#39;s description gives. Both dates must be from 1900-01-01 to 2999-12-31. Send the same range on every page: a cursor made with a different range gets a 400. | (optional) defaults to undefined|
+| **endDate** | [**string**] | The last day the figures cover. See startDate. | (optional) defaults to undefined|
+| **periodType** | [**&#39;weekly&#39; | &#39;monthly&#39; | &#39;quarterly&#39;**]**Array<&#39;weekly&#39; &#124; &#39;monthly&#39; &#124; &#39;quarterly&#39;>** | Splits the figures into ISO weeks (Monday to Sunday), calendar months or calendar quarters, with an entry in metrics for each period. With startDate and endDate, the range widens to whole periods, from the one startDate is in to the one endDate is in, and covers at most 54 periods, however many days that is. Without startDate and endDate, the periods are the ones the app\&#39;s period picker opens on: four months from the month today is in, four quarters from the quarter today is in, or five weeks from the week holding the 1st of the month today is in, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\&#39;s today, so a caller sending periodType without a range should send its own today. Send the same periodType on every page: a cursor made with a different one gets a 400. | (optional) defaults to undefined|
+| **groupBy** | [**&#39;projectName&#39; | &#39;projectName,personName&#39;**]**Array<&#39;projectName&#39; &#124; &#39;projectName,personName&#39;>** | Each value names a column of the report: projectName is the project, and personName is the person or placeholder. Both group by id, so two projects or people with the same name stay apart. Send projectName,personName with no space after the comma. projectName, the default, gives the same response as sending no groupBy. projectName,personName also gives each project children: the figures under it for each person or placeholder, and for its other expenses, as the Project report (new) in the app shows them. See children. It can\&#39;t be sent with periodType, as the children aren\&#39;t split into periods. With projectName,personName, a page holds at most 10 projects: a larger limit, the default included, is lowered to 10, and more than 10 different ids get a 400. The page\&#39;s projects get their children from one more query, so the page takes longer. | (optional) defaults to undefined|
+| **fields** | **Array<&#39;clientName&#39; &#124; &#39;isArchived&#39; &#124; &#39;isConfirmed&#39; &#124; &#39;pricingModel&#39; &#124; &#39;budgetMethod&#39; &#124; &#39;projectBudget&#39; &#124; &#39;projectBudgetRemaining&#39; &#124; &#39;phaseRoleBudget&#39; &#124; &#39;phaseRoleBudgetRemaining&#39; &#124; &#39;phaseRoleBudgetHours&#39; &#124; &#39;phaseRoleBudgetRemainingHours&#39; &#124; &#39;tmBenchmark&#39; &#124; &#39;revenue&#39; &#124; &#39;costs&#39; &#124; &#39;profit&#39; &#124; &#39;margin&#39; &#124; &#39;totalHours&#39; &#124; &#39;billableHours&#39; &#124; &#39;nonBillableHours&#39; &#124; &#39;isPlaceholder&#39; &#124; &#39;otherExpensesBudget&#39; &#124; &#39;otherExpensesBudgetRemaining&#39; &#124; &#39;id&#39; &#124; &#39;name&#39;>** | The fields to give. Without fields, the response has every field, the columns of the report\&#39;s Overview in the app. Repeat the parameter for each name, as with ids. id and name always come, named or not. kind on each child, and startDate and endDate on each period, always come too, but fields doesn\&#39;t take their names. metrics and children come whenever the request gives them, even when fields names nothing in them. The names apply to the rows, each period in metrics, and each child and its periods, so a name only some of them have is fine. A field the caller can\&#39;t see is left out and named in hiddenFields, as without fields. Asking for fewer fields makes the response smaller, not the report faster. | (optional) defaults to undefined|
+| **includeArchived** | [**boolean**] | true lists archived projects as well as active ones. Defaults to false, active projects only, unlike GET /projects and /reports/people, where it defaults to true. Send the same value on every page: a cursor made with a different one gets a 400. Can\&#39;t be sent with ids, which lists archived projects anyway. | (optional) defaults to undefined|
+| **isConfirmed** | **Array&lt;boolean&gt;** | true lists confirmed projects, false lists tentative projects, and isConfirmed&#x3D;true&amp;isConfirmed&#x3D;false lists both. Send it at most 2 times. Defaults to true, confirmed projects only, unlike GET /projects, which lists both. On a tentative project, a day before today counts nothing. Can\&#39;t be sent with ids, which lists tentative projects anyway. Send the same values on every page: a cursor made with different ones gets a 400. | (optional) defaults to undefined|
+| **clientId** | **Array&lt;number&gt;** | Only projects of these clients. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **teamId** | **Array&lt;number&gt;** | Only projects whose team is one of these, the team set on the project itself. A project with no team never matches, and there is no value for \&quot;no team\&quot;. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **pricingModel** | **Array<&#39;fp&#39; &#124; &#39;tm&#39; &#124; &#39;nb&#39;>** | Only projects with this pricing model: tm for Time and Materials, fp for Fixed Price, nb for Non-Billable, as pricingModel on each project gives it. Repeat the parameter to match any of several, at most 3 times. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. | (optional) defaults to undefined|
+| **tagId** | **Array&lt;number&gt;** | Only projects that hold one of these project tags, as GET /project-tags gives them. A tag matches by its name ignoring case, as in the app, so a project holding another tag whose name differs only in case matches too. An archived tag still matches the projects that hold it. The id of a people tag, from GET /people-tags, matches nothing. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **managerId** | **Array&lt;number&gt;** | Only projects that one of these users manages, as in the app: a user who is one of the project\&#39;s own managers, or a project manager of its team, the team set on the project itself. The values are user ids, as GET /users gives them, not people ids. A project with no team matches only through its own managers. An id that isn\&#39;t one of the account\&#39;s matches nothing, so a mistyped id gives a smaller report, not an error. Can\&#39;t be sent with ids. Send the same values on every page: a cursor made with different ones gets a 400. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+
+
+### Return type
+
+**ListProjectReports200Response**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**200** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **listProjectRoleRates**
+> ListProjectRates200Response listProjectRoleRates()
+
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    ModifiedAfter
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
 let projectId: number; // (default to undefined)
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
+let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listProjectRoleRates(
     projectId,
     acceptVersion,
     cursor,
-    limit
+    limit,
+    modifiedAfter
 );
 ```
 
@@ -8507,6 +9504,7 @@ const { status, data } = await apiInstance.listProjectRoleRates(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
+| **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
 ### Return type
@@ -8667,7 +9665,7 @@ const { status, data } = await apiInstance.listProjectTotalsReport(
 # **listProjectWorkstreams**
 > ListProjectWorkstreams200Response listProjectWorkstreams()
 
-List all project workstreams across all projects
+List which workstreams are on which projects, across all projects or only those in `projectId`. Each row is a project and workstream id; read the workstream itself with its id.
 
 ### Example
 
@@ -8681,15 +9679,19 @@ import {
 const configuration = new Configuration();
 const apiInstance = new DefaultApi(configuration);
 
+let includeArchived: boolean; //Set to false to leave out workstreams of archived projects. (default to true)
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
+let projectId: Array<number>; //Only rows for these projects. Repeat the parameter to match any of several ids. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listProjectWorkstreams(
+    includeArchived,
     acceptVersion,
     cursor,
     limit,
+    projectId,
     modifiedAfter
 );
 ```
@@ -8698,9 +9700,11 @@ const { status, data } = await apiInstance.listProjectWorkstreams(
 
 |Name | Type | Description  | Notes|
 |------------- | ------------- | ------------- | -------------|
+| **includeArchived** | [**boolean**] | Set to false to leave out workstreams of archived projects. | defaults to true|
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
+| **projectId** | **Array&lt;number&gt;** | Only rows for these projects. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
@@ -8792,9 +9796,9 @@ const { status, data } = await apiInstance.listProjectWorkstreamsForProject(
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **listProjects**
-> ListClientProjects200Response listProjects()
+> ListProjects200Response listProjects()
 
-See `GET /people/{id}/projects` for all projects by person
+List projects, optionally only those of the clients in `clientId` or with the people in `personId` as members. Template projects are left out.
 
 ### Example
 
@@ -8812,8 +9816,12 @@ let includeArchived: boolean; // (default to true)
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
-let sortBy: 'createdAt' | 'updatedAt' | 'id'; //Field to sort by: createdAt or updatedAt or id (optional) (default to 'id')
-let order: 'asc' | 'desc'; //Sort order: asc or desc (optional) (default to 'asc')
+let includeTotal: boolean; //If true, the response includes `total`: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it. (optional) (default to false)
+let sortBy: 'createdAt' | 'updatedAt' | 'id'; //Field to sort by: createdAt or updatedAt or id. Defaults to id, or to best match first when `query` is sent. (optional) (default to undefined)
+let order: 'asc' | 'desc'; //Sort order: asc or desc. Ignored when `query` is sent without `sortBy`. (optional) (default to 'asc')
+let query: string; //Find rows by a name as a person would type it, matched on project name. Tolerates typos, a different word order, missing accents and part of a name, but not nicknames (\"Bill\" for \"William\"). One literal term of 2 to 100 characters, with no wildcards or operators; very short terms match unreliably. Combines with every other filter. Results come back best match first, all in one response of up to `limit` rows with no `nextCursor`; send `sortBy` to order and page them like any other list. The response has no score: when more than one result is a plausible match, ask the user which they meant rather than picking one. (optional) (default to undefined)
+let clientId: Array<number>; //Only rows for these clients. Repeat the parameter to match any of several ids. (optional) (default to undefined)
+let personId: Array<number>; //Only projects that have these people or placeholders as members. Repeat the parameter to match any of several ids. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 let externalId: string; //External ID value (optional) (default to undefined)
 let name: string; //Case-insensitive substring match on project name (e.g. `Acme`). (optional) (default to undefined)
@@ -8823,8 +9831,12 @@ const { status, data } = await apiInstance.listProjects(
     acceptVersion,
     cursor,
     limit,
+    includeTotal,
     sortBy,
     order,
+    query,
+    clientId,
+    personId,
     modifiedAfter,
     externalId,
     name
@@ -8839,8 +9851,12 @@ const { status, data } = await apiInstance.listProjects(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
-| **sortBy** | [**&#39;createdAt&#39; | &#39;updatedAt&#39; | &#39;id&#39;**]**Array<&#39;createdAt&#39; &#124; &#39;updatedAt&#39; &#124; &#39;id&#39;>** | Field to sort by: createdAt or updatedAt or id | (optional) defaults to 'id'|
-| **order** | [**&#39;asc&#39; | &#39;desc&#39;**]**Array<&#39;asc&#39; &#124; &#39;desc&#39;>** | Sort order: asc or desc | (optional) defaults to 'asc'|
+| **includeTotal** | [**boolean**] | If true, the response includes &#x60;total&#x60;: how many results match the filters across all pages, counted up to 10000. Costs an extra query, so only ask for it when you need it. | (optional) defaults to false|
+| **sortBy** | [**&#39;createdAt&#39; | &#39;updatedAt&#39; | &#39;id&#39;**]**Array<&#39;createdAt&#39; &#124; &#39;updatedAt&#39; &#124; &#39;id&#39;>** | Field to sort by: createdAt or updatedAt or id. Defaults to id, or to best match first when &#x60;query&#x60; is sent. | (optional) defaults to undefined|
+| **order** | [**&#39;asc&#39; | &#39;desc&#39;**]**Array<&#39;asc&#39; &#124; &#39;desc&#39;>** | Sort order: asc or desc. Ignored when &#x60;query&#x60; is sent without &#x60;sortBy&#x60;. | (optional) defaults to 'asc'|
+| **query** | [**string**] | Find rows by a name as a person would type it, matched on project name. Tolerates typos, a different word order, missing accents and part of a name, but not nicknames (\&quot;Bill\&quot; for \&quot;William\&quot;). One literal term of 2 to 100 characters, with no wildcards or operators; very short terms match unreliably. Combines with every other filter. Results come back best match first, all in one response of up to &#x60;limit&#x60; rows with no &#x60;nextCursor&#x60;; send &#x60;sortBy&#x60; to order and page them like any other list. The response has no score: when more than one result is a plausible match, ask the user which they meant rather than picking one. | (optional) defaults to undefined|
+| **clientId** | **Array&lt;number&gt;** | Only rows for these clients. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
+| **personId** | **Array&lt;number&gt;** | Only projects that have these people or placeholders as members. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 | **externalId** | [**string**] | External ID value | (optional) defaults to undefined|
 | **name** | [**string**] | Case-insensitive substring match on project name (e.g. &#x60;Acme&#x60;). | (optional) defaults to undefined|
@@ -8848,7 +9864,7 @@ const { status, data } = await apiInstance.listProjects(
 
 ### Return type
 
-**ListClientProjects200Response**
+**ListProjects200Response**
 
 ### Authorization
 
@@ -9141,7 +10157,7 @@ const { status, data } = await apiInstance.listSelectCustomFields(
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **listSkillPeople**
-> ListPeople200Response listSkillPeople()
+> ListProjectPeople200Response listSkillPeople()
 
 
 ### Example
@@ -9180,7 +10196,7 @@ const { status, data } = await apiInstance.listSkillPeople(
 
 ### Return type
 
-**ListPeople200Response**
+**ListProjectPeople200Response**
 
 ### Authorization
 
@@ -9271,7 +10287,7 @@ const { status, data } = await apiInstance.listSkills(
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **listTeamPeople**
-> ListPeople200Response listTeamPeople()
+> ListProjectPeople200Response listTeamPeople()
 
 
 ### Example
@@ -9310,7 +10326,7 @@ const { status, data } = await apiInstance.listTeamPeople(
 
 ### Return type
 
-**ListPeople200Response**
+**ListProjectPeople200Response**
 
 ### Authorization
 
@@ -9524,7 +10540,7 @@ const { status, data } = await apiInstance.listUserViews(
 # **listUsers**
 > ListUsers200Response listUsers()
 
-See `POST /invitations` for creating users
+See `POST /invitations` for creating users. `order` is ignored: users are always listed by id, ascending.
 
 ### Example
 
@@ -9542,12 +10558,14 @@ let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
+let order: 'asc' | 'desc'; //Ignored. Accepted for compatibility: users are always listed by id, ascending. (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listUsers(
     acceptVersion,
     cursor,
     limit,
-    modifiedAfter
+    modifiedAfter,
+    order
 );
 ```
 
@@ -9559,6 +10577,7 @@ const { status, data } = await apiInstance.listUsers(
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
+| **order** | [**&#39;asc&#39; | &#39;desc&#39;**]**Array<&#39;asc&#39; &#124; &#39;desc&#39;>** | Ignored. Accepted for compatibility: users are always listed by id, ascending. | (optional) defaults to undefined|
 
 
 ### Return type
@@ -9587,6 +10606,7 @@ const { status, data } = await apiInstance.listUsers(
 # **listViews**
 > ListUserViews200Response listViews()
 
+List the account\'s views, or only the views allocated to the users in `userId`. `userId` needs Allocated Views to be enabled for the account.
 
 ### Example
 
@@ -9603,12 +10623,14 @@ const apiInstance = new DefaultApi(configuration);
 let acceptVersion: '1.0.0'; // (default to '1.0.0')
 let cursor: string; //Cursor for paginated requests (optional) (default to undefined)
 let limit: number; //The number of results per page (optional) (default to 50)
+let userId: Array<number>; //Only views allocated to these users. Repeat the parameter to match any of several ids. (optional) (default to undefined)
 let modifiedAfter: ModifiedAfter; // (optional) (default to undefined)
 
 const { status, data } = await apiInstance.listViews(
     acceptVersion,
     cursor,
     limit,
+    userId,
     modifiedAfter
 );
 ```
@@ -9620,6 +10642,7 @@ const { status, data } = await apiInstance.listViews(
 | **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
 | **cursor** | [**string**] | Cursor for paginated requests | (optional) defaults to undefined|
 | **limit** | [**number**] | The number of results per page | (optional) defaults to 50|
+| **userId** | **Array&lt;number&gt;** | Only views allocated to these users. Repeat the parameter to match any of several ids. | (optional) defaults to undefined|
 | **modifiedAfter** | **ModifiedAfter** |  | (optional) defaults to undefined|
 
 
@@ -10128,10 +11151,75 @@ const { status, data } = await apiInstance.removeWorkstreamFromProject(
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **rescheduleProjectPhase**
+> PhaseRescheduleResult rescheduleProjectPhase(rescheduleProjectPhaseRequest)
+
+Moves a phase to a new start date and moves its assignments by the same number of weekdays, keeping each assignment\'s own weekday length. Assignments marked as non-working days stay where they are, and actuals are never moved. The whole move is applied in one transaction, so either every date changes or none does. To change a phase\'s dates without touching its assignments, use `PATCH /projects/{projectId}/phases/{phaseId}` instead. This endpoint is in limited release and returns 403 for accounts without access. Please contact help@runn.io if you\'d like to use it.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    RescheduleProjectPhaseRequest
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let projectId: number; // (default to undefined)
+let phaseId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let rescheduleProjectPhaseRequest: RescheduleProjectPhaseRequest; //
+
+const { status, data } = await apiInstance.rescheduleProjectPhase(
+    projectId,
+    phaseId,
+    acceptVersion,
+    rescheduleProjectPhaseRequest
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **rescheduleProjectPhaseRequest** | **RescheduleProjectPhaseRequest**|  | |
+| **projectId** | [**number**] |  | defaults to undefined|
+| **phaseId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+**PhaseRescheduleResult**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**200** | The phase at its new dates, plus how many of its assignments moved with it. |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+|**409** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **updateActualTimeEntry**
 > Actual updateActualTimeEntry(actualTimeEntry)
 
-Returns Actual with updated minutes. Creates a new actual when there is none to update [Learn more](https://developer.runn.io/docs/actuals-notes).
+Adds minutes to an existing actual. If no actual matches the date, project, person, role, and workstream, a new one is created. To overwrite the existing minutes instead of adding to them, use [Create or overwrite an actual](https://developer.runn.io/reference/post_actuals). When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
 
 ### Example
 
@@ -10425,8 +11513,64 @@ const { status, data } = await apiInstance.updateDateCustomField(
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **updatePeopleSkill**
+> PersonCompetency updatePeopleSkill(updatePeopleSkillRequest)
+
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    UpdatePeopleSkillRequest
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let updatePeopleSkillRequest: UpdatePeopleSkillRequest; //
+
+const { status, data } = await apiInstance.updatePeopleSkill(
+    acceptVersion,
+    updatePeopleSkillRequest
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **updatePeopleSkillRequest** | **UpdatePeopleSkillRequest**|  | |
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+**PersonCompetency**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**200** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **updatePeopleTag**
-> ListPeopleTags200ResponseValuesInner updatePeopleTag(updatePeopleTagRequest)
+> CreatePeopleTag201Response updatePeopleTag(updatePeopleTagRequest)
 
 
 ### Example
@@ -10463,7 +11607,7 @@ const { status, data } = await apiInstance.updatePeopleTag(
 
 ### Return type
 
-**ListPeopleTags200ResponseValuesInner**
+**CreatePeopleTag201Response**
 
 ### Authorization
 
@@ -10487,7 +11631,7 @@ const { status, data } = await apiInstance.updatePeopleTag(
 # **updatePerson**
 > Person updatePerson(updatePersonRequest)
 
-To add a new role or job title to a person, see POST /people/{personId}/contracts
+To add a new role or job title to a person, see POST /people/{personId}/contracts. Archiving a person (isArchived: true) fails while they have ongoing or future contracts. Add an end date to each ongoing contract via PATCH /people/{personId}/contracts/{contractId}, and delete any contract that starts in the future via DELETE /people/{personId}/contracts/{contractId}, before archiving. Setting holidaysGroupId moves the person to that holidays group, and null removes them from their group; either way the person\'s holiday time offs from today onwards are replaced to match, single-day leave on a new holiday date is removed, work scheduled on a date that stops being a holiday becomes normal work (or is removed when other work in the same project, role and workstream already covers it, and also in the same phase when phase rescheduling is on for the account), and past time offs are kept.
 
 ### Example
 
@@ -10584,6 +11728,70 @@ const { status, data } = await apiInstance.updatePersonCheckboxCustomField(
 ### Return type
 
 **UpdatePersonCheckboxCustomFieldRequest**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**200** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **updatePersonContract**
+> Contract updatePersonContract(updatePersonContractRequest)
+
+Update one of a person\'s contracts. Adding an end date to an ongoing contract here lets the person be archived (see PATCH /people/{personId}).
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    UpdatePersonContractRequest
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let personId: number; // (default to undefined)
+let contractId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let updatePersonContractRequest: UpdatePersonContractRequest; //
+
+const { status, data } = await apiInstance.updatePersonContract(
+    personId,
+    contractId,
+    acceptVersion,
+    updatePersonContractRequest
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **updatePersonContractRequest** | **UpdatePersonContractRequest**|  | |
+| **personId** | [**number**] |  | defaults to undefined|
+| **contractId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+**Contract**
 
 ### Authorization
 
@@ -11342,6 +12550,70 @@ const { status, data } = await apiInstance.updateProjectPhase(
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **updateProjectPhaseBudgetRole**
+> PhaseBudgetRole updateProjectPhaseBudgetRole(updateProjectPhaseBudgetRoleRequest)
+
+Change the minutes, or the amount, budgeted for a role on a phase. To remove the budget, delete the phase budget role. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    UpdateProjectPhaseBudgetRoleRequest
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let projectId: number; // (default to undefined)
+let phaseBudgetRoleId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let updateProjectPhaseBudgetRoleRequest: UpdateProjectPhaseBudgetRoleRequest; //
+
+const { status, data } = await apiInstance.updateProjectPhaseBudgetRole(
+    projectId,
+    phaseBudgetRoleId,
+    acceptVersion,
+    updateProjectPhaseBudgetRoleRequest
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **updateProjectPhaseBudgetRoleRequest** | **UpdateProjectPhaseBudgetRoleRequest**|  | |
+| **projectId** | [**number**] |  | defaults to undefined|
+| **phaseBudgetRoleId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+**PhaseBudgetRole**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**200** | The budget for a role on a project phase, or on the project\&#39;s \&#39;No Phase\&#39; budget. Rows can exist whatever the project\&#39;s budget method, as in the app, but only count toward the project\&#39;s budget when its budget method is \&#39;PHASE_AND_ROLE\&#39;. For \&#39;ROLE\&#39; and \&#39;PHASE\&#39; projects estimatedBudget is what the row would be worth, and the phase &#x60;budget&#x60; ignores it; switching the project to \&#39;PHASE_AND_ROLE\&#39; brings the rows back into its budget. |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **updateProjectRoleRate**
 > ProjectRate updateProjectRoleRate(updateProjectRoleRateRequest)
 
@@ -12063,6 +13335,67 @@ const { status, data } = await apiInstance.updateTextCustomField(
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **updateUser**
+> User updateUser(updateUserRequest)
+
+Currently supports updating people team access for restricted people managers.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    UpdateUserRequest
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let userId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let updateUserRequest: UpdateUserRequest; //
+
+const { status, data } = await apiInstance.updateUser(
+    userId,
+    acceptVersion,
+    updateUserRequest
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **updateUserRequest** | **UpdateUserRequest**|  | |
+| **userId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+**User**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**200** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **updateWorkstream**
 > Workstream updateWorkstream(updateWorkstreamRequest)
 
@@ -12119,6 +13452,68 @@ const { status, data } = await apiInstance.updateWorkstream(
 |**200** | Default Response |  -  |
 |**401** | Default Response |  -  |
 |**404** | Default Response |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **upsertProjectPhaseBudgetRolesBulk**
+> Array<PhaseBudgetRole> upsertProjectPhaseBudgetRolesBulk(upsertProjectPhaseBudgetRolesBulkRequest)
+
+Budget minutes, or amounts, for several roles on phases of a project in one call: a phase and role with no budget yet gets one, and an existing one is updated. All or nothing: if any value is invalid, nothing is saved and a 400 lists every invalid value by its index in `values`, as the other bulk endpoints do. A body that doesn\'t match the schema (a missing field, a wrong type or a null) is refused before the values are checked, with those problems only. A phase and role may appear once per call. Returns the phase budget roles in the order of `values`. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
+
+### Example
+
+```typescript
+import {
+    DefaultApi,
+    Configuration,
+    UpsertProjectPhaseBudgetRolesBulkRequest
+} from 'runn-typescript-sdk';
+
+const configuration = new Configuration();
+const apiInstance = new DefaultApi(configuration);
+
+let projectId: number; // (default to undefined)
+let acceptVersion: '1.0.0'; // (default to '1.0.0')
+let upsertProjectPhaseBudgetRolesBulkRequest: UpsertProjectPhaseBudgetRolesBulkRequest; //
+
+const { status, data } = await apiInstance.upsertProjectPhaseBudgetRolesBulk(
+    projectId,
+    acceptVersion,
+    upsertProjectPhaseBudgetRolesBulkRequest
+);
+```
+
+### Parameters
+
+|Name | Type | Description  | Notes|
+|------------- | ------------- | ------------- | -------------|
+| **upsertProjectPhaseBudgetRolesBulkRequest** | **UpsertProjectPhaseBudgetRolesBulkRequest**|  | |
+| **projectId** | [**number**] |  | defaults to undefined|
+| **acceptVersion** | [**&#39;1.0.0&#39;**]**Array<&#39;1.0.0&#39;>** |  | defaults to '1.0.0'|
+
+
+### Return type
+
+**Array<PhaseBudgetRole>**
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+|**200** | Default Response |  -  |
+|**400** | Default Response |  -  |
+|**401** | Default Response |  -  |
+|**404** | Default Response |  -  |
+|**409** | Default Response |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 

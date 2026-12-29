@@ -1,5 +1,6 @@
-# RateCardRatesInnerRole
+# GetCurrentUser200ResponseAccount
 
+The account the token acts on. Check this before writing when the user has both a live and a test account.
 
 ## Properties
 
@@ -7,15 +8,17 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **id** | **number** |  | [default to undefined]
 **name** | **string** |  | [default to undefined]
+**type** | **string** | &#x60;live&#x60; holds real data, &#x60;test&#x60; is a sandbox for trying things out. | [default to undefined]
 
 ## Example
 
 ```typescript
-import { RateCardRatesInnerRole } from 'runn-typescript-sdk';
+import { GetCurrentUser200ResponseAccount } from 'runn-typescript-sdk';
 
-const instance: RateCardRatesInnerRole = {
+const instance: GetCurrentUser200ResponseAccount = {
     id,
     name,
+    type,
 };
 ```
 

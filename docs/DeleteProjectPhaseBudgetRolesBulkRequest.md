@@ -1,17 +1,19 @@
-# PersonCompetencyAllOfLevel
+# DeleteProjectPhaseBudgetRolesBulkRequest
 
 
 ## Properties
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**phaseBudgetRoleIds** | **Set&lt;number&gt;** |  | [default to undefined]
 
 ## Example
 
 ```typescript
-import { PersonCompetencyAllOfLevel } from 'runn-typescript-sdk';
+import { DeleteProjectPhaseBudgetRolesBulkRequest } from 'runn-typescript-sdk';
 
-const instance: PersonCompetencyAllOfLevel = {
+const instance: DeleteProjectPhaseBudgetRolesBulkRequest = {
+    phaseBudgetRoleIds,
 };
 ```
 

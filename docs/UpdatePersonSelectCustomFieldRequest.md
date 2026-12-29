@@ -6,7 +6,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **id** | **number** |  | [default to undefined]
-**values** | [**Array&lt;UpdatePersonSelectCustomFieldRequestValuesInner&gt;**](UpdatePersonSelectCustomFieldRequestValuesInner.md) |  | [default to undefined]
+**values** | [**Array&lt;CreateInvitationRequestAllOfPeopleTeamsInner&gt;**](CreateInvitationRequestAllOfPeopleTeamsInner.md) |  | [default to undefined]
 
 ## Example
 

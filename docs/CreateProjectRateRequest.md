@@ -1,19 +1,21 @@
-# UpdatePersonRequestTagsInner
+# CreateProjectRateRequest
 
 
 ## Properties
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **number** |  | [default to undefined]
+**roleId** | **number** |  | [default to undefined]
+**rate** | **number** |  | [default to undefined]
 
 ## Example
 
 ```typescript
-import { UpdatePersonRequestTagsInner } from 'runn-typescript-sdk';
+import { CreateProjectRateRequest } from 'runn-typescript-sdk';
 
-const instance: UpdatePersonRequestTagsInner = {
-    id,
+const instance: CreateProjectRateRequest = {
+    roleId,
+    rate,
 };
 ```
 
