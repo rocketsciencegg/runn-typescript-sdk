@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.1.0
+
+### Added
+
+- **ES module build.** `dist/esm` holds the same code as ES modules, for Node and for bundlers. `import` loads it through `exports`, and `module` points to it. With `"sideEffects": false`, a bundler keeps only what you use, for example the request builders without the client class.
+- `require()` still loads the CommonJS build in `dist/`, and `main` is unchanged. Deep imports such as `dist/api` and `dist/api.js` keep working.
+
+### Fixed
+
+- `dist/src` is gone. It was a stale copy of the SDK, committed by mistake in v1.2.0 and never rebuilt. Nothing in the package used it. The build now empties `dist/` first, and CI fails on files the build does not produce.
+
+### Good to know
+
+- **TypeScript may report errors it missed before.** With `"module": "esnext"` and `"moduleResolution": "bundler"`, the CommonJS typings did not resolve axios, and with `skipLibCheck` every response silently became `any`. The ES module typings fix that, so responses now have their real types.
+- In Node, `import` now loads the ES modules, which have no default export. Use named imports (`import { Configuration } from 'runn-typescript-sdk'`), as the README shows. `import sdk from 'runn-typescript-sdk'` worked in Node by accident of CommonJS and does not any more; write `import * as sdk`.
+- A program that both imports and requires the package loads two copies, so `instanceof` does not match across them.
+- The generated files now import each other with a `.js` extension (generator option `importFileExtension`).
+
 ## 2.0.0
 
 Refreshed from Runn's own OpenAPI download (https://developer.runn.io/openapi). 215 operations (was 196).

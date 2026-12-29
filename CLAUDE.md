@@ -10,7 +10,7 @@ Auto-generated TypeScript SDK for the [Runn API](https://api.runn.io) (resource 
 
 ```bash
 pnpm install           # Install dependencies from pnpm-lock.yaml
-pnpm run build         # Compile TypeScript to dist/
+pnpm run build         # Empty dist/, then compile: dist/ (CommonJS) and dist/esm (ES modules)
 just refresh           # Download Runn's spec into runn.json, regenerate + compile
 just build             # Full regeneration: generate SDK from runn.json OpenAPI spec + compile
 just compile           # Compile TypeScript only (no regeneration)
@@ -36,6 +36,8 @@ All TypeScript source files in the root directory are **auto-generated** from th
 
 **Key files that are NOT auto-generated:**
 - `justfile` — build/generation orchestration
+- `tsconfig.json` and `tsconfig.esm.json` — the CommonJS and ES module builds. Both outputs are committed; `scripts/esm-package.json` is copied to `dist/esm/package.json`, so Node reads that folder as ES modules
+- `scripts/check-package.mjs` — checks that `require()`, `import` and the older deep paths all load (runs in CI)
 - `runn.json` — OpenAPI spec the SDK is generated from: Runn's download (https://developer.runn.io/openapi) with our method names. Do not hand-edit it; `just fetch-spec` overwrites it
 - `scripts/merge_spec.py` — keeps the `operationId` (so the method name) of every operation already in `runn.json`, because Runn renames them. Prints what was added and removed
 - `pnpm-lock.yaml` — dependency lockfile
