@@ -8,6 +8,7 @@ package.json
 pnpm-lock.yaml
 pnpm-workspace.yaml
 tsconfig.json
+tsconfig.esm.json
 .node-version
 .gitignore
 .npmignore

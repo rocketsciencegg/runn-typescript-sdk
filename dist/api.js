@@ -27,9 +27,9 @@ exports.UpsertProjectPhaseBudgetRolesBulkAcceptVersionEnum = exports.UpdateWorks
 const axios_1 = __importDefault(require("axios"));
 // Some imports not used depending on template conditions
 // @ts-ignore
-const common_1 = require("./common");
+const common_js_1 = require("./common.js");
 // @ts-ignore
-const base_1 = require("./base");
+const base_js_1 = require("./base.js");
 exports.ActorTypeEnum = {
     RunnSupport: 'runn_support',
     User: 'user',
@@ -588,15 +588,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         addPeopleToSkill: async (skillId, acceptVersion, addPeopleToSkillRequest, options = {}) => {
             // verify required parameter 'skillId' is not null or undefined
-            (0, common_1.assertParamExists)('addPeopleToSkill', 'skillId', skillId);
+            (0, common_js_1.assertParamExists)('addPeopleToSkill', 'skillId', skillId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('addPeopleToSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('addPeopleToSkill', 'acceptVersion', acceptVersion);
             // verify required parameter 'addPeopleToSkillRequest' is not null or undefined
-            (0, common_1.assertParamExists)('addPeopleToSkill', 'addPeopleToSkillRequest', addPeopleToSkillRequest);
+            (0, common_js_1.assertParamExists)('addPeopleToSkill', 'addPeopleToSkillRequest', addPeopleToSkillRequest);
             const localVarPath = `/skills/{skillId}/people/`
                 .replace('{skillId}', encodeURIComponent(String(skillId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -606,18 +606,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(addPeopleToSkillRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(addPeopleToSkillRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -632,15 +632,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         addPersonSkill: async (personId, acceptVersion, addPersonSkillRequest, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('addPersonSkill', 'personId', personId);
+            (0, common_js_1.assertParamExists)('addPersonSkill', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('addPersonSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('addPersonSkill', 'acceptVersion', acceptVersion);
             // verify required parameter 'addPersonSkillRequest' is not null or undefined
-            (0, common_1.assertParamExists)('addPersonSkill', 'addPersonSkillRequest', addPersonSkillRequest);
+            (0, common_js_1.assertParamExists)('addPersonSkill', 'addPersonSkillRequest', addPersonSkillRequest);
             const localVarPath = `/people/{personId}/skills/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -650,18 +650,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(addPersonSkillRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(addPersonSkillRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -676,15 +676,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         addPersonToProject: async (personId, acceptVersion, addPersonToProjectRequest, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('addPersonToProject', 'personId', personId);
+            (0, common_js_1.assertParamExists)('addPersonToProject', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('addPersonToProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('addPersonToProject', 'acceptVersion', acceptVersion);
             // verify required parameter 'addPersonToProjectRequest' is not null or undefined
-            (0, common_1.assertParamExists)('addPersonToProject', 'addPersonToProjectRequest', addPersonToProjectRequest);
+            (0, common_js_1.assertParamExists)('addPersonToProject', 'addPersonToProjectRequest', addPersonToProjectRequest);
             const localVarPath = `/people/{personId}/projects/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -694,18 +694,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(addPersonToProjectRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(addPersonToProjectRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -721,15 +721,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         addPersonToTeam: async (personId, acceptVersion, addPersonToTeamRequest, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('addPersonToTeam', 'personId', personId);
+            (0, common_js_1.assertParamExists)('addPersonToTeam', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('addPersonToTeam', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('addPersonToTeam', 'acceptVersion', acceptVersion);
             // verify required parameter 'addPersonToTeamRequest' is not null or undefined
-            (0, common_1.assertParamExists)('addPersonToTeam', 'addPersonToTeamRequest', addPersonToTeamRequest);
+            (0, common_js_1.assertParamExists)('addPersonToTeam', 'addPersonToTeamRequest', addPersonToTeamRequest);
             const localVarPath = `/people/{personId}/teams/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -739,18 +739,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(addPersonToTeamRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(addPersonToTeamRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -765,15 +765,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         addPlaceholderSkill: async (placeholderId, acceptVersion, addPlaceholderSkillRequest, options = {}) => {
             // verify required parameter 'placeholderId' is not null or undefined
-            (0, common_1.assertParamExists)('addPlaceholderSkill', 'placeholderId', placeholderId);
+            (0, common_js_1.assertParamExists)('addPlaceholderSkill', 'placeholderId', placeholderId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('addPlaceholderSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('addPlaceholderSkill', 'acceptVersion', acceptVersion);
             // verify required parameter 'addPlaceholderSkillRequest' is not null or undefined
-            (0, common_1.assertParamExists)('addPlaceholderSkill', 'addPlaceholderSkillRequest', addPlaceholderSkillRequest);
+            (0, common_js_1.assertParamExists)('addPlaceholderSkill', 'addPlaceholderSkillRequest', addPlaceholderSkillRequest);
             const localVarPath = `/placeholders/{placeholderId}/skills/`
                 .replace('{placeholderId}', encodeURIComponent(String(placeholderId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -783,18 +783,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(addPlaceholderSkillRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(addPlaceholderSkillRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -809,15 +809,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         addPlaceholderToTeam: async (placeholderId, acceptVersion, addPersonToTeamRequest, options = {}) => {
             // verify required parameter 'placeholderId' is not null or undefined
-            (0, common_1.assertParamExists)('addPlaceholderToTeam', 'placeholderId', placeholderId);
+            (0, common_js_1.assertParamExists)('addPlaceholderToTeam', 'placeholderId', placeholderId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('addPlaceholderToTeam', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('addPlaceholderToTeam', 'acceptVersion', acceptVersion);
             // verify required parameter 'addPersonToTeamRequest' is not null or undefined
-            (0, common_1.assertParamExists)('addPlaceholderToTeam', 'addPersonToTeamRequest', addPersonToTeamRequest);
+            (0, common_js_1.assertParamExists)('addPlaceholderToTeam', 'addPersonToTeamRequest', addPersonToTeamRequest);
             const localVarPath = `/placeholders/{placeholderId}/teams/`
                 .replace('{placeholderId}', encodeURIComponent(String(placeholderId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -827,18 +827,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(addPersonToTeamRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(addPersonToTeamRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -853,16 +853,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         addProjectTagToProject: async (projectTagId, projectId, acceptVersion, options = {}) => {
             // verify required parameter 'projectTagId' is not null or undefined
-            (0, common_1.assertParamExists)('addProjectTagToProject', 'projectTagId', projectTagId);
+            (0, common_js_1.assertParamExists)('addProjectTagToProject', 'projectTagId', projectTagId);
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('addProjectTagToProject', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('addProjectTagToProject', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('addProjectTagToProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('addProjectTagToProject', 'acceptVersion', acceptVersion);
             const localVarPath = `/project-tags/{projectTagId}/project/{projectId}`
                 .replace('{projectTagId}', encodeURIComponent(String(projectTagId)))
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -872,16 +872,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -896,16 +896,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         addWorkstreamToProject: async (projectId, workstreamId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('addWorkstreamToProject', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('addWorkstreamToProject', 'projectId', projectId);
             // verify required parameter 'workstreamId' is not null or undefined
-            (0, common_1.assertParamExists)('addWorkstreamToProject', 'workstreamId', workstreamId);
+            (0, common_js_1.assertParamExists)('addWorkstreamToProject', 'workstreamId', workstreamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('addWorkstreamToProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('addWorkstreamToProject', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/project-workstreams/{workstreamId}/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{workstreamId}', encodeURIComponent(String(workstreamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -915,16 +915,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -939,16 +939,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         allocateViewToUser: async (userId, viewId, acceptVersion, options = {}) => {
             // verify required parameter 'userId' is not null or undefined
-            (0, common_1.assertParamExists)('allocateViewToUser', 'userId', userId);
+            (0, common_js_1.assertParamExists)('allocateViewToUser', 'userId', userId);
             // verify required parameter 'viewId' is not null or undefined
-            (0, common_1.assertParamExists)('allocateViewToUser', 'viewId', viewId);
+            (0, common_js_1.assertParamExists)('allocateViewToUser', 'viewId', viewId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('allocateViewToUser', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('allocateViewToUser', 'acceptVersion', acceptVersion);
             const localVarPath = `/users/{userId}/views/{viewId}`
                 .replace('{userId}', encodeURIComponent(String(userId)))
                 .replace('{viewId}', encodeURIComponent(String(viewId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -958,16 +958,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -982,16 +982,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         convertLegacyId: async (model, legacyId, acceptVersion, options = {}) => {
             // verify required parameter 'model' is not null or undefined
-            (0, common_1.assertParamExists)('convertLegacyId', 'model', model);
+            (0, common_js_1.assertParamExists)('convertLegacyId', 'model', model);
             // verify required parameter 'legacyId' is not null or undefined
-            (0, common_1.assertParamExists)('convertLegacyId', 'legacyId', legacyId);
+            (0, common_js_1.assertParamExists)('convertLegacyId', 'legacyId', legacyId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('convertLegacyId', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('convertLegacyId', 'acceptVersion', acceptVersion);
             const localVarPath = `/legacy-id/{model}/{legacyId}`
                 .replace('{model}', encodeURIComponent(String(model)))
                 .replace('{legacyId}', encodeURIComponent(String(legacyId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1001,16 +1001,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1024,12 +1024,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createActual: async (acceptVersion, actualInput, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createActual', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createActual', 'acceptVersion', acceptVersion);
             // verify required parameter 'actualInput' is not null or undefined
-            (0, common_1.assertParamExists)('createActual', 'actualInput', actualInput);
+            (0, common_js_1.assertParamExists)('createActual', 'actualInput', actualInput);
             const localVarPath = `/actuals/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1039,18 +1039,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(actualInput, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(actualInput, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1064,12 +1064,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createActualsBulk: async (acceptVersion, createActualsBulkRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createActualsBulk', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createActualsBulk', 'acceptVersion', acceptVersion);
             // verify required parameter 'createActualsBulkRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createActualsBulk', 'createActualsBulkRequest', createActualsBulkRequest);
+            (0, common_js_1.assertParamExists)('createActualsBulk', 'createActualsBulkRequest', createActualsBulkRequest);
             const localVarPath = `/actuals/bulk/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1079,18 +1079,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createActualsBulkRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createActualsBulkRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1104,12 +1104,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createAssignment: async (acceptVersion, createAssignmentRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createAssignment', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createAssignment', 'acceptVersion', acceptVersion);
             // verify required parameter 'createAssignmentRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createAssignment', 'createAssignmentRequest', createAssignmentRequest);
+            (0, common_js_1.assertParamExists)('createAssignment', 'createAssignmentRequest', createAssignmentRequest);
             const localVarPath = `/assignments/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1119,18 +1119,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createAssignmentRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createAssignmentRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1144,12 +1144,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createCheckboxCustomField: async (acceptVersion, createCheckboxCustomFieldRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createCheckboxCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createCheckboxCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'createCheckboxCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createCheckboxCustomField', 'createCheckboxCustomFieldRequest', createCheckboxCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('createCheckboxCustomField', 'createCheckboxCustomFieldRequest', createCheckboxCustomFieldRequest);
             const localVarPath = `/custom-fields/checkbox/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1159,18 +1159,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1184,12 +1184,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createClient: async (acceptVersion, clientInput, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createClient', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createClient', 'acceptVersion', acceptVersion);
             // verify required parameter 'clientInput' is not null or undefined
-            (0, common_1.assertParamExists)('createClient', 'clientInput', clientInput);
+            (0, common_js_1.assertParamExists)('createClient', 'clientInput', clientInput);
             const localVarPath = `/clients/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1199,18 +1199,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(clientInput, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(clientInput, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1224,12 +1224,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createClientsBulk: async (acceptVersion, createClientsBulkRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createClientsBulk', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createClientsBulk', 'acceptVersion', acceptVersion);
             // verify required parameter 'createClientsBulkRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createClientsBulk', 'createClientsBulkRequest', createClientsBulkRequest);
+            (0, common_js_1.assertParamExists)('createClientsBulk', 'createClientsBulkRequest', createClientsBulkRequest);
             const localVarPath = `/clients/bulk/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1239,18 +1239,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createClientsBulkRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createClientsBulkRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1264,12 +1264,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createContract: async (acceptVersion, createContractRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createContract', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createContract', 'acceptVersion', acceptVersion);
             // verify required parameter 'createContractRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createContract', 'createContractRequest', createContractRequest);
+            (0, common_js_1.assertParamExists)('createContract', 'createContractRequest', createContractRequest);
             const localVarPath = `/contracts/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1279,18 +1279,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createContractRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createContractRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1304,12 +1304,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createDateCustomField: async (acceptVersion, createDateCustomFieldRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createDateCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createDateCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'createDateCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createDateCustomField', 'createDateCustomFieldRequest', createDateCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('createDateCustomField', 'createDateCustomFieldRequest', createDateCustomFieldRequest);
             const localVarPath = `/custom-fields/date/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1319,18 +1319,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createDateCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createDateCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1344,12 +1344,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createInvitation: async (acceptVersion, createInvitationRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createInvitation', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createInvitation', 'acceptVersion', acceptVersion);
             // verify required parameter 'createInvitationRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createInvitation', 'createInvitationRequest', createInvitationRequest);
+            (0, common_js_1.assertParamExists)('createInvitation', 'createInvitationRequest', createInvitationRequest);
             const localVarPath = `/invitations/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1359,18 +1359,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createInvitationRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createInvitationRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1384,12 +1384,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createLeaveTimeOff: async (acceptVersion, timeOffLeaveInput, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createLeaveTimeOff', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createLeaveTimeOff', 'acceptVersion', acceptVersion);
             // verify required parameter 'timeOffLeaveInput' is not null or undefined
-            (0, common_1.assertParamExists)('createLeaveTimeOff', 'timeOffLeaveInput', timeOffLeaveInput);
+            (0, common_js_1.assertParamExists)('createLeaveTimeOff', 'timeOffLeaveInput', timeOffLeaveInput);
             const localVarPath = `/time-offs/leave/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1399,18 +1399,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(timeOffLeaveInput, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(timeOffLeaveInput, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1424,12 +1424,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createLeaveTimeOffsBulk: async (acceptVersion, createLeaveTimeOffsBulkRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createLeaveTimeOffsBulk', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createLeaveTimeOffsBulk', 'acceptVersion', acceptVersion);
             // verify required parameter 'createLeaveTimeOffsBulkRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createLeaveTimeOffsBulk', 'createLeaveTimeOffsBulkRequest', createLeaveTimeOffsBulkRequest);
+            (0, common_js_1.assertParamExists)('createLeaveTimeOffsBulk', 'createLeaveTimeOffsBulkRequest', createLeaveTimeOffsBulkRequest);
             const localVarPath = `/time-offs/leave/bulk/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1439,18 +1439,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createLeaveTimeOffsBulkRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createLeaveTimeOffsBulkRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1465,15 +1465,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createNoteForProject: async (projectId, acceptVersion, createNoteForProjectRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('createNoteForProject', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('createNoteForProject', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createNoteForProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createNoteForProject', 'acceptVersion', acceptVersion);
             // verify required parameter 'createNoteForProjectRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createNoteForProject', 'createNoteForProjectRequest', createNoteForProjectRequest);
+            (0, common_js_1.assertParamExists)('createNoteForProject', 'createNoteForProjectRequest', createNoteForProjectRequest);
             const localVarPath = `/projects/{projectId}/notes/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1483,18 +1483,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createNoteForProjectRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createNoteForProjectRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1508,12 +1508,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createPeopleSkills: async (acceptVersion, createPeopleSkillsRequestInner, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createPeopleSkills', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createPeopleSkills', 'acceptVersion', acceptVersion);
             // verify required parameter 'createPeopleSkillsRequestInner' is not null or undefined
-            (0, common_1.assertParamExists)('createPeopleSkills', 'createPeopleSkillsRequestInner', createPeopleSkillsRequestInner);
+            (0, common_js_1.assertParamExists)('createPeopleSkills', 'createPeopleSkillsRequestInner', createPeopleSkillsRequestInner);
             const localVarPath = `/people/skills/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1523,18 +1523,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createPeopleSkillsRequestInner, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createPeopleSkillsRequestInner, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1548,12 +1548,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createPeopleTag: async (acceptVersion, updateSelectCustomFieldOptionRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createPeopleTag', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createPeopleTag', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateSelectCustomFieldOptionRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createPeopleTag', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
+            (0, common_js_1.assertParamExists)('createPeopleTag', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
             const localVarPath = `/people-tags/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1563,18 +1563,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1588,12 +1588,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createPerson: async (acceptVersion, createPersonRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createPerson', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createPerson', 'acceptVersion', acceptVersion);
             // verify required parameter 'createPersonRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createPerson', 'createPersonRequest', createPersonRequest);
+            (0, common_js_1.assertParamExists)('createPerson', 'createPersonRequest', createPersonRequest);
             const localVarPath = `/people/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1603,18 +1603,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createPersonRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createPersonRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1629,15 +1629,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createPersonContract: async (personId, acceptVersion, contractInput, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('createPersonContract', 'personId', personId);
+            (0, common_js_1.assertParamExists)('createPersonContract', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createPersonContract', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createPersonContract', 'acceptVersion', acceptVersion);
             // verify required parameter 'contractInput' is not null or undefined
-            (0, common_1.assertParamExists)('createPersonContract', 'contractInput', contractInput);
+            (0, common_js_1.assertParamExists)('createPersonContract', 'contractInput', contractInput);
             const localVarPath = `/people/{personId}/contracts/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1647,18 +1647,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(contractInput, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(contractInput, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1672,12 +1672,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createPlaceholder: async (acceptVersion, createPlaceholderRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createPlaceholder', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createPlaceholder', 'acceptVersion', acceptVersion);
             // verify required parameter 'createPlaceholderRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createPlaceholder', 'createPlaceholderRequest', createPlaceholderRequest);
+            (0, common_js_1.assertParamExists)('createPlaceholder', 'createPlaceholderRequest', createPlaceholderRequest);
             const localVarPath = `/placeholders/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1687,18 +1687,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createPlaceholderRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createPlaceholderRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1712,12 +1712,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createProject: async (acceptVersion, createProjectRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createProject', 'acceptVersion', acceptVersion);
             // verify required parameter 'createProjectRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createProject', 'createProjectRequest', createProjectRequest);
+            (0, common_js_1.assertParamExists)('createProject', 'createProjectRequest', createProjectRequest);
             const localVarPath = `/projects/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1727,18 +1727,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createProjectRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createProjectRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1753,15 +1753,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createProjectBudgetRole: async (projectId, acceptVersion, createProjectBudgetRoleRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectBudgetRole', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('createProjectBudgetRole', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectBudgetRole', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createProjectBudgetRole', 'acceptVersion', acceptVersion);
             // verify required parameter 'createProjectBudgetRoleRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectBudgetRole', 'createProjectBudgetRoleRequest', createProjectBudgetRoleRequest);
+            (0, common_js_1.assertParamExists)('createProjectBudgetRole', 'createProjectBudgetRoleRequest', createProjectBudgetRoleRequest);
             const localVarPath = `/projects/{projectId}/budget-roles/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1771,18 +1771,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createProjectBudgetRoleRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createProjectBudgetRoleRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1797,15 +1797,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createProjectMilestone: async (projectId, acceptVersion, createProjectMilestoneRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectMilestone', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('createProjectMilestone', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectMilestone', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createProjectMilestone', 'acceptVersion', acceptVersion);
             // verify required parameter 'createProjectMilestoneRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectMilestone', 'createProjectMilestoneRequest', createProjectMilestoneRequest);
+            (0, common_js_1.assertParamExists)('createProjectMilestone', 'createProjectMilestoneRequest', createProjectMilestoneRequest);
             const localVarPath = `/projects/{projectId}/milestones/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1815,18 +1815,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createProjectMilestoneRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createProjectMilestoneRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1841,15 +1841,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createProjectOtherExpense: async (projectId, acceptVersion, projectOtherExpense, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectOtherExpense', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('createProjectOtherExpense', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectOtherExpense', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createProjectOtherExpense', 'acceptVersion', acceptVersion);
             // verify required parameter 'projectOtherExpense' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectOtherExpense', 'projectOtherExpense', projectOtherExpense);
+            (0, common_js_1.assertParamExists)('createProjectOtherExpense', 'projectOtherExpense', projectOtherExpense);
             const localVarPath = `/projects/{projectId}/other-expenses/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1859,18 +1859,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(projectOtherExpense, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(projectOtherExpense, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1885,15 +1885,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createProjectPersonRequest: async (projectId, acceptVersion, createProjectPersonRequestRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectPersonRequest', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('createProjectPersonRequest', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectPersonRequest', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createProjectPersonRequest', 'acceptVersion', acceptVersion);
             // verify required parameter 'createProjectPersonRequestRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectPersonRequest', 'createProjectPersonRequestRequest', createProjectPersonRequestRequest);
+            (0, common_js_1.assertParamExists)('createProjectPersonRequest', 'createProjectPersonRequestRequest', createProjectPersonRequestRequest);
             const localVarPath = `/projects/{projectId}/person-requests/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1903,18 +1903,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createProjectPersonRequestRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createProjectPersonRequestRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1929,15 +1929,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createProjectPhase: async (projectId, acceptVersion, createProjectPhaseRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectPhase', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('createProjectPhase', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectPhase', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createProjectPhase', 'acceptVersion', acceptVersion);
             // verify required parameter 'createProjectPhaseRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectPhase', 'createProjectPhaseRequest', createProjectPhaseRequest);
+            (0, common_js_1.assertParamExists)('createProjectPhase', 'createProjectPhaseRequest', createProjectPhaseRequest);
             const localVarPath = `/projects/{projectId}/phases/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1947,18 +1947,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createProjectPhaseRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createProjectPhaseRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -1973,15 +1973,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createProjectPhaseBudgetRole: async (projectId, acceptVersion, createProjectPhaseBudgetRoleRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectPhaseBudgetRole', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('createProjectPhaseBudgetRole', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
             // verify required parameter 'createProjectPhaseBudgetRoleRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectPhaseBudgetRole', 'createProjectPhaseBudgetRoleRequest', createProjectPhaseBudgetRoleRequest);
+            (0, common_js_1.assertParamExists)('createProjectPhaseBudgetRole', 'createProjectPhaseBudgetRoleRequest', createProjectPhaseBudgetRoleRequest);
             const localVarPath = `/projects/{projectId}/phase-budget-roles/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -1991,18 +1991,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createProjectPhaseBudgetRoleRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createProjectPhaseBudgetRoleRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2017,15 +2017,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createProjectRate: async (projectId, acceptVersion, createProjectRateRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectRate', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('createProjectRate', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectRate', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createProjectRate', 'acceptVersion', acceptVersion);
             // verify required parameter 'createProjectRateRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectRate', 'createProjectRateRequest', createProjectRateRequest);
+            (0, common_js_1.assertParamExists)('createProjectRate', 'createProjectRateRequest', createProjectRateRequest);
             const localVarPath = `/projects/{projectId}/project-rates/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2035,18 +2035,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createProjectRateRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createProjectRateRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2060,12 +2060,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createProjectTag: async (acceptVersion, updateSelectCustomFieldOptionRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectTag', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createProjectTag', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateSelectCustomFieldOptionRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createProjectTag', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
+            (0, common_js_1.assertParamExists)('createProjectTag', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
             const localVarPath = `/project-tags/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2075,18 +2075,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2100,12 +2100,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createRateCard: async (acceptVersion, createRateCardRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createRateCard', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createRateCard', 'acceptVersion', acceptVersion);
             // verify required parameter 'createRateCardRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createRateCard', 'createRateCardRequest', createRateCardRequest);
+            (0, common_js_1.assertParamExists)('createRateCard', 'createRateCardRequest', createRateCardRequest);
             const localVarPath = `/rate-cards/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2115,18 +2115,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createRateCardRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createRateCardRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2140,12 +2140,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createRole: async (acceptVersion, createRoleRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createRole', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createRole', 'acceptVersion', acceptVersion);
             // verify required parameter 'createRoleRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createRole', 'createRoleRequest', createRoleRequest);
+            (0, common_js_1.assertParamExists)('createRole', 'createRoleRequest', createRoleRequest);
             const localVarPath = `/roles/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2155,18 +2155,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createRoleRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createRoleRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2180,12 +2180,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createSelectCustomField: async (acceptVersion, createSelectCustomFieldRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createSelectCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createSelectCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'createSelectCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createSelectCustomField', 'createSelectCustomFieldRequest', createSelectCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('createSelectCustomField', 'createSelectCustomFieldRequest', createSelectCustomFieldRequest);
             const localVarPath = `/custom-fields/select/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2195,18 +2195,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createSelectCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createSelectCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2221,15 +2221,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createSelectCustomFieldOption: async (selectFieldId, acceptVersion, updateSelectCustomFieldOptionRequest, options = {}) => {
             // verify required parameter 'selectFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('createSelectCustomFieldOption', 'selectFieldId', selectFieldId);
+            (0, common_js_1.assertParamExists)('createSelectCustomFieldOption', 'selectFieldId', selectFieldId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createSelectCustomFieldOption', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createSelectCustomFieldOption', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateSelectCustomFieldOptionRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createSelectCustomFieldOption', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
+            (0, common_js_1.assertParamExists)('createSelectCustomFieldOption', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
             const localVarPath = `/custom-fields/select/{selectFieldId}/options`
                 .replace('{selectFieldId}', encodeURIComponent(String(selectFieldId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2239,18 +2239,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2264,12 +2264,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createSkill: async (acceptVersion, updateSelectCustomFieldOptionRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createSkill', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateSelectCustomFieldOptionRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createSkill', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
+            (0, common_js_1.assertParamExists)('createSkill', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
             const localVarPath = `/skills/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2279,18 +2279,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2304,12 +2304,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createTeam: async (acceptVersion, updateSelectCustomFieldOptionRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createTeam', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createTeam', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateSelectCustomFieldOptionRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createTeam', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
+            (0, common_js_1.assertParamExists)('createTeam', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
             const localVarPath = `/teams/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2319,18 +2319,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2344,12 +2344,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createTextCustomField: async (acceptVersion, createCheckboxCustomFieldRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createTextCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createTextCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'createCheckboxCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createTextCustomField', 'createCheckboxCustomFieldRequest', createCheckboxCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('createTextCustomField', 'createCheckboxCustomFieldRequest', createCheckboxCustomFieldRequest);
             const localVarPath = `/custom-fields/text/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2359,18 +2359,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(createCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(createCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2384,12 +2384,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         createWorkstream: async (acceptVersion, updateSelectCustomFieldOptionRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('createWorkstream', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('createWorkstream', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateSelectCustomFieldOptionRequest' is not null or undefined
-            (0, common_1.assertParamExists)('createWorkstream', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
+            (0, common_js_1.assertParamExists)('createWorkstream', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
             const localVarPath = `/workstreams/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2399,18 +2399,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2424,13 +2424,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteActual: async (actualId, acceptVersion, options = {}) => {
             // verify required parameter 'actualId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteActual', 'actualId', actualId);
+            (0, common_js_1.assertParamExists)('deleteActual', 'actualId', actualId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteActual', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteActual', 'acceptVersion', acceptVersion);
             const localVarPath = `/actuals/{actualId}/`
                 .replace('{actualId}', encodeURIComponent(String(actualId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2440,16 +2440,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2463,13 +2463,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteAssignment: async (assignmentId, acceptVersion, options = {}) => {
             // verify required parameter 'assignmentId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteAssignment', 'assignmentId', assignmentId);
+            (0, common_js_1.assertParamExists)('deleteAssignment', 'assignmentId', assignmentId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteAssignment', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteAssignment', 'acceptVersion', acceptVersion);
             const localVarPath = `/assignments/{assignmentId}/`
                 .replace('{assignmentId}', encodeURIComponent(String(assignmentId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2479,16 +2479,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2502,13 +2502,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteCheckboxCustomField: async (checkboxFieldId, acceptVersion, options = {}) => {
             // verify required parameter 'checkboxFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteCheckboxCustomField', 'checkboxFieldId', checkboxFieldId);
+            (0, common_js_1.assertParamExists)('deleteCheckboxCustomField', 'checkboxFieldId', checkboxFieldId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteCheckboxCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteCheckboxCustomField', 'acceptVersion', acceptVersion);
             const localVarPath = `/custom-fields/checkbox/{checkboxFieldId}`
                 .replace('{checkboxFieldId}', encodeURIComponent(String(checkboxFieldId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2518,16 +2518,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2541,13 +2541,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteContract: async (contractId, acceptVersion, options = {}) => {
             // verify required parameter 'contractId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteContract', 'contractId', contractId);
+            (0, common_js_1.assertParamExists)('deleteContract', 'contractId', contractId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteContract', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteContract', 'acceptVersion', acceptVersion);
             const localVarPath = `/contracts/{contractId}`
                 .replace('{contractId}', encodeURIComponent(String(contractId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2557,16 +2557,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2580,13 +2580,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteDateCustomField: async (dateFieldId, acceptVersion, options = {}) => {
             // verify required parameter 'dateFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteDateCustomField', 'dateFieldId', dateFieldId);
+            (0, common_js_1.assertParamExists)('deleteDateCustomField', 'dateFieldId', dateFieldId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteDateCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteDateCustomField', 'acceptVersion', acceptVersion);
             const localVarPath = `/custom-fields/date/{dateFieldId}`
                 .replace('{dateFieldId}', encodeURIComponent(String(dateFieldId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2596,16 +2596,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2619,13 +2619,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteInvitation: async (invitationId, acceptVersion, options = {}) => {
             // verify required parameter 'invitationId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteInvitation', 'invitationId', invitationId);
+            (0, common_js_1.assertParamExists)('deleteInvitation', 'invitationId', invitationId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteInvitation', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteInvitation', 'acceptVersion', acceptVersion);
             const localVarPath = `/invitations/{invitationId}`
                 .replace('{invitationId}', encodeURIComponent(String(invitationId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2635,16 +2635,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2658,13 +2658,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteLeaveTimeOff: async (timeOffId, acceptVersion, options = {}) => {
             // verify required parameter 'timeOffId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteLeaveTimeOff', 'timeOffId', timeOffId);
+            (0, common_js_1.assertParamExists)('deleteLeaveTimeOff', 'timeOffId', timeOffId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteLeaveTimeOff', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteLeaveTimeOff', 'acceptVersion', acceptVersion);
             const localVarPath = `/time-offs/leave/{timeOffId}/`
                 .replace('{timeOffId}', encodeURIComponent(String(timeOffId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2674,16 +2674,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2697,12 +2697,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteLeaveTimeOffsBulk: async (acceptVersion, deleteLeaveTimeOffsBulkRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteLeaveTimeOffsBulk', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteLeaveTimeOffsBulk', 'acceptVersion', acceptVersion);
             // verify required parameter 'deleteLeaveTimeOffsBulkRequest' is not null or undefined
-            (0, common_1.assertParamExists)('deleteLeaveTimeOffsBulk', 'deleteLeaveTimeOffsBulkRequest', deleteLeaveTimeOffsBulkRequest);
+            (0, common_js_1.assertParamExists)('deleteLeaveTimeOffsBulk', 'deleteLeaveTimeOffsBulkRequest', deleteLeaveTimeOffsBulkRequest);
             const localVarPath = `/time-offs/leave/bulk/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2712,18 +2712,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(deleteLeaveTimeOffsBulkRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(deleteLeaveTimeOffsBulkRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2738,14 +2738,14 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deletePeopleSkill: async (personId, skillId, acceptVersion, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('deletePeopleSkill', 'personId', personId);
+            (0, common_js_1.assertParamExists)('deletePeopleSkill', 'personId', personId);
             // verify required parameter 'skillId' is not null or undefined
-            (0, common_1.assertParamExists)('deletePeopleSkill', 'skillId', skillId);
+            (0, common_js_1.assertParamExists)('deletePeopleSkill', 'skillId', skillId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deletePeopleSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deletePeopleSkill', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/skills/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2755,7 +2755,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (personId !== undefined) {
                 localVarQueryParameter['personId'] = personId;
             }
@@ -2766,11 +2766,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2784,13 +2784,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deletePeopleTag: async (peopleTagId, acceptVersion, options = {}) => {
             // verify required parameter 'peopleTagId' is not null or undefined
-            (0, common_1.assertParamExists)('deletePeopleTag', 'peopleTagId', peopleTagId);
+            (0, common_js_1.assertParamExists)('deletePeopleTag', 'peopleTagId', peopleTagId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deletePeopleTag', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deletePeopleTag', 'acceptVersion', acceptVersion);
             const localVarPath = `/people-tags/{peopleTagId}`
                 .replace('{peopleTagId}', encodeURIComponent(String(peopleTagId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2800,16 +2800,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2824,15 +2824,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deletePerson: async (force, personId, acceptVersion, options = {}) => {
             // verify required parameter 'force' is not null or undefined
-            (0, common_1.assertParamExists)('deletePerson', 'force', force);
+            (0, common_js_1.assertParamExists)('deletePerson', 'force', force);
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('deletePerson', 'personId', personId);
+            (0, common_js_1.assertParamExists)('deletePerson', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deletePerson', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deletePerson', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2842,7 +2842,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (force !== undefined) {
                 localVarQueryParameter['force'] = force;
             }
@@ -2850,11 +2850,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2869,16 +2869,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deletePersonContract: async (personId, contractId, acceptVersion, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('deletePersonContract', 'personId', personId);
+            (0, common_js_1.assertParamExists)('deletePersonContract', 'personId', personId);
             // verify required parameter 'contractId' is not null or undefined
-            (0, common_1.assertParamExists)('deletePersonContract', 'contractId', contractId);
+            (0, common_js_1.assertParamExists)('deletePersonContract', 'contractId', contractId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deletePersonContract', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deletePersonContract', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/contracts/{contractId}`
                 .replace('{personId}', encodeURIComponent(String(personId)))
                 .replace('{contractId}', encodeURIComponent(String(contractId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2888,16 +2888,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2911,13 +2911,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteProject: async (projectId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProject', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('deleteProject', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteProject', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2927,16 +2927,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2951,16 +2951,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteProjectBudgetRole: async (projectId, roleId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectBudgetRole', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('deleteProjectBudgetRole', 'projectId', projectId);
             // verify required parameter 'roleId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectBudgetRole', 'roleId', roleId);
+            (0, common_js_1.assertParamExists)('deleteProjectBudgetRole', 'roleId', roleId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectBudgetRole', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteProjectBudgetRole', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/budget-roles/{roleId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{roleId}', encodeURIComponent(String(roleId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -2970,16 +2970,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -2994,16 +2994,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteProjectMilestone: async (projectId, milestoneId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectMilestone', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('deleteProjectMilestone', 'projectId', projectId);
             // verify required parameter 'milestoneId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectMilestone', 'milestoneId', milestoneId);
+            (0, common_js_1.assertParamExists)('deleteProjectMilestone', 'milestoneId', milestoneId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectMilestone', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteProjectMilestone', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/milestones/{milestoneId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{milestoneId}', encodeURIComponent(String(milestoneId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3013,16 +3013,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3037,16 +3037,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteProjectOtherExpense: async (projectId, otherExpenseId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectOtherExpense', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('deleteProjectOtherExpense', 'projectId', projectId);
             // verify required parameter 'otherExpenseId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectOtherExpense', 'otherExpenseId', otherExpenseId);
+            (0, common_js_1.assertParamExists)('deleteProjectOtherExpense', 'otherExpenseId', otherExpenseId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectOtherExpense', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteProjectOtherExpense', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/other-expenses/{otherExpenseId}/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{otherExpenseId}', encodeURIComponent(String(otherExpenseId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3056,16 +3056,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3080,16 +3080,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteProjectPhase: async (projectId, phaseId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectPhase', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('deleteProjectPhase', 'projectId', projectId);
             // verify required parameter 'phaseId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectPhase', 'phaseId', phaseId);
+            (0, common_js_1.assertParamExists)('deleteProjectPhase', 'phaseId', phaseId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectPhase', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteProjectPhase', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/phases/{phaseId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{phaseId}', encodeURIComponent(String(phaseId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3099,16 +3099,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3123,16 +3123,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteProjectPhaseBudgetRole: async (projectId, phaseBudgetRoleId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRole', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('deleteProjectPhaseBudgetRole', 'projectId', projectId);
             // verify required parameter 'phaseBudgetRoleId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRole', 'phaseBudgetRoleId', phaseBudgetRoleId);
+            (0, common_js_1.assertParamExists)('deleteProjectPhaseBudgetRole', 'phaseBudgetRoleId', phaseBudgetRoleId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/phase-budget-roles/{phaseBudgetRoleId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{phaseBudgetRoleId}', encodeURIComponent(String(phaseBudgetRoleId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3142,16 +3142,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3166,15 +3166,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteProjectPhaseBudgetRolesBulk: async (projectId, acceptVersion, deleteProjectPhaseBudgetRolesBulkRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRolesBulk', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('deleteProjectPhaseBudgetRolesBulk', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRolesBulk', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteProjectPhaseBudgetRolesBulk', 'acceptVersion', acceptVersion);
             // verify required parameter 'deleteProjectPhaseBudgetRolesBulkRequest' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectPhaseBudgetRolesBulk', 'deleteProjectPhaseBudgetRolesBulkRequest', deleteProjectPhaseBudgetRolesBulkRequest);
+            (0, common_js_1.assertParamExists)('deleteProjectPhaseBudgetRolesBulk', 'deleteProjectPhaseBudgetRolesBulkRequest', deleteProjectPhaseBudgetRolesBulkRequest);
             const localVarPath = `/projects/{projectId}/phase-budget-roles/bulk/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3184,18 +3184,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(deleteProjectPhaseBudgetRolesBulkRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(deleteProjectPhaseBudgetRolesBulkRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3210,16 +3210,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteProjectRate: async (projectId, projectRateId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectRate', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('deleteProjectRate', 'projectId', projectId);
             // verify required parameter 'projectRateId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectRate', 'projectRateId', projectRateId);
+            (0, common_js_1.assertParamExists)('deleteProjectRate', 'projectRateId', projectRateId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteProjectRate', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteProjectRate', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/project-rates/{projectRateId}/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{projectRateId}', encodeURIComponent(String(projectRateId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3229,16 +3229,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3252,13 +3252,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteRateCard: async (rateCardId, acceptVersion, options = {}) => {
             // verify required parameter 'rateCardId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteRateCard', 'rateCardId', rateCardId);
+            (0, common_js_1.assertParamExists)('deleteRateCard', 'rateCardId', rateCardId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteRateCard', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteRateCard', 'acceptVersion', acceptVersion);
             const localVarPath = `/rate-cards/{rateCardId}`
                 .replace('{rateCardId}', encodeURIComponent(String(rateCardId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3268,16 +3268,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3291,13 +3291,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteRosteredTimeOff: async (timeOffId, acceptVersion, options = {}) => {
             // verify required parameter 'timeOffId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteRosteredTimeOff', 'timeOffId', timeOffId);
+            (0, common_js_1.assertParamExists)('deleteRosteredTimeOff', 'timeOffId', timeOffId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteRosteredTimeOff', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteRosteredTimeOff', 'acceptVersion', acceptVersion);
             const localVarPath = `/time-offs/rostered-off/{timeOffId}`
                 .replace('{timeOffId}', encodeURIComponent(String(timeOffId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3307,16 +3307,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3330,13 +3330,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteSelectCustomField: async (selectFieldId, acceptVersion, options = {}) => {
             // verify required parameter 'selectFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteSelectCustomField', 'selectFieldId', selectFieldId);
+            (0, common_js_1.assertParamExists)('deleteSelectCustomField', 'selectFieldId', selectFieldId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteSelectCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteSelectCustomField', 'acceptVersion', acceptVersion);
             const localVarPath = `/custom-fields/select/{selectFieldId}`
                 .replace('{selectFieldId}', encodeURIComponent(String(selectFieldId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3346,16 +3346,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3370,16 +3370,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteSelectCustomFieldOption: async (selectFieldId, selectOptionId, acceptVersion, options = {}) => {
             // verify required parameter 'selectFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteSelectCustomFieldOption', 'selectFieldId', selectFieldId);
+            (0, common_js_1.assertParamExists)('deleteSelectCustomFieldOption', 'selectFieldId', selectFieldId);
             // verify required parameter 'selectOptionId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteSelectCustomFieldOption', 'selectOptionId', selectOptionId);
+            (0, common_js_1.assertParamExists)('deleteSelectCustomFieldOption', 'selectOptionId', selectOptionId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteSelectCustomFieldOption', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteSelectCustomFieldOption', 'acceptVersion', acceptVersion);
             const localVarPath = `/custom-fields/select/{selectFieldId}/options/{selectOptionId}`
                 .replace('{selectFieldId}', encodeURIComponent(String(selectFieldId)))
                 .replace('{selectOptionId}', encodeURIComponent(String(selectOptionId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3389,16 +3389,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3412,13 +3412,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteSkill: async (skillId, acceptVersion, options = {}) => {
             // verify required parameter 'skillId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteSkill', 'skillId', skillId);
+            (0, common_js_1.assertParamExists)('deleteSkill', 'skillId', skillId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteSkill', 'acceptVersion', acceptVersion);
             const localVarPath = `/skills/{skillId}`
                 .replace('{skillId}', encodeURIComponent(String(skillId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3428,16 +3428,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3451,13 +3451,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteTeam: async (teamId, acceptVersion, options = {}) => {
             // verify required parameter 'teamId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteTeam', 'teamId', teamId);
+            (0, common_js_1.assertParamExists)('deleteTeam', 'teamId', teamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteTeam', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteTeam', 'acceptVersion', acceptVersion);
             const localVarPath = `/teams/{teamId}/`
                 .replace('{teamId}', encodeURIComponent(String(teamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3467,16 +3467,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3490,13 +3490,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteTextCustomField: async (textFieldId, acceptVersion, options = {}) => {
             // verify required parameter 'textFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteTextCustomField', 'textFieldId', textFieldId);
+            (0, common_js_1.assertParamExists)('deleteTextCustomField', 'textFieldId', textFieldId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteTextCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteTextCustomField', 'acceptVersion', acceptVersion);
             const localVarPath = `/custom-fields/text/{textFieldId}`
                 .replace('{textFieldId}', encodeURIComponent(String(textFieldId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3506,16 +3506,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3529,13 +3529,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteUser: async (userId, acceptVersion, options = {}) => {
             // verify required parameter 'userId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteUser', 'userId', userId);
+            (0, common_js_1.assertParamExists)('deleteUser', 'userId', userId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteUser', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteUser', 'acceptVersion', acceptVersion);
             const localVarPath = `/users/{userId}`
                 .replace('{userId}', encodeURIComponent(String(userId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3545,16 +3545,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3568,13 +3568,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         deleteWorkstream: async (workstreamId, acceptVersion, options = {}) => {
             // verify required parameter 'workstreamId' is not null or undefined
-            (0, common_1.assertParamExists)('deleteWorkstream', 'workstreamId', workstreamId);
+            (0, common_js_1.assertParamExists)('deleteWorkstream', 'workstreamId', workstreamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('deleteWorkstream', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('deleteWorkstream', 'acceptVersion', acceptVersion);
             const localVarPath = `/workstreams/{workstreamId}/`
                 .replace('{workstreamId}', encodeURIComponent(String(workstreamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3584,16 +3584,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3607,13 +3607,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getClient: async (clientId, acceptVersion, options = {}) => {
             // verify required parameter 'clientId' is not null or undefined
-            (0, common_1.assertParamExists)('getClient', 'clientId', clientId);
+            (0, common_js_1.assertParamExists)('getClient', 'clientId', clientId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getClient', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getClient', 'acceptVersion', acceptVersion);
             const localVarPath = `/clients/{clientId}`
                 .replace('{clientId}', encodeURIComponent(String(clientId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3623,16 +3623,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3645,10 +3645,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getCurrentUser: async (acceptVersion, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getCurrentUser', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getCurrentUser', 'acceptVersion', acceptVersion);
             const localVarPath = `/me/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3658,16 +3658,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3681,13 +3681,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getHolidayGroup: async (holidayGroupId, acceptVersion, options = {}) => {
             // verify required parameter 'holidayGroupId' is not null or undefined
-            (0, common_1.assertParamExists)('getHolidayGroup', 'holidayGroupId', holidayGroupId);
+            (0, common_js_1.assertParamExists)('getHolidayGroup', 'holidayGroupId', holidayGroupId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getHolidayGroup', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getHolidayGroup', 'acceptVersion', acceptVersion);
             const localVarPath = `/holiday-groups/{holidayGroupId}`
                 .replace('{holidayGroupId}', encodeURIComponent(String(holidayGroupId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3697,16 +3697,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3720,13 +3720,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getLeaveTimeOff: async (timeOffId, acceptVersion, options = {}) => {
             // verify required parameter 'timeOffId' is not null or undefined
-            (0, common_1.assertParamExists)('getLeaveTimeOff', 'timeOffId', timeOffId);
+            (0, common_js_1.assertParamExists)('getLeaveTimeOff', 'timeOffId', timeOffId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getLeaveTimeOff', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getLeaveTimeOff', 'acceptVersion', acceptVersion);
             const localVarPath = `/time-offs/leave/{timeOffId}/`
                 .replace('{timeOffId}', encodeURIComponent(String(timeOffId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3736,16 +3736,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3759,13 +3759,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getPeopleTag: async (peopleTagId, acceptVersion, options = {}) => {
             // verify required parameter 'peopleTagId' is not null or undefined
-            (0, common_1.assertParamExists)('getPeopleTag', 'peopleTagId', peopleTagId);
+            (0, common_js_1.assertParamExists)('getPeopleTag', 'peopleTagId', peopleTagId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getPeopleTag', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getPeopleTag', 'acceptVersion', acceptVersion);
             const localVarPath = `/people-tags/{peopleTagId}`
                 .replace('{peopleTagId}', encodeURIComponent(String(peopleTagId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3775,16 +3775,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3798,13 +3798,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getPerson: async (personId, acceptVersion, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('getPerson', 'personId', personId);
+            (0, common_js_1.assertParamExists)('getPerson', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getPerson', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getPerson', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3814,16 +3814,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3837,13 +3837,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getPersonCurrentContract: async (personId, acceptVersion, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('getPersonCurrentContract', 'personId', personId);
+            (0, common_js_1.assertParamExists)('getPersonCurrentContract', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getPersonCurrentContract', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getPersonCurrentContract', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/contracts/current`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3853,16 +3853,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3879,13 +3879,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getPersonCurrentTeam: async (personId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('getPersonCurrentTeam', 'personId', personId);
+            (0, common_js_1.assertParamExists)('getPersonCurrentTeam', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getPersonCurrentTeam', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getPersonCurrentTeam', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/teams/current`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3895,7 +3895,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -3906,11 +3906,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3928,13 +3928,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getPersonHoursReport: async (personId, acceptVersion, cursor, limit, startDate, endDate, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('getPersonHoursReport', 'personId', personId);
+            (0, common_js_1.assertParamExists)('getPersonHoursReport', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getPersonHoursReport', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getPersonHoursReport', 'acceptVersion', acceptVersion);
             const localVarPath = `/reports/hours/people/{personId}`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -3944,7 +3944,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -3965,11 +3965,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -3985,13 +3985,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getPersonReport: async (personId, acceptVersion, startDate, periodType, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('getPersonReport', 'personId', personId);
+            (0, common_js_1.assertParamExists)('getPersonReport', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getPersonReport', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getPersonReport', 'acceptVersion', acceptVersion);
             const localVarPath = `/reports/people/{personId}/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4001,7 +4001,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (startDate !== undefined) {
                 localVarQueryParameter['startDate'] = (startDate instanceof Date) ?
                     startDate.toISOString().substring(0, 10) :
@@ -4014,11 +4014,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4032,13 +4032,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getProject: async (projectId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('getProject', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('getProject', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getProject', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4048,16 +4048,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4072,16 +4072,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getProjectBudgetRole: async (projectId, roleId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectBudgetRole', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('getProjectBudgetRole', 'projectId', projectId);
             // verify required parameter 'roleId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectBudgetRole', 'roleId', roleId);
+            (0, common_js_1.assertParamExists)('getProjectBudgetRole', 'roleId', roleId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectBudgetRole', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getProjectBudgetRole', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/budget-roles/{roleId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{roleId}', encodeURIComponent(String(roleId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4091,16 +4091,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4118,13 +4118,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getProjectHoursReport: async (projectId, acceptVersion, cursor, limit, startDate, endDate, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectHoursReport', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('getProjectHoursReport', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectHoursReport', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getProjectHoursReport', 'acceptVersion', acceptVersion);
             const localVarPath = `/reports/hours/projects/{projectId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4134,7 +4134,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -4155,11 +4155,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4174,16 +4174,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getProjectPersonRequest: async (projectId, personRequestId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectPersonRequest', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('getProjectPersonRequest', 'projectId', projectId);
             // verify required parameter 'personRequestId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectPersonRequest', 'personRequestId', personRequestId);
+            (0, common_js_1.assertParamExists)('getProjectPersonRequest', 'personRequestId', personRequestId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectPersonRequest', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getProjectPersonRequest', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/person-requests/{personRequestId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{personRequestId}', encodeURIComponent(String(personRequestId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4193,16 +4193,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4217,16 +4217,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getProjectPhase: async (projectId, phaseId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectPhase', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('getProjectPhase', 'projectId', projectId);
             // verify required parameter 'phaseId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectPhase', 'phaseId', phaseId);
+            (0, common_js_1.assertParamExists)('getProjectPhase', 'phaseId', phaseId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectPhase', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getProjectPhase', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/phases/{phaseId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{phaseId}', encodeURIComponent(String(phaseId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4236,16 +4236,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4260,16 +4260,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getProjectPhaseBudgetRole: async (projectId, phaseBudgetRoleId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectPhaseBudgetRole', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('getProjectPhaseBudgetRole', 'projectId', projectId);
             // verify required parameter 'phaseBudgetRoleId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectPhaseBudgetRole', 'phaseBudgetRoleId', phaseBudgetRoleId);
+            (0, common_js_1.assertParamExists)('getProjectPhaseBudgetRole', 'phaseBudgetRoleId', phaseBudgetRoleId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/phase-budget-roles/{phaseBudgetRoleId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{phaseBudgetRoleId}', encodeURIComponent(String(phaseBudgetRoleId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4279,16 +4279,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4304,13 +4304,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getProjectReport: async (projectId, acceptVersion, startDate, periodType, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectReport', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('getProjectReport', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectReport', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getProjectReport', 'acceptVersion', acceptVersion);
             const localVarPath = `/reports/projects/{projectId}/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4320,7 +4320,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (startDate !== undefined) {
                 localVarQueryParameter['startDate'] = (startDate instanceof Date) ?
                     startDate.toISOString().substring(0, 10) :
@@ -4333,11 +4333,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4351,13 +4351,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getProjectTag: async (projectTagId, acceptVersion, options = {}) => {
             // verify required parameter 'projectTagId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectTag', 'projectTagId', projectTagId);
+            (0, common_js_1.assertParamExists)('getProjectTag', 'projectTagId', projectTagId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectTag', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getProjectTag', 'acceptVersion', acceptVersion);
             const localVarPath = `/project-tags/{projectTagId}`
                 .replace('{projectTagId}', encodeURIComponent(String(projectTagId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4367,16 +4367,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4390,13 +4390,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getProjectTimesheetLock: async (projectId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectTimesheetLock', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('getProjectTimesheetLock', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectTimesheetLock', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getProjectTimesheetLock', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/timesheet-lock/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4406,16 +4406,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4429,13 +4429,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getProjectTotalsReport: async (projectId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectTotalsReport', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('getProjectTotalsReport', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectTotalsReport', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getProjectTotalsReport', 'acceptVersion', acceptVersion);
             const localVarPath = `/reports/totals/projects/{projectId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4445,16 +4445,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4469,16 +4469,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getProjectWorkstream: async (projectId, workstreamId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectWorkstream', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('getProjectWorkstream', 'projectId', projectId);
             // verify required parameter 'workstreamId' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectWorkstream', 'workstreamId', workstreamId);
+            (0, common_js_1.assertParamExists)('getProjectWorkstream', 'workstreamId', workstreamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getProjectWorkstream', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getProjectWorkstream', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/project-workstreams/{workstreamId}/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{workstreamId}', encodeURIComponent(String(workstreamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4488,16 +4488,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4511,13 +4511,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getRateCard: async (rateCardId, acceptVersion, options = {}) => {
             // verify required parameter 'rateCardId' is not null or undefined
-            (0, common_1.assertParamExists)('getRateCard', 'rateCardId', rateCardId);
+            (0, common_js_1.assertParamExists)('getRateCard', 'rateCardId', rateCardId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getRateCard', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getRateCard', 'acceptVersion', acceptVersion);
             const localVarPath = `/rate-cards/{rateCardId}`
                 .replace('{rateCardId}', encodeURIComponent(String(rateCardId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4527,16 +4527,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4550,13 +4550,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getRole: async (roleId, acceptVersion, options = {}) => {
             // verify required parameter 'roleId' is not null or undefined
-            (0, common_1.assertParamExists)('getRole', 'roleId', roleId);
+            (0, common_js_1.assertParamExists)('getRole', 'roleId', roleId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getRole', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getRole', 'acceptVersion', acceptVersion);
             const localVarPath = `/roles/{roleId}`
                 .replace('{roleId}', encodeURIComponent(String(roleId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4566,16 +4566,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4589,13 +4589,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getSkill: async (skillId, acceptVersion, options = {}) => {
             // verify required parameter 'skillId' is not null or undefined
-            (0, common_1.assertParamExists)('getSkill', 'skillId', skillId);
+            (0, common_js_1.assertParamExists)('getSkill', 'skillId', skillId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getSkill', 'acceptVersion', acceptVersion);
             const localVarPath = `/skills/{skillId}`
                 .replace('{skillId}', encodeURIComponent(String(skillId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4605,16 +4605,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4628,13 +4628,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getTeam: async (teamId, acceptVersion, options = {}) => {
             // verify required parameter 'teamId' is not null or undefined
-            (0, common_1.assertParamExists)('getTeam', 'teamId', teamId);
+            (0, common_js_1.assertParamExists)('getTeam', 'teamId', teamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getTeam', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getTeam', 'acceptVersion', acceptVersion);
             const localVarPath = `/teams/{teamId}/`
                 .replace('{teamId}', encodeURIComponent(String(teamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4644,16 +4644,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4667,13 +4667,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getUser: async (userId, acceptVersion, options = {}) => {
             // verify required parameter 'userId' is not null or undefined
-            (0, common_1.assertParamExists)('getUser', 'userId', userId);
+            (0, common_js_1.assertParamExists)('getUser', 'userId', userId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getUser', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getUser', 'acceptVersion', acceptVersion);
             const localVarPath = `/users/{userId}`
                 .replace('{userId}', encodeURIComponent(String(userId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4683,16 +4683,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4706,13 +4706,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         getWorkstream: async (workstreamId, acceptVersion, options = {}) => {
             // verify required parameter 'workstreamId' is not null or undefined
-            (0, common_1.assertParamExists)('getWorkstream', 'workstreamId', workstreamId);
+            (0, common_js_1.assertParamExists)('getWorkstream', 'workstreamId', workstreamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('getWorkstream', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('getWorkstream', 'acceptVersion', acceptVersion);
             const localVarPath = `/workstreams/{workstreamId}/`
                 .replace('{workstreamId}', encodeURIComponent(String(workstreamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4722,16 +4722,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4756,10 +4756,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listActuals: async (acceptVersion, cursor, limit, includeTotal, sortBy, order, minDate, maxDate, projectId, roleId, personId, workstreamId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listActuals', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listActuals', 'acceptVersion', acceptVersion);
             const localVarPath = `/actuals/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4769,7 +4769,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -4816,11 +4816,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4844,10 +4844,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listAssignments: async (acceptVersion, cursor, limit, includeTotal, sortBy, order, personId, roleId, projectId, startDate, endDate, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listAssignments', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listAssignments', 'acceptVersion', acceptVersion);
             const localVarPath = `/assignments/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4857,7 +4857,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -4901,11 +4901,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4922,10 +4922,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listBudgetRoles: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listBudgetRoles', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listBudgetRoles', 'acceptVersion', acceptVersion);
             const localVarPath = `/budget-roles/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4935,7 +4935,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -4954,11 +4954,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -4974,10 +4974,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listCheckboxCustomFields: async (acceptVersion, cursor, limit, model, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listCheckboxCustomFields', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listCheckboxCustomFields', 'acceptVersion', acceptVersion);
             const localVarPath = `/custom-fields/checkbox/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -4987,7 +4987,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5001,11 +5001,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5023,15 +5023,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listClientProjects: async (includeArchived, clientId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'includeArchived' is not null or undefined
-            (0, common_1.assertParamExists)('listClientProjects', 'includeArchived', includeArchived);
+            (0, common_js_1.assertParamExists)('listClientProjects', 'includeArchived', includeArchived);
             // verify required parameter 'clientId' is not null or undefined
-            (0, common_1.assertParamExists)('listClientProjects', 'clientId', clientId);
+            (0, common_js_1.assertParamExists)('listClientProjects', 'clientId', clientId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listClientProjects', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listClientProjects', 'acceptVersion', acceptVersion);
             const localVarPath = `/clients/{clientId}/projects/`
                 .replace('{clientId}', encodeURIComponent(String(clientId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5041,7 +5041,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5060,11 +5060,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5083,12 +5083,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listClients: async (sortBy, acceptVersion, name, order, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'sortBy' is not null or undefined
-            (0, common_1.assertParamExists)('listClients', 'sortBy', sortBy);
+            (0, common_js_1.assertParamExists)('listClients', 'sortBy', sortBy);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listClients', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listClients', 'acceptVersion', acceptVersion);
             const localVarPath = `/clients/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5098,7 +5098,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (name !== undefined) {
                 localVarQueryParameter['name'] = name;
             }
@@ -5123,11 +5123,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5146,12 +5146,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listContracts: async (sortBy, acceptVersion, cursor, limit, personId, modifiedAfter, order, options = {}) => {
             // verify required parameter 'sortBy' is not null or undefined
-            (0, common_1.assertParamExists)('listContracts', 'sortBy', sortBy);
+            (0, common_js_1.assertParamExists)('listContracts', 'sortBy', sortBy);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listContracts', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listContracts', 'acceptVersion', acceptVersion);
             const localVarPath = `/contracts/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5161,7 +5161,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5186,11 +5186,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5206,10 +5206,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listDateCustomFields: async (acceptVersion, cursor, limit, model, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listDateCustomFields', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listDateCustomFields', 'acceptVersion', acceptVersion);
             const localVarPath = `/custom-fields/date/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5219,7 +5219,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5233,11 +5233,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5255,10 +5255,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listEvents: async (acceptVersion, cursor, limit, eventType, occurredAfter, orderBy, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listEvents', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listEvents', 'acceptVersion', acceptVersion);
             const localVarPath = `/activity-log/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5268,7 +5268,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5290,11 +5290,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5310,13 +5310,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listHolidayGroupHolidays: async (holidayGroupId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'holidayGroupId' is not null or undefined
-            (0, common_1.assertParamExists)('listHolidayGroupHolidays', 'holidayGroupId', holidayGroupId);
+            (0, common_js_1.assertParamExists)('listHolidayGroupHolidays', 'holidayGroupId', holidayGroupId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listHolidayGroupHolidays', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listHolidayGroupHolidays', 'acceptVersion', acceptVersion);
             const localVarPath = `/holiday-groups/{holidayGroupId}/holidays`
                 .replace('{holidayGroupId}', encodeURIComponent(String(holidayGroupId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5326,7 +5326,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5337,11 +5337,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5358,10 +5358,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listHolidayGroups: async (acceptVersion, cursor, limit, sortBy, order, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listHolidayGroups', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listHolidayGroups', 'acceptVersion', acceptVersion);
             const localVarPath = `/holiday-groups/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5371,7 +5371,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5388,11 +5388,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5411,12 +5411,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listHolidayTimeOffs: async (sortBy, acceptVersion, cursor, limit, order, personId, modifiedAfter, options = {}) => {
             // verify required parameter 'sortBy' is not null or undefined
-            (0, common_1.assertParamExists)('listHolidayTimeOffs', 'sortBy', sortBy);
+            (0, common_js_1.assertParamExists)('listHolidayTimeOffs', 'sortBy', sortBy);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listHolidayTimeOffs', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listHolidayTimeOffs', 'acceptVersion', acceptVersion);
             const localVarPath = `/time-offs/holidays/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5426,7 +5426,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5451,11 +5451,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5472,10 +5472,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listInvitations: async (acceptVersion, cursor, limit, sortBy, order, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listInvitations', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listInvitations', 'acceptVersion', acceptVersion);
             const localVarPath = `/invitations/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5485,7 +5485,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5502,11 +5502,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5528,12 +5528,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listLeaveTimeOffs: async (sortBy, acceptVersion, cursor, limit, includeTotal, order, personId, startDate, endDate, modifiedAfter, options = {}) => {
             // verify required parameter 'sortBy' is not null or undefined
-            (0, common_1.assertParamExists)('listLeaveTimeOffs', 'sortBy', sortBy);
+            (0, common_js_1.assertParamExists)('listLeaveTimeOffs', 'sortBy', sortBy);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listLeaveTimeOffs', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listLeaveTimeOffs', 'acceptVersion', acceptVersion);
             const localVarPath = `/time-offs/leave/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5543,7 +5543,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5581,11 +5581,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5604,10 +5604,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listMilestones: async (acceptVersion, cursor, limit, projectId, startDate, endDate, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listMilestones', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listMilestones', 'acceptVersion', acceptVersion);
             const localVarPath = `/milestones/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5617,7 +5617,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5646,11 +5646,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5667,13 +5667,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listNotesForProject: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listNotesForProject', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listNotesForProject', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listNotesForProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listNotesForProject', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/notes/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5683,7 +5683,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5699,11 +5699,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5720,10 +5720,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listOtherExpenses: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listOtherExpenses', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listOtherExpenses', 'acceptVersion', acceptVersion);
             const localVarPath = `/other-expenses/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5733,7 +5733,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5752,11 +5752,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5785,12 +5785,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPeople: async (includeArchived, acceptVersion, cursor, limit, includeTotal, sortBy, order, query, includePlaceholders, projectId, teamId, skillId, email, firstName, lastName, modifiedAfter, externalId, options = {}) => {
             // verify required parameter 'includeArchived' is not null or undefined
-            (0, common_1.assertParamExists)('listPeople', 'includeArchived', includeArchived);
+            (0, common_js_1.assertParamExists)('listPeople', 'includeArchived', includeArchived);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPeople', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPeople', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5800,7 +5800,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5855,11 +5855,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5876,10 +5876,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPeopleCurrentContracts: async (acceptVersion, cursor, limit, personId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPeopleCurrentContracts', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPeopleCurrentContracts', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/contracts/current`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5889,7 +5889,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5908,11 +5908,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5928,10 +5928,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPeopleCustomFields: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPeopleCustomFields', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPeopleCustomFields', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/custom-fields`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5941,7 +5941,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -5957,11 +5957,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -5977,10 +5977,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPeopleNotes: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPeopleNotes', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPeopleNotes', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/notes`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -5990,7 +5990,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6006,11 +6006,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6029,10 +6029,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPeopleSkills: async (acceptVersion, cursor, limit, personId, skillId, includePlaceholders, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPeopleSkills', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPeopleSkills', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/skills`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6042,7 +6042,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6067,11 +6067,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6089,10 +6089,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPeopleTags: async (acceptVersion, cursor, limit, sortBy, order, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPeopleTags', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPeopleTags', 'acceptVersion', acceptVersion);
             const localVarPath = `/people-tags/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6102,7 +6102,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6124,11 +6124,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6147,13 +6147,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPersonActuals: async (personId, acceptVersion, cursor, limit, projectId, roleId, modifiedAfter, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonActuals', 'personId', personId);
+            (0, common_js_1.assertParamExists)('listPersonActuals', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonActuals', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPersonActuals', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/actuals/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6163,7 +6163,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6185,11 +6185,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6210,13 +6210,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPersonAssignments: async (personId, acceptVersion, cursor, limit, projectId, roleId, startDate, endDate, modifiedAfter, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonAssignments', 'personId', personId);
+            (0, common_js_1.assertParamExists)('listPersonAssignments', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonAssignments', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPersonAssignments', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/assignments/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6226,7 +6226,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6258,11 +6258,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6279,13 +6279,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPersonContracts: async (personId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonContracts', 'personId', personId);
+            (0, common_js_1.assertParamExists)('listPersonContracts', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonContracts', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPersonContracts', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/contracts/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6295,7 +6295,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6311,11 +6311,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6331,13 +6331,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPersonHolidays: async (personId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonHolidays', 'personId', personId);
+            (0, common_js_1.assertParamExists)('listPersonHolidays', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonHolidays', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPersonHolidays', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/time-offs/holidays`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6347,7 +6347,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6358,11 +6358,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6378,13 +6378,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPersonLeave: async (personId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonLeave', 'personId', personId);
+            (0, common_js_1.assertParamExists)('listPersonLeave', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonLeave', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPersonLeave', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/time-offs/leave`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6394,7 +6394,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6405,11 +6405,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6425,13 +6425,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPersonProjects: async (personId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonProjects', 'personId', personId);
+            (0, common_js_1.assertParamExists)('listPersonProjects', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonProjects', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPersonProjects', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/projects/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6441,7 +6441,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6452,11 +6452,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6486,10 +6486,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPersonReports: async (acceptVersion, cursor, limit, ids, today, startDate, endDate, periodType, groupBy, fields, includeArchived, includePlaceholders, teamId, tagId, managerId, contractRoleId, contractEmploymentType, includeTentativeWork, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonReports', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPersonReports', 'acceptVersion', acceptVersion);
             const localVarPath = `/reports/people/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6499,7 +6499,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6561,11 +6561,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6582,10 +6582,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPersonRequests: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonRequests', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPersonRequests', 'acceptVersion', acceptVersion);
             const localVarPath = `/person-requests/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6595,7 +6595,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6614,11 +6614,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6634,13 +6634,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPersonRosteredTimeOffs: async (personId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonRosteredTimeOffs', 'personId', personId);
+            (0, common_js_1.assertParamExists)('listPersonRosteredTimeOffs', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonRosteredTimeOffs', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPersonRosteredTimeOffs', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/time-offs/rostered-off`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6650,7 +6650,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6661,11 +6661,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6682,13 +6682,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPersonSkills: async (personId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonSkills', 'personId', personId);
+            (0, common_js_1.assertParamExists)('listPersonSkills', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPersonSkills', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPersonSkills', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/skills/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6698,7 +6698,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6714,11 +6714,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6736,10 +6736,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPhaseBudgetRoles: async (acceptVersion, cursor, limit, projectId, phaseId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPhaseBudgetRoles', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPhaseBudgetRoles', 'acceptVersion', acceptVersion);
             const localVarPath = `/phase-budget-roles/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6749,7 +6749,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6771,11 +6771,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6792,10 +6792,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPhases: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPhases', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPhases', 'acceptVersion', acceptVersion);
             const localVarPath = `/phases/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6805,7 +6805,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6824,11 +6824,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6846,10 +6846,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listPlaceholders: async (acceptVersion, cursor, limit, sortBy, order, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listPlaceholders', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listPlaceholders', 'acceptVersion', acceptVersion);
             const localVarPath = `/placeholders/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6859,7 +6859,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6881,11 +6881,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6904,13 +6904,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectActuals: async (projectId, acceptVersion, cursor, limit, personId, roleId, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectActuals', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listProjectActuals', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectActuals', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectActuals', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/actuals/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6920,7 +6920,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -6942,11 +6942,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -6967,13 +6967,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectAssignments: async (projectId, acceptVersion, cursor, limit, personId, roleId, startDate, endDate, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectAssignments', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listProjectAssignments', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectAssignments', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectAssignments', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/assignments/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -6983,7 +6983,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7015,11 +7015,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7036,13 +7036,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectBudgetRoles: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectBudgetRoles', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listProjectBudgetRoles', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectBudgetRoles', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectBudgetRoles', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/budget-roles/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7052,7 +7052,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7068,11 +7068,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7088,10 +7088,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectCustomFields: async (acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectCustomFields', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectCustomFields', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/custom-fields`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7101,7 +7101,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7117,11 +7117,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7138,10 +7138,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectMembers: async (acceptVersion, cursor, limit, modifiedAfter, projectId, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectMembers', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectMembers', 'acceptVersion', acceptVersion);
             const localVarPath = `/project-members/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7151,7 +7151,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7170,11 +7170,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7193,13 +7193,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectMilestones: async (projectId, acceptVersion, cursor, limit, startDate, endDate, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectMilestones', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listProjectMilestones', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectMilestones', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectMilestones', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/milestones/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7209,7 +7209,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7235,11 +7235,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7256,10 +7256,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectNotes: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectNotes', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectNotes', 'acceptVersion', acceptVersion);
             const localVarPath = `/project-notes/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7269,7 +7269,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7288,11 +7288,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7309,13 +7309,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectOtherExpenses: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectOtherExpenses', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listProjectOtherExpenses', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectOtherExpenses', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectOtherExpenses', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/other-expenses/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7325,7 +7325,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7341,11 +7341,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7362,15 +7362,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectPeople: async (includeArchived, projectId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'includeArchived' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectPeople', 'includeArchived', includeArchived);
+            (0, common_js_1.assertParamExists)('listProjectPeople', 'includeArchived', includeArchived);
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectPeople', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listProjectPeople', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectPeople', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectPeople', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/people/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7380,7 +7380,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7394,11 +7394,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7415,13 +7415,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectPersonRequests: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectPersonRequests', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listProjectPersonRequests', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectPersonRequests', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectPersonRequests', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/person-requests/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7431,7 +7431,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7447,11 +7447,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7468,13 +7468,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectPhaseBudgetRoles: async (projectId, acceptVersion, cursor, limit, phaseId, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectPhaseBudgetRoles', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listProjectPhaseBudgetRoles', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectPhaseBudgetRoles', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectPhaseBudgetRoles', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/phase-budget-roles/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7484,7 +7484,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7498,11 +7498,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7519,13 +7519,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectPhases: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectPhases', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listProjectPhases', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectPhases', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectPhases', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/phases/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7535,7 +7535,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7551,11 +7551,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7572,10 +7572,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectRates: async (acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectRates', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectRates', 'acceptVersion', acceptVersion);
             const localVarPath = `/project-rates/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7585,7 +7585,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7604,11 +7604,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7637,10 +7637,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectReports: async (acceptVersion, cursor, limit, ids, today, startDate, endDate, periodType, groupBy, fields, includeArchived, isConfirmed, clientId, teamId, pricingModel, tagId, managerId, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectReports', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectReports', 'acceptVersion', acceptVersion);
             const localVarPath = `/reports/projects/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7650,7 +7650,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7709,11 +7709,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7730,13 +7730,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectRoleRates: async (projectId, acceptVersion, cursor, limit, modifiedAfter, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectRoleRates', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listProjectRoleRates', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectRoleRates', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectRoleRates', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/project-rates/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7746,7 +7746,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7762,11 +7762,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7785,10 +7785,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectTags: async (acceptVersion, cursor, limit, sortBy, order, includeArchived, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectTags', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectTags', 'acceptVersion', acceptVersion);
             const localVarPath = `/project-tags/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7798,7 +7798,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7823,11 +7823,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7843,12 +7843,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectTotalsReport: async (includeArchived, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'includeArchived' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectTotalsReport', 'includeArchived', includeArchived);
+            (0, common_js_1.assertParamExists)('listProjectTotalsReport', 'includeArchived', includeArchived);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectTotalsReport', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectTotalsReport', 'acceptVersion', acceptVersion);
             const localVarPath = `/reports/totals/projects/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7858,7 +7858,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7872,11 +7872,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7894,12 +7894,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectWorkstreams: async (includeArchived, acceptVersion, cursor, limit, projectId, modifiedAfter, options = {}) => {
             // verify required parameter 'includeArchived' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectWorkstreams', 'includeArchived', includeArchived);
+            (0, common_js_1.assertParamExists)('listProjectWorkstreams', 'includeArchived', includeArchived);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectWorkstreams', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectWorkstreams', 'acceptVersion', acceptVersion);
             const localVarPath = `/project-workstreams/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7909,7 +7909,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7931,11 +7931,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -7952,15 +7952,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjectWorkstreamsForProject: async (includeArchived, projectId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'includeArchived' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectWorkstreamsForProject', 'includeArchived', includeArchived);
+            (0, common_js_1.assertParamExists)('listProjectWorkstreamsForProject', 'includeArchived', includeArchived);
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectWorkstreamsForProject', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('listProjectWorkstreamsForProject', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjectWorkstreamsForProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjectWorkstreamsForProject', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/project-workstreams/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -7970,7 +7970,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -7984,11 +7984,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8013,12 +8013,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listProjects: async (includeArchived, acceptVersion, cursor, limit, includeTotal, sortBy, order, query, clientId, personId, modifiedAfter, externalId, name, options = {}) => {
             // verify required parameter 'includeArchived' is not null or undefined
-            (0, common_1.assertParamExists)('listProjects', 'includeArchived', includeArchived);
+            (0, common_js_1.assertParamExists)('listProjects', 'includeArchived', includeArchived);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listProjects', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listProjects', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8028,7 +8028,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8071,11 +8071,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8093,10 +8093,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listRateCards: async (acceptVersion, cursor, limit, sortBy, order, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listRateCards', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listRateCards', 'acceptVersion', acceptVersion);
             const localVarPath = `/rate-cards/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8106,7 +8106,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8128,11 +8128,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8151,10 +8151,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listRoles: async (acceptVersion, name, cursor, limit, sortBy, order, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listRoles', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listRoles', 'acceptVersion', acceptVersion);
             const localVarPath = `/roles/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8164,7 +8164,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (name !== undefined) {
                 localVarQueryParameter['name'] = name;
             }
@@ -8189,11 +8189,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8212,12 +8212,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listRosteredTimeOffs: async (sortBy, acceptVersion, cursor, limit, order, personId, modifiedAfter, options = {}) => {
             // verify required parameter 'sortBy' is not null or undefined
-            (0, common_1.assertParamExists)('listRosteredTimeOffs', 'sortBy', sortBy);
+            (0, common_js_1.assertParamExists)('listRosteredTimeOffs', 'sortBy', sortBy);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listRosteredTimeOffs', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listRosteredTimeOffs', 'acceptVersion', acceptVersion);
             const localVarPath = `/time-offs/rostered-off/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8227,7 +8227,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8252,11 +8252,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8272,10 +8272,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listSelectCustomFields: async (acceptVersion, cursor, limit, model, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listSelectCustomFields', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listSelectCustomFields', 'acceptVersion', acceptVersion);
             const localVarPath = `/custom-fields/select/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8285,7 +8285,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8299,11 +8299,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8319,13 +8319,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listSkillPeople: async (skillId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'skillId' is not null or undefined
-            (0, common_1.assertParamExists)('listSkillPeople', 'skillId', skillId);
+            (0, common_js_1.assertParamExists)('listSkillPeople', 'skillId', skillId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listSkillPeople', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listSkillPeople', 'acceptVersion', acceptVersion);
             const localVarPath = `/skills/{skillId}/people/`
                 .replace('{skillId}', encodeURIComponent(String(skillId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8335,7 +8335,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8346,11 +8346,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8368,12 +8368,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listSkills: async (sortBy, acceptVersion, cursor, limit, order, modifiedAfter, options = {}) => {
             // verify required parameter 'sortBy' is not null or undefined
-            (0, common_1.assertParamExists)('listSkills', 'sortBy', sortBy);
+            (0, common_js_1.assertParamExists)('listSkills', 'sortBy', sortBy);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listSkills', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listSkills', 'acceptVersion', acceptVersion);
             const localVarPath = `/skills/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8383,7 +8383,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8405,11 +8405,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8425,13 +8425,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listTeamPeople: async (teamId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'teamId' is not null or undefined
-            (0, common_1.assertParamExists)('listTeamPeople', 'teamId', teamId);
+            (0, common_js_1.assertParamExists)('listTeamPeople', 'teamId', teamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listTeamPeople', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listTeamPeople', 'acceptVersion', acceptVersion);
             const localVarPath = `/teams/{teamId}/people/`
                 .replace('{teamId}', encodeURIComponent(String(teamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8441,7 +8441,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8452,11 +8452,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8474,10 +8474,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listTeams: async (acceptVersion, cursor, limit, modifiedAfter, sortBy, order, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listTeams', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listTeams', 'acceptVersion', acceptVersion);
             const localVarPath = `/teams/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8487,7 +8487,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8509,11 +8509,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8529,10 +8529,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listTextCustomFields: async (acceptVersion, cursor, limit, model, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listTextCustomFields', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listTextCustomFields', 'acceptVersion', acceptVersion);
             const localVarPath = `/custom-fields/text/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8542,7 +8542,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8556,11 +8556,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8576,13 +8576,13 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listUserViews: async (userId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'userId' is not null or undefined
-            (0, common_1.assertParamExists)('listUserViews', 'userId', userId);
+            (0, common_js_1.assertParamExists)('listUserViews', 'userId', userId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listUserViews', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listUserViews', 'acceptVersion', acceptVersion);
             const localVarPath = `/users/{userId}/views/`
                 .replace('{userId}', encodeURIComponent(String(userId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8592,7 +8592,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8603,11 +8603,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8624,10 +8624,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listUsers: async (acceptVersion, cursor, limit, modifiedAfter, order, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listUsers', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listUsers', 'acceptVersion', acceptVersion);
             const localVarPath = `/users/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8637,7 +8637,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8656,11 +8656,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8677,10 +8677,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listViews: async (acceptVersion, cursor, limit, userId, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listViews', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listViews', 'acceptVersion', acceptVersion);
             const localVarPath = `/views/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8690,7 +8690,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8709,11 +8709,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8731,10 +8731,10 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         listWorkstreams: async (acceptVersion, cursor, limit, sortBy, order, modifiedAfter, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('listWorkstreams', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('listWorkstreams', 'acceptVersion', acceptVersion);
             const localVarPath = `/workstreams/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8744,7 +8744,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8766,11 +8766,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8788,16 +8788,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         removePersonFromTeam: async (personId, teamId, acceptVersion, cursor, limit, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('removePersonFromTeam', 'personId', personId);
+            (0, common_js_1.assertParamExists)('removePersonFromTeam', 'personId', personId);
             // verify required parameter 'teamId' is not null or undefined
-            (0, common_1.assertParamExists)('removePersonFromTeam', 'teamId', teamId);
+            (0, common_js_1.assertParamExists)('removePersonFromTeam', 'teamId', teamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('removePersonFromTeam', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('removePersonFromTeam', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/teams/{teamId}`
                 .replace('{personId}', encodeURIComponent(String(personId)))
                 .replace('{teamId}', encodeURIComponent(String(teamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8807,7 +8807,7 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             if (cursor !== undefined) {
                 localVarQueryParameter['cursor'] = cursor;
             }
@@ -8818,11 +8818,11 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8837,16 +8837,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         removePersonSkill: async (personId, skillId, acceptVersion, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('removePersonSkill', 'personId', personId);
+            (0, common_js_1.assertParamExists)('removePersonSkill', 'personId', personId);
             // verify required parameter 'skillId' is not null or undefined
-            (0, common_1.assertParamExists)('removePersonSkill', 'skillId', skillId);
+            (0, common_js_1.assertParamExists)('removePersonSkill', 'skillId', skillId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('removePersonSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('removePersonSkill', 'acceptVersion', acceptVersion);
             const localVarPath = `/people/{personId}/skills/{skillId}`
                 .replace('{personId}', encodeURIComponent(String(personId)))
                 .replace('{skillId}', encodeURIComponent(String(skillId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8856,16 +8856,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8880,16 +8880,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         removePlaceholderFromTeam: async (placeholderId, teamId, acceptVersion, options = {}) => {
             // verify required parameter 'placeholderId' is not null or undefined
-            (0, common_1.assertParamExists)('removePlaceholderFromTeam', 'placeholderId', placeholderId);
+            (0, common_js_1.assertParamExists)('removePlaceholderFromTeam', 'placeholderId', placeholderId);
             // verify required parameter 'teamId' is not null or undefined
-            (0, common_1.assertParamExists)('removePlaceholderFromTeam', 'teamId', teamId);
+            (0, common_js_1.assertParamExists)('removePlaceholderFromTeam', 'teamId', teamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('removePlaceholderFromTeam', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('removePlaceholderFromTeam', 'acceptVersion', acceptVersion);
             const localVarPath = `/placeholders/{placeholderId}/teams/{teamId}`
                 .replace('{placeholderId}', encodeURIComponent(String(placeholderId)))
                 .replace('{teamId}', encodeURIComponent(String(teamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8899,16 +8899,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8923,16 +8923,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         removePlaceholderSkill: async (placeholderId, skillId, acceptVersion, options = {}) => {
             // verify required parameter 'placeholderId' is not null or undefined
-            (0, common_1.assertParamExists)('removePlaceholderSkill', 'placeholderId', placeholderId);
+            (0, common_js_1.assertParamExists)('removePlaceholderSkill', 'placeholderId', placeholderId);
             // verify required parameter 'skillId' is not null or undefined
-            (0, common_1.assertParamExists)('removePlaceholderSkill', 'skillId', skillId);
+            (0, common_js_1.assertParamExists)('removePlaceholderSkill', 'skillId', skillId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('removePlaceholderSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('removePlaceholderSkill', 'acceptVersion', acceptVersion);
             const localVarPath = `/placeholders/{placeholderId}/skills/{skillId}`
                 .replace('{placeholderId}', encodeURIComponent(String(placeholderId)))
                 .replace('{skillId}', encodeURIComponent(String(skillId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8942,16 +8942,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -8966,16 +8966,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         removeProjectTagFromProject: async (projectTagId, projectId, acceptVersion, options = {}) => {
             // verify required parameter 'projectTagId' is not null or undefined
-            (0, common_1.assertParamExists)('removeProjectTagFromProject', 'projectTagId', projectTagId);
+            (0, common_js_1.assertParamExists)('removeProjectTagFromProject', 'projectTagId', projectTagId);
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('removeProjectTagFromProject', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('removeProjectTagFromProject', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('removeProjectTagFromProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('removeProjectTagFromProject', 'acceptVersion', acceptVersion);
             const localVarPath = `/project-tags/{projectTagId}/project/{projectId}`
                 .replace('{projectTagId}', encodeURIComponent(String(projectTagId)))
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -8985,16 +8985,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9009,16 +9009,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         removeViewFromUser: async (userId, viewId, acceptVersion, options = {}) => {
             // verify required parameter 'userId' is not null or undefined
-            (0, common_1.assertParamExists)('removeViewFromUser', 'userId', userId);
+            (0, common_js_1.assertParamExists)('removeViewFromUser', 'userId', userId);
             // verify required parameter 'viewId' is not null or undefined
-            (0, common_1.assertParamExists)('removeViewFromUser', 'viewId', viewId);
+            (0, common_js_1.assertParamExists)('removeViewFromUser', 'viewId', viewId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('removeViewFromUser', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('removeViewFromUser', 'acceptVersion', acceptVersion);
             const localVarPath = `/users/{userId}/views/{viewId}/`
                 .replace('{userId}', encodeURIComponent(String(userId)))
                 .replace('{viewId}', encodeURIComponent(String(viewId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9028,16 +9028,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9052,16 +9052,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         removeWorkstreamFromProject: async (projectId, workstreamId, acceptVersion, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('removeWorkstreamFromProject', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('removeWorkstreamFromProject', 'projectId', projectId);
             // verify required parameter 'workstreamId' is not null or undefined
-            (0, common_1.assertParamExists)('removeWorkstreamFromProject', 'workstreamId', workstreamId);
+            (0, common_js_1.assertParamExists)('removeWorkstreamFromProject', 'workstreamId', workstreamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('removeWorkstreamFromProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('removeWorkstreamFromProject', 'acceptVersion', acceptVersion);
             const localVarPath = `/projects/{projectId}/project-workstreams/{workstreamId}/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{workstreamId}', encodeURIComponent(String(workstreamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9071,16 +9071,16 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9096,18 +9096,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         rescheduleProjectPhase: async (projectId, phaseId, acceptVersion, rescheduleProjectPhaseRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('rescheduleProjectPhase', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('rescheduleProjectPhase', 'projectId', projectId);
             // verify required parameter 'phaseId' is not null or undefined
-            (0, common_1.assertParamExists)('rescheduleProjectPhase', 'phaseId', phaseId);
+            (0, common_js_1.assertParamExists)('rescheduleProjectPhase', 'phaseId', phaseId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('rescheduleProjectPhase', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('rescheduleProjectPhase', 'acceptVersion', acceptVersion);
             // verify required parameter 'rescheduleProjectPhaseRequest' is not null or undefined
-            (0, common_1.assertParamExists)('rescheduleProjectPhase', 'rescheduleProjectPhaseRequest', rescheduleProjectPhaseRequest);
+            (0, common_js_1.assertParamExists)('rescheduleProjectPhase', 'rescheduleProjectPhaseRequest', rescheduleProjectPhaseRequest);
             const localVarPath = `/projects/{projectId}/phases/{phaseId}/reschedule`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{phaseId}', encodeURIComponent(String(phaseId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9117,18 +9117,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(rescheduleProjectPhaseRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(rescheduleProjectPhaseRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9142,12 +9142,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateActualTimeEntry: async (acceptVersion, actualTimeEntry, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateActualTimeEntry', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateActualTimeEntry', 'acceptVersion', acceptVersion);
             // verify required parameter 'actualTimeEntry' is not null or undefined
-            (0, common_1.assertParamExists)('updateActualTimeEntry', 'actualTimeEntry', actualTimeEntry);
+            (0, common_js_1.assertParamExists)('updateActualTimeEntry', 'actualTimeEntry', actualTimeEntry);
             const localVarPath = `/actuals/time-entry`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9157,18 +9157,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(actualTimeEntry, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(actualTimeEntry, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9183,15 +9183,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateCheckboxCustomField: async (checkboxFieldId, acceptVersion, updateCheckboxCustomFieldRequest, options = {}) => {
             // verify required parameter 'checkboxFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('updateCheckboxCustomField', 'checkboxFieldId', checkboxFieldId);
+            (0, common_js_1.assertParamExists)('updateCheckboxCustomField', 'checkboxFieldId', checkboxFieldId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateCheckboxCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateCheckboxCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateCheckboxCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateCheckboxCustomField', 'updateCheckboxCustomFieldRequest', updateCheckboxCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updateCheckboxCustomField', 'updateCheckboxCustomFieldRequest', updateCheckboxCustomFieldRequest);
             const localVarPath = `/custom-fields/checkbox/{checkboxFieldId}`
                 .replace('{checkboxFieldId}', encodeURIComponent(String(checkboxFieldId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9201,18 +9201,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9227,15 +9227,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateClient: async (clientId, acceptVersion, updateClientRequest, options = {}) => {
             // verify required parameter 'clientId' is not null or undefined
-            (0, common_1.assertParamExists)('updateClient', 'clientId', clientId);
+            (0, common_js_1.assertParamExists)('updateClient', 'clientId', clientId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateClient', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateClient', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateClientRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateClient', 'updateClientRequest', updateClientRequest);
+            (0, common_js_1.assertParamExists)('updateClient', 'updateClientRequest', updateClientRequest);
             const localVarPath = `/clients/{clientId}`
                 .replace('{clientId}', encodeURIComponent(String(clientId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9245,18 +9245,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateClientRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateClientRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9271,15 +9271,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateContract: async (contractId, acceptVersion, updateContractRequest, options = {}) => {
             // verify required parameter 'contractId' is not null or undefined
-            (0, common_1.assertParamExists)('updateContract', 'contractId', contractId);
+            (0, common_js_1.assertParamExists)('updateContract', 'contractId', contractId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateContract', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateContract', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateContractRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateContract', 'updateContractRequest', updateContractRequest);
+            (0, common_js_1.assertParamExists)('updateContract', 'updateContractRequest', updateContractRequest);
             const localVarPath = `/contracts/{contractId}`
                 .replace('{contractId}', encodeURIComponent(String(contractId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9289,18 +9289,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateContractRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateContractRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9315,15 +9315,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateDateCustomField: async (dateFieldId, acceptVersion, updateDateCustomFieldRequest, options = {}) => {
             // verify required parameter 'dateFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('updateDateCustomField', 'dateFieldId', dateFieldId);
+            (0, common_js_1.assertParamExists)('updateDateCustomField', 'dateFieldId', dateFieldId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateDateCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateDateCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateDateCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateDateCustomField', 'updateDateCustomFieldRequest', updateDateCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updateDateCustomField', 'updateDateCustomFieldRequest', updateDateCustomFieldRequest);
             const localVarPath = `/custom-fields/date/{dateFieldId}`
                 .replace('{dateFieldId}', encodeURIComponent(String(dateFieldId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9333,18 +9333,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateDateCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateDateCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9358,12 +9358,12 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updatePeopleSkill: async (acceptVersion, updatePeopleSkillRequest, options = {}) => {
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updatePeopleSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updatePeopleSkill', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePeopleSkillRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updatePeopleSkill', 'updatePeopleSkillRequest', updatePeopleSkillRequest);
+            (0, common_js_1.assertParamExists)('updatePeopleSkill', 'updatePeopleSkillRequest', updatePeopleSkillRequest);
             const localVarPath = `/people/skills/`;
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9373,18 +9373,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePeopleSkillRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePeopleSkillRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9399,15 +9399,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updatePeopleTag: async (peopleTagId, acceptVersion, updatePeopleTagRequest, options = {}) => {
             // verify required parameter 'peopleTagId' is not null or undefined
-            (0, common_1.assertParamExists)('updatePeopleTag', 'peopleTagId', peopleTagId);
+            (0, common_js_1.assertParamExists)('updatePeopleTag', 'peopleTagId', peopleTagId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updatePeopleTag', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updatePeopleTag', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePeopleTagRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updatePeopleTag', 'updatePeopleTagRequest', updatePeopleTagRequest);
+            (0, common_js_1.assertParamExists)('updatePeopleTag', 'updatePeopleTagRequest', updatePeopleTagRequest);
             const localVarPath = `/people-tags/{peopleTagId}`
                 .replace('{peopleTagId}', encodeURIComponent(String(peopleTagId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9417,18 +9417,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePeopleTagRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePeopleTagRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9443,15 +9443,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updatePerson: async (personId, acceptVersion, updatePersonRequest, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('updatePerson', 'personId', personId);
+            (0, common_js_1.assertParamExists)('updatePerson', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updatePerson', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updatePerson', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePersonRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updatePerson', 'updatePersonRequest', updatePersonRequest);
+            (0, common_js_1.assertParamExists)('updatePerson', 'updatePersonRequest', updatePersonRequest);
             const localVarPath = `/people/{personId}`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9461,18 +9461,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePersonRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9487,15 +9487,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updatePersonCheckboxCustomField: async (personId, acceptVersion, updatePersonCheckboxCustomFieldRequest, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonCheckboxCustomField', 'personId', personId);
+            (0, common_js_1.assertParamExists)('updatePersonCheckboxCustomField', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonCheckboxCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updatePersonCheckboxCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePersonCheckboxCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonCheckboxCustomField', 'updatePersonCheckboxCustomFieldRequest', updatePersonCheckboxCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updatePersonCheckboxCustomField', 'updatePersonCheckboxCustomFieldRequest', updatePersonCheckboxCustomFieldRequest);
             const localVarPath = `/people/{personId}/custom-fields/checkbox/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9505,18 +9505,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePersonCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9532,18 +9532,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updatePersonContract: async (personId, contractId, acceptVersion, updatePersonContractRequest, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonContract', 'personId', personId);
+            (0, common_js_1.assertParamExists)('updatePersonContract', 'personId', personId);
             // verify required parameter 'contractId' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonContract', 'contractId', contractId);
+            (0, common_js_1.assertParamExists)('updatePersonContract', 'contractId', contractId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonContract', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updatePersonContract', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePersonContractRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonContract', 'updatePersonContractRequest', updatePersonContractRequest);
+            (0, common_js_1.assertParamExists)('updatePersonContract', 'updatePersonContractRequest', updatePersonContractRequest);
             const localVarPath = `/people/{personId}/contracts/{contractId}`
                 .replace('{personId}', encodeURIComponent(String(personId)))
                 .replace('{contractId}', encodeURIComponent(String(contractId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9553,18 +9553,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonContractRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePersonContractRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9579,15 +9579,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updatePersonDateCustomField: async (personId, acceptVersion, updatePersonDateCustomFieldRequest, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonDateCustomField', 'personId', personId);
+            (0, common_js_1.assertParamExists)('updatePersonDateCustomField', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonDateCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updatePersonDateCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePersonDateCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonDateCustomField', 'updatePersonDateCustomFieldRequest', updatePersonDateCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updatePersonDateCustomField', 'updatePersonDateCustomFieldRequest', updatePersonDateCustomFieldRequest);
             const localVarPath = `/people/{personId}/custom-fields/date/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9597,18 +9597,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonDateCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePersonDateCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9623,15 +9623,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updatePersonSelectCustomField: async (personId, acceptVersion, updatePersonSelectCustomFieldRequest, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonSelectCustomField', 'personId', personId);
+            (0, common_js_1.assertParamExists)('updatePersonSelectCustomField', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonSelectCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updatePersonSelectCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePersonSelectCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonSelectCustomField', 'updatePersonSelectCustomFieldRequest', updatePersonSelectCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updatePersonSelectCustomField', 'updatePersonSelectCustomFieldRequest', updatePersonSelectCustomFieldRequest);
             const localVarPath = `/people/{personId}/custom-fields/select/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9641,18 +9641,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonSelectCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePersonSelectCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9668,18 +9668,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updatePersonSkill: async (personId, skillId, acceptVersion, updatePersonSkillRequest, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonSkill', 'personId', personId);
+            (0, common_js_1.assertParamExists)('updatePersonSkill', 'personId', personId);
             // verify required parameter 'skillId' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonSkill', 'skillId', skillId);
+            (0, common_js_1.assertParamExists)('updatePersonSkill', 'skillId', skillId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updatePersonSkill', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePersonSkillRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonSkill', 'updatePersonSkillRequest', updatePersonSkillRequest);
+            (0, common_js_1.assertParamExists)('updatePersonSkill', 'updatePersonSkillRequest', updatePersonSkillRequest);
             const localVarPath = `/people/{personId}/skills/{skillId}`
                 .replace('{personId}', encodeURIComponent(String(personId)))
                 .replace('{skillId}', encodeURIComponent(String(skillId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9689,18 +9689,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonSkillRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePersonSkillRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9715,15 +9715,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updatePersonTextCustomField: async (personId, acceptVersion, updatePersonTextCustomFieldRequest, options = {}) => {
             // verify required parameter 'personId' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonTextCustomField', 'personId', personId);
+            (0, common_js_1.assertParamExists)('updatePersonTextCustomField', 'personId', personId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonTextCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updatePersonTextCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePersonTextCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updatePersonTextCustomField', 'updatePersonTextCustomFieldRequest', updatePersonTextCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updatePersonTextCustomField', 'updatePersonTextCustomFieldRequest', updatePersonTextCustomFieldRequest);
             const localVarPath = `/people/{personId}/custom-fields/text/`
                 .replace('{personId}', encodeURIComponent(String(personId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9733,18 +9733,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonTextCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePersonTextCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9759,15 +9759,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProject: async (projectId, acceptVersion, updateProjectRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProject', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProject', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProject', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProject', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateProjectRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProject', 'updateProjectRequest', updateProjectRequest);
+            (0, common_js_1.assertParamExists)('updateProject', 'updateProjectRequest', updateProjectRequest);
             const localVarPath = `/projects/{projectId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9777,18 +9777,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateProjectRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateProjectRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9804,18 +9804,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectBudgetRole: async (projectId, roleId, acceptVersion, updateProjectBudgetRoleRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectBudgetRole', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectBudgetRole', 'projectId', projectId);
             // verify required parameter 'roleId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectBudgetRole', 'roleId', roleId);
+            (0, common_js_1.assertParamExists)('updateProjectBudgetRole', 'roleId', roleId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectBudgetRole', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectBudgetRole', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateProjectBudgetRoleRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectBudgetRole', 'updateProjectBudgetRoleRequest', updateProjectBudgetRoleRequest);
+            (0, common_js_1.assertParamExists)('updateProjectBudgetRole', 'updateProjectBudgetRoleRequest', updateProjectBudgetRoleRequest);
             const localVarPath = `/projects/{projectId}/budget-roles/{roleId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{roleId}', encodeURIComponent(String(roleId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9825,18 +9825,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateProjectBudgetRoleRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateProjectBudgetRoleRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9851,15 +9851,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectCheckboxCustomField: async (projectId, acceptVersion, updatePersonCheckboxCustomFieldRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectCheckboxCustomField', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectCheckboxCustomField', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectCheckboxCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectCheckboxCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePersonCheckboxCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectCheckboxCustomField', 'updatePersonCheckboxCustomFieldRequest', updatePersonCheckboxCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updateProjectCheckboxCustomField', 'updatePersonCheckboxCustomFieldRequest', updatePersonCheckboxCustomFieldRequest);
             const localVarPath = `/projects/{projectId}/custom-fields/checkbox/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9869,18 +9869,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePersonCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9895,15 +9895,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectDateCustomField: async (projectId, acceptVersion, updatePersonDateCustomFieldRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectDateCustomField', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectDateCustomField', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectDateCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectDateCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePersonDateCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectDateCustomField', 'updatePersonDateCustomFieldRequest', updatePersonDateCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updateProjectDateCustomField', 'updatePersonDateCustomFieldRequest', updatePersonDateCustomFieldRequest);
             const localVarPath = `/projects/{projectId}/custom-fields/date/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9913,18 +9913,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonDateCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePersonDateCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9940,18 +9940,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectMilestone: async (projectId, milestoneId, acceptVersion, updateProjectMilestoneRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectMilestone', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectMilestone', 'projectId', projectId);
             // verify required parameter 'milestoneId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectMilestone', 'milestoneId', milestoneId);
+            (0, common_js_1.assertParamExists)('updateProjectMilestone', 'milestoneId', milestoneId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectMilestone', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectMilestone', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateProjectMilestoneRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectMilestone', 'updateProjectMilestoneRequest', updateProjectMilestoneRequest);
+            (0, common_js_1.assertParamExists)('updateProjectMilestone', 'updateProjectMilestoneRequest', updateProjectMilestoneRequest);
             const localVarPath = `/projects/{projectId}/milestones/{milestoneId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{milestoneId}', encodeURIComponent(String(milestoneId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -9961,18 +9961,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateProjectMilestoneRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateProjectMilestoneRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -9988,18 +9988,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectOtherExpense: async (projectId, otherExpenseId, acceptVersion, projectOtherExpense1, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectOtherExpense', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectOtherExpense', 'projectId', projectId);
             // verify required parameter 'otherExpenseId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectOtherExpense', 'otherExpenseId', otherExpenseId);
+            (0, common_js_1.assertParamExists)('updateProjectOtherExpense', 'otherExpenseId', otherExpenseId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectOtherExpense', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectOtherExpense', 'acceptVersion', acceptVersion);
             // verify required parameter 'projectOtherExpense1' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectOtherExpense', 'projectOtherExpense1', projectOtherExpense1);
+            (0, common_js_1.assertParamExists)('updateProjectOtherExpense', 'projectOtherExpense1', projectOtherExpense1);
             const localVarPath = `/projects/{projectId}/other-expenses/{otherExpenseId}/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{otherExpenseId}', encodeURIComponent(String(otherExpenseId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10009,18 +10009,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(projectOtherExpense1, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(projectOtherExpense1, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10036,18 +10036,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectPersonRequest: async (projectId, personRequestId, acceptVersion, updateProjectPersonRequestRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPersonRequest', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectPersonRequest', 'projectId', projectId);
             // verify required parameter 'personRequestId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPersonRequest', 'personRequestId', personRequestId);
+            (0, common_js_1.assertParamExists)('updateProjectPersonRequest', 'personRequestId', personRequestId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPersonRequest', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectPersonRequest', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateProjectPersonRequestRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPersonRequest', 'updateProjectPersonRequestRequest', updateProjectPersonRequestRequest);
+            (0, common_js_1.assertParamExists)('updateProjectPersonRequest', 'updateProjectPersonRequestRequest', updateProjectPersonRequestRequest);
             const localVarPath = `/projects/{projectId}/person-requests/{personRequestId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{personRequestId}', encodeURIComponent(String(personRequestId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10057,18 +10057,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateProjectPersonRequestRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateProjectPersonRequestRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10084,18 +10084,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectPhase: async (projectId, phaseId, acceptVersion, updateProjectPhaseRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPhase', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectPhase', 'projectId', projectId);
             // verify required parameter 'phaseId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPhase', 'phaseId', phaseId);
+            (0, common_js_1.assertParamExists)('updateProjectPhase', 'phaseId', phaseId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPhase', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectPhase', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateProjectPhaseRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPhase', 'updateProjectPhaseRequest', updateProjectPhaseRequest);
+            (0, common_js_1.assertParamExists)('updateProjectPhase', 'updateProjectPhaseRequest', updateProjectPhaseRequest);
             const localVarPath = `/projects/{projectId}/phases/{phaseId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{phaseId}', encodeURIComponent(String(phaseId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10105,18 +10105,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateProjectPhaseRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateProjectPhaseRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10132,18 +10132,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectPhaseBudgetRole: async (projectId, phaseBudgetRoleId, acceptVersion, updateProjectPhaseBudgetRoleRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPhaseBudgetRole', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectPhaseBudgetRole', 'projectId', projectId);
             // verify required parameter 'phaseBudgetRoleId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPhaseBudgetRole', 'phaseBudgetRoleId', phaseBudgetRoleId);
+            (0, common_js_1.assertParamExists)('updateProjectPhaseBudgetRole', 'phaseBudgetRoleId', phaseBudgetRoleId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectPhaseBudgetRole', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateProjectPhaseBudgetRoleRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectPhaseBudgetRole', 'updateProjectPhaseBudgetRoleRequest', updateProjectPhaseBudgetRoleRequest);
+            (0, common_js_1.assertParamExists)('updateProjectPhaseBudgetRole', 'updateProjectPhaseBudgetRoleRequest', updateProjectPhaseBudgetRoleRequest);
             const localVarPath = `/projects/{projectId}/phase-budget-roles/{phaseBudgetRoleId}`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{phaseBudgetRoleId}', encodeURIComponent(String(phaseBudgetRoleId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10153,18 +10153,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateProjectPhaseBudgetRoleRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateProjectPhaseBudgetRoleRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10180,18 +10180,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectRoleRate: async (projectId, projectRateId, acceptVersion, updateProjectRoleRateRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectRoleRate', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectRoleRate', 'projectId', projectId);
             // verify required parameter 'projectRateId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectRoleRate', 'projectRateId', projectRateId);
+            (0, common_js_1.assertParamExists)('updateProjectRoleRate', 'projectRateId', projectRateId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectRoleRate', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectRoleRate', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateProjectRoleRateRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectRoleRate', 'updateProjectRoleRateRequest', updateProjectRoleRateRequest);
+            (0, common_js_1.assertParamExists)('updateProjectRoleRate', 'updateProjectRoleRateRequest', updateProjectRoleRateRequest);
             const localVarPath = `/projects/{projectId}/project-rates/{projectRateId}/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)))
                 .replace('{projectRateId}', encodeURIComponent(String(projectRateId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10201,18 +10201,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateProjectRoleRateRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateProjectRoleRateRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10227,15 +10227,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectSelectCustomField: async (projectId, acceptVersion, updatePersonSelectCustomFieldRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectSelectCustomField', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectSelectCustomField', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectSelectCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectSelectCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePersonSelectCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectSelectCustomField', 'updatePersonSelectCustomFieldRequest', updatePersonSelectCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updateProjectSelectCustomField', 'updatePersonSelectCustomFieldRequest', updatePersonSelectCustomFieldRequest);
             const localVarPath = `/projects/{projectId}/custom-fields/select/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10245,18 +10245,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonSelectCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePersonSelectCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10271,15 +10271,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectTag: async (projectTagId, acceptVersion, updatePeopleTagRequest, options = {}) => {
             // verify required parameter 'projectTagId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectTag', 'projectTagId', projectTagId);
+            (0, common_js_1.assertParamExists)('updateProjectTag', 'projectTagId', projectTagId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectTag', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectTag', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePeopleTagRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectTag', 'updatePeopleTagRequest', updatePeopleTagRequest);
+            (0, common_js_1.assertParamExists)('updateProjectTag', 'updatePeopleTagRequest', updatePeopleTagRequest);
             const localVarPath = `/project-tags/{projectTagId}`
                 .replace('{projectTagId}', encodeURIComponent(String(projectTagId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10289,18 +10289,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePeopleTagRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePeopleTagRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10315,15 +10315,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectTextCustomField: async (projectId, acceptVersion, updatePersonTextCustomFieldRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectTextCustomField', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectTextCustomField', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectTextCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectTextCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updatePersonTextCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectTextCustomField', 'updatePersonTextCustomFieldRequest', updatePersonTextCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updateProjectTextCustomField', 'updatePersonTextCustomFieldRequest', updatePersonTextCustomFieldRequest);
             const localVarPath = `/projects/{projectId}/custom-fields/text/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10333,18 +10333,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updatePersonTextCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updatePersonTextCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10359,15 +10359,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateProjectTimesheetLock: async (projectId, acceptVersion, updateProjectTimesheetLockRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectTimesheetLock', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('updateProjectTimesheetLock', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectTimesheetLock', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateProjectTimesheetLock', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateProjectTimesheetLockRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateProjectTimesheetLock', 'updateProjectTimesheetLockRequest', updateProjectTimesheetLockRequest);
+            (0, common_js_1.assertParamExists)('updateProjectTimesheetLock', 'updateProjectTimesheetLockRequest', updateProjectTimesheetLockRequest);
             const localVarPath = `/projects/{projectId}/timesheet-lock/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10377,18 +10377,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateProjectTimesheetLockRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateProjectTimesheetLockRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10403,15 +10403,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateRateCard: async (rateCardId, acceptVersion, updateRateCardRequest, options = {}) => {
             // verify required parameter 'rateCardId' is not null or undefined
-            (0, common_1.assertParamExists)('updateRateCard', 'rateCardId', rateCardId);
+            (0, common_js_1.assertParamExists)('updateRateCard', 'rateCardId', rateCardId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateRateCard', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateRateCard', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateRateCardRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateRateCard', 'updateRateCardRequest', updateRateCardRequest);
+            (0, common_js_1.assertParamExists)('updateRateCard', 'updateRateCardRequest', updateRateCardRequest);
             const localVarPath = `/rate-cards/{rateCardId}`
                 .replace('{rateCardId}', encodeURIComponent(String(rateCardId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10421,18 +10421,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateRateCardRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateRateCardRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10447,15 +10447,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateRole: async (roleId, acceptVersion, updateRoleRequest, options = {}) => {
             // verify required parameter 'roleId' is not null or undefined
-            (0, common_1.assertParamExists)('updateRole', 'roleId', roleId);
+            (0, common_js_1.assertParamExists)('updateRole', 'roleId', roleId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateRole', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateRole', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateRoleRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateRole', 'updateRoleRequest', updateRoleRequest);
+            (0, common_js_1.assertParamExists)('updateRole', 'updateRoleRequest', updateRoleRequest);
             const localVarPath = `/roles/{roleId}`
                 .replace('{roleId}', encodeURIComponent(String(roleId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10465,18 +10465,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateRoleRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateRoleRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10491,15 +10491,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateSelectCustomField: async (selectFieldId, acceptVersion, updateCheckboxCustomFieldRequest, options = {}) => {
             // verify required parameter 'selectFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('updateSelectCustomField', 'selectFieldId', selectFieldId);
+            (0, common_js_1.assertParamExists)('updateSelectCustomField', 'selectFieldId', selectFieldId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateSelectCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateSelectCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateCheckboxCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateSelectCustomField', 'updateCheckboxCustomFieldRequest', updateCheckboxCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updateSelectCustomField', 'updateCheckboxCustomFieldRequest', updateCheckboxCustomFieldRequest);
             const localVarPath = `/custom-fields/select/{selectFieldId}`
                 .replace('{selectFieldId}', encodeURIComponent(String(selectFieldId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10509,18 +10509,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10536,18 +10536,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateSelectCustomFieldOption: async (selectFieldId, selectOptionId, acceptVersion, updateSelectCustomFieldOptionRequest, options = {}) => {
             // verify required parameter 'selectFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('updateSelectCustomFieldOption', 'selectFieldId', selectFieldId);
+            (0, common_js_1.assertParamExists)('updateSelectCustomFieldOption', 'selectFieldId', selectFieldId);
             // verify required parameter 'selectOptionId' is not null or undefined
-            (0, common_1.assertParamExists)('updateSelectCustomFieldOption', 'selectOptionId', selectOptionId);
+            (0, common_js_1.assertParamExists)('updateSelectCustomFieldOption', 'selectOptionId', selectOptionId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateSelectCustomFieldOption', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateSelectCustomFieldOption', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateSelectCustomFieldOptionRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateSelectCustomFieldOption', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
+            (0, common_js_1.assertParamExists)('updateSelectCustomFieldOption', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
             const localVarPath = `/custom-fields/select/{selectFieldId}/options/{selectOptionId}`
                 .replace('{selectFieldId}', encodeURIComponent(String(selectFieldId)))
                 .replace('{selectOptionId}', encodeURIComponent(String(selectOptionId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10557,18 +10557,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10583,15 +10583,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateSkill: async (skillId, acceptVersion, updateSelectCustomFieldOptionRequest, options = {}) => {
             // verify required parameter 'skillId' is not null or undefined
-            (0, common_1.assertParamExists)('updateSkill', 'skillId', skillId);
+            (0, common_js_1.assertParamExists)('updateSkill', 'skillId', skillId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateSkill', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateSkill', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateSelectCustomFieldOptionRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateSkill', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
+            (0, common_js_1.assertParamExists)('updateSkill', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
             const localVarPath = `/skills/{skillId}`
                 .replace('{skillId}', encodeURIComponent(String(skillId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10601,18 +10601,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10627,15 +10627,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateTeam: async (teamId, acceptVersion, updateSelectCustomFieldOptionRequest, options = {}) => {
             // verify required parameter 'teamId' is not null or undefined
-            (0, common_1.assertParamExists)('updateTeam', 'teamId', teamId);
+            (0, common_js_1.assertParamExists)('updateTeam', 'teamId', teamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateTeam', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateTeam', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateSelectCustomFieldOptionRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateTeam', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
+            (0, common_js_1.assertParamExists)('updateTeam', 'updateSelectCustomFieldOptionRequest', updateSelectCustomFieldOptionRequest);
             const localVarPath = `/teams/{teamId}/`
                 .replace('{teamId}', encodeURIComponent(String(teamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10645,18 +10645,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateSelectCustomFieldOptionRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10671,15 +10671,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateTextCustomField: async (textFieldId, acceptVersion, updateCheckboxCustomFieldRequest, options = {}) => {
             // verify required parameter 'textFieldId' is not null or undefined
-            (0, common_1.assertParamExists)('updateTextCustomField', 'textFieldId', textFieldId);
+            (0, common_js_1.assertParamExists)('updateTextCustomField', 'textFieldId', textFieldId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateTextCustomField', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateTextCustomField', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateCheckboxCustomFieldRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateTextCustomField', 'updateCheckboxCustomFieldRequest', updateCheckboxCustomFieldRequest);
+            (0, common_js_1.assertParamExists)('updateTextCustomField', 'updateCheckboxCustomFieldRequest', updateCheckboxCustomFieldRequest);
             const localVarPath = `/custom-fields/text/{textFieldId}`
                 .replace('{textFieldId}', encodeURIComponent(String(textFieldId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10689,18 +10689,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateCheckboxCustomFieldRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10715,15 +10715,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateUser: async (userId, acceptVersion, updateUserRequest, options = {}) => {
             // verify required parameter 'userId' is not null or undefined
-            (0, common_1.assertParamExists)('updateUser', 'userId', userId);
+            (0, common_js_1.assertParamExists)('updateUser', 'userId', userId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateUser', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateUser', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateUserRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateUser', 'updateUserRequest', updateUserRequest);
+            (0, common_js_1.assertParamExists)('updateUser', 'updateUserRequest', updateUserRequest);
             const localVarPath = `/users/{userId}`
                 .replace('{userId}', encodeURIComponent(String(userId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10733,18 +10733,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateUserRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateUserRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10759,15 +10759,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         updateWorkstream: async (workstreamId, acceptVersion, updateWorkstreamRequest, options = {}) => {
             // verify required parameter 'workstreamId' is not null or undefined
-            (0, common_1.assertParamExists)('updateWorkstream', 'workstreamId', workstreamId);
+            (0, common_js_1.assertParamExists)('updateWorkstream', 'workstreamId', workstreamId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('updateWorkstream', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('updateWorkstream', 'acceptVersion', acceptVersion);
             // verify required parameter 'updateWorkstreamRequest' is not null or undefined
-            (0, common_1.assertParamExists)('updateWorkstream', 'updateWorkstreamRequest', updateWorkstreamRequest);
+            (0, common_js_1.assertParamExists)('updateWorkstream', 'updateWorkstreamRequest', updateWorkstreamRequest);
             const localVarPath = `/workstreams/{workstreamId}/`
                 .replace('{workstreamId}', encodeURIComponent(String(workstreamId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10777,18 +10777,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(updateWorkstreamRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(updateWorkstreamRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10803,15 +10803,15 @@ const DefaultApiAxiosParamCreator = function (configuration) {
          */
         upsertProjectPhaseBudgetRolesBulk: async (projectId, acceptVersion, upsertProjectPhaseBudgetRolesBulkRequest, options = {}) => {
             // verify required parameter 'projectId' is not null or undefined
-            (0, common_1.assertParamExists)('upsertProjectPhaseBudgetRolesBulk', 'projectId', projectId);
+            (0, common_js_1.assertParamExists)('upsertProjectPhaseBudgetRolesBulk', 'projectId', projectId);
             // verify required parameter 'acceptVersion' is not null or undefined
-            (0, common_1.assertParamExists)('upsertProjectPhaseBudgetRolesBulk', 'acceptVersion', acceptVersion);
+            (0, common_js_1.assertParamExists)('upsertProjectPhaseBudgetRolesBulk', 'acceptVersion', acceptVersion);
             // verify required parameter 'upsertProjectPhaseBudgetRolesBulkRequest' is not null or undefined
-            (0, common_1.assertParamExists)('upsertProjectPhaseBudgetRolesBulk', 'upsertProjectPhaseBudgetRolesBulkRequest', upsertProjectPhaseBudgetRolesBulkRequest);
+            (0, common_js_1.assertParamExists)('upsertProjectPhaseBudgetRolesBulk', 'upsertProjectPhaseBudgetRolesBulkRequest', upsertProjectPhaseBudgetRolesBulkRequest);
             const localVarPath = `/projects/{projectId}/phase-budget-roles/bulk/`
                 .replace('{projectId}', encodeURIComponent(String(projectId)));
             // use dummy base URL string because the URL constructor only accepts absolute URLs.
-            const localVarUrlObj = new URL(localVarPath, common_1.DUMMY_BASE_URL);
+            const localVarUrlObj = new URL(localVarPath, common_js_1.DUMMY_BASE_URL);
             let baseOptions;
             if (configuration) {
                 baseOptions = configuration.baseOptions;
@@ -10821,18 +10821,18 @@ const DefaultApiAxiosParamCreator = function (configuration) {
             const localVarQueryParameter = {};
             // authentication bearerAuth required
             // http bearer authentication required
-            await (0, common_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
+            await (0, common_js_1.setBearerAuthToObject)(localVarHeaderParameter, configuration);
             localVarHeaderParameter['Content-Type'] = 'application/json';
             localVarHeaderParameter['Accept'] = 'application/json';
             if (acceptVersion != null) {
                 localVarHeaderParameter['accept-version'] = String(acceptVersion);
             }
-            (0, common_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
+            (0, common_js_1.setSearchParams)(localVarUrlObj, localVarQueryParameter);
             let headersFromBaseOptions = baseOptions && baseOptions.headers ? baseOptions.headers : {};
             localVarRequestOptions.headers = Object.assign(Object.assign(Object.assign({}, localVarHeaderParameter), headersFromBaseOptions), options.headers);
-            localVarRequestOptions.data = (0, common_1.serializeDataIfNeeded)(upsertProjectPhaseBudgetRolesBulkRequest, localVarRequestOptions, configuration);
+            localVarRequestOptions.data = (0, common_js_1.serializeDataIfNeeded)(upsertProjectPhaseBudgetRolesBulkRequest, localVarRequestOptions, configuration);
             return {
-                url: (0, common_1.toPathString)(localVarUrlObj),
+                url: (0, common_js_1.toPathString)(localVarUrlObj),
                 options: localVarRequestOptions,
             };
         },
@@ -10859,8 +10859,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.addPeopleToSkill(skillId, acceptVersion, addPeopleToSkillRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.addPeopleToSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.addPeopleToSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -10876,8 +10876,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.addPersonSkill(personId, acceptVersion, addPersonSkillRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.addPersonSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.addPersonSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -10893,8 +10893,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.addPersonToProject(personId, acceptVersion, addPersonToProjectRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.addPersonToProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.addPersonToProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * This endpoint is deprecated. You may assign the person to a team using the `PATCH /people/:personId/` endpoint.
@@ -10911,8 +10911,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.addPersonToTeam(personId, acceptVersion, addPersonToTeamRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.addPersonToTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.addPersonToTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -10928,8 +10928,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.addPlaceholderSkill(placeholderId, acceptVersion, addPlaceholderSkillRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.addPlaceholderSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.addPlaceholderSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -10945,8 +10945,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.addPlaceholderToTeam(placeholderId, acceptVersion, addPersonToTeamRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.addPlaceholderToTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.addPlaceholderToTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -10962,8 +10962,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.addProjectTagToProject(projectTagId, projectId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.addProjectTagToProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.addProjectTagToProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -10979,8 +10979,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.addWorkstreamToProject(projectId, workstreamId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.addWorkstreamToProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.addWorkstreamToProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -10996,8 +10996,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.allocateViewToUser(userId, viewId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.allocateViewToUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.allocateViewToUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11013,8 +11013,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.convertLegacyId(model, legacyId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.convertLegacyId']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.convertLegacyId']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Actuals are matched on date, project, person, role, and workstream. Minutes values represent the total time for the day and overwrite any previous actual with the same `date`, `projectId`, `personId`, `roleId`, and `workstreamId`. When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
@@ -11029,8 +11029,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createActual(acceptVersion, actualInput, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createActual']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createActual']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Create or overwrite up to 100 \'actuals\' in a single API call. Each actual is matched on date, project, person, role, and workstream, and its minutes overwrite any previous actual for that combination. [Learn more](https://developer.runn.io/docs/actuals-notes).
@@ -11045,8 +11045,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createActualsBulk(acceptVersion, createActualsBulkRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createActualsBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createActualsBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Creates a new assignment covering every working day between `startDate` and `endDate`, and returns it in an array. The same `minutesPerDay` applies to each of those days, and is never derived from the person\'s contract. For people, `minutesPerDay` must be between 0 and 1440; placeholders can go up to 99999999. [Learn more](https://developer.runn.io/docs/assignments).
@@ -11061,8 +11061,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createAssignment(acceptVersion, createAssignmentRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createAssignment']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createAssignment']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11077,8 +11077,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createCheckboxCustomField(acceptVersion, createCheckboxCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createCheckboxCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createCheckboxCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11093,8 +11093,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createClient(acceptVersion, clientInput, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createClient']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createClient']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Create up to 100 \'clients\' in a single API call. [Learn more](https://developer.runn.io/docs/clients-notes).
@@ -11109,8 +11109,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createClientsBulk(acceptVersion, createClientsBulkRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createClientsBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createClientsBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11125,8 +11125,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createContract(acceptVersion, createContractRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11141,8 +11141,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createDateCustomField(acceptVersion, createDateCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11157,8 +11157,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createInvitation(acceptVersion, createInvitationRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createInvitation']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createInvitation']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *  #### Create or Update  This endpoint may return an existing time off if the new time off is a subset of an existing one.  #### Automatic Merging  If one or more existing time offs overlap with the specified start/end date, they will be automatically merged.  #### Partial Time Offs  If the `minutesPerDay` field is provided, automatic merging will only occur if any overlapping time off has the same `minutesPerDay` value. If the `minutesPerDay` value differs, the request will fail.
@@ -11173,8 +11173,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createLeaveTimeOff(acceptVersion, timeOffLeaveInput, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createLeaveTimeOff']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createLeaveTimeOff']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *  #### Create or Update  This endpoint may return existing time offs if the new time off is a subset of an existing one.  #### Automatic Merging  If one or more existing time offs overlap with the specified start/end date, they will be automatically merged.  #### Partial Time Offs  If the `minutesPerDay` field is provided, automatic merging will only occur if any overlapping time off has the same `minutesPerDay` value. If the `minutesPerDay` value differs, the request will fail.
@@ -11189,8 +11189,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createLeaveTimeOffsBulk(acceptVersion, createLeaveTimeOffsBulkRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createLeaveTimeOffsBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createLeaveTimeOffsBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Defaults creator to \'API\' user
@@ -11206,8 +11206,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createNoteForProject(projectId, acceptVersion, createNoteForProjectRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createNoteForProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createNoteForProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Adds every skill in the list or none: if one entry names a person or skill that doesn\'t exist, or a skill the person already has, nothing is added and the error names the entries. Use it for one person and one skill, or to give several people a skill in one request.
@@ -11222,8 +11222,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createPeopleSkills(acceptVersion, createPeopleSkillsRequestInner, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createPeopleSkills']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createPeopleSkills']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11238,8 +11238,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createPeopleTag(acceptVersion, updateSelectCustomFieldOptionRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createPeopleTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createPeopleTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Also creates a new contract for the person
@@ -11254,8 +11254,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createPerson(acceptVersion, createPersonRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createPerson']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createPerson']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11271,8 +11271,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createPersonContract(personId, acceptVersion, contractInput, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createPersonContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createPersonContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Also creates a contract that defaults to the role cost. Please note that placeholders that are not assigned to a project will be deleted within 24 hours.
@@ -11287,8 +11287,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createPlaceholder(acceptVersion, createPlaceholderRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createPlaceholder']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createPlaceholder']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11303,8 +11303,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createProject(acceptVersion, createProjectRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Create a project budget role for a project. You cannot create a              project budget role using estimated budget if a project rate does              not exist for the role because the project rate is used to set              the estimatedMinutes.
@@ -11320,8 +11320,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createProjectBudgetRole(projectId, acceptVersion, createProjectBudgetRoleRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProjectBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createProjectBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11337,8 +11337,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createProjectMilestone(projectId, acceptVersion, createProjectMilestoneRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProjectMilestone']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createProjectMilestone']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11354,8 +11354,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createProjectOtherExpense(projectId, acceptVersion, projectOtherExpense, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProjectOtherExpense']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createProjectOtherExpense']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Person requests are used to request a placeholder role be filled with a person in the account or to request a new person be hired. This endpoint can be used to create a new person request.
@@ -11371,8 +11371,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createProjectPersonRequest(projectId, acceptVersion, createProjectPersonRequestRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProjectPersonRequest']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createProjectPersonRequest']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11388,8 +11388,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createProjectPhase(projectId, acceptVersion, createProjectPhaseRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Budget minutes, or an amount, for a role on a phase of a project, or on its \'No Phase\' budget with a null phaseId. A second budget for the same phase and role is a conflict: update it instead. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
@@ -11405,8 +11405,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createProjectPhaseBudgetRole(projectId, acceptVersion, createProjectPhaseBudgetRoleRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Set a role\'s rate on the project, overriding the rate card. 409 if it has one. A role not yet on the project is added to it, with no hours, so the app lists the rate.
@@ -11422,8 +11422,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createProjectRate(projectId, acceptVersion, createProjectRateRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProjectRate']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createProjectRate']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11438,8 +11438,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createProjectTag(acceptVersion, updateSelectCustomFieldOptionRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createProjectTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createProjectTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11454,8 +11454,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createRateCard(acceptVersion, createRateCardRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createRateCard']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createRateCard']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11470,8 +11470,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createRole(acceptVersion, createRoleRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11486,8 +11486,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createSelectCustomField(acceptVersion, createSelectCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createSelectCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createSelectCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11503,8 +11503,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createSelectCustomFieldOption(selectFieldId, acceptVersion, updateSelectCustomFieldOptionRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createSelectCustomFieldOption']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createSelectCustomFieldOption']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11519,8 +11519,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createSkill(acceptVersion, updateSelectCustomFieldOptionRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11535,8 +11535,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createTeam(acceptVersion, updateSelectCustomFieldOptionRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11551,8 +11551,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createTextCustomField(acceptVersion, createCheckboxCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createTextCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createTextCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11567,8 +11567,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.createWorkstream(acceptVersion, updateSelectCustomFieldOptionRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.createWorkstream']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.createWorkstream']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Deletes the actual record identified by the provided unique identifier `actualId`. This operation is irreversible and removes the actual record from the system.
@@ -11583,8 +11583,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteActual(actualId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteActual']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteActual']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11599,8 +11599,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteAssignment(assignmentId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteAssignment']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteAssignment']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11615,8 +11615,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteCheckboxCustomField(checkboxFieldId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteCheckboxCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteCheckboxCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11631,8 +11631,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteContract(contractId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11647,8 +11647,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteDateCustomField(dateFieldId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11663,8 +11663,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteInvitation(invitationId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteInvitation']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteInvitation']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11679,8 +11679,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteLeaveTimeOff(timeOffId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteLeaveTimeOff']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteLeaveTimeOff']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11695,8 +11695,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteLeaveTimeOffsBulk(acceptVersion, deleteLeaveTimeOffsBulkRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteLeaveTimeOffsBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteLeaveTimeOffsBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11712,8 +11712,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deletePeopleSkill(personId, skillId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deletePeopleSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deletePeopleSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11728,8 +11728,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deletePeopleTag(peopleTagId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deletePeopleTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deletePeopleTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Delete a person or placeholder by their ID; fails when person has existing assignments or actuals to preserve           historical reports. Override this behaviour by using the force query flag.
@@ -11745,8 +11745,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deletePerson(force, personId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deletePerson']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deletePerson']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11762,8 +11762,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deletePersonContract(personId, contractId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deletePersonContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deletePersonContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Delete a project by id. You cannot delete a project that has any actuals or assignments.
@@ -11778,8 +11778,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProject(projectId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Delete a project budget role for a project. You cannot delete a              project budget role if it is implicitly created from a project membership.
@@ -11795,8 +11795,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectBudgetRole(projectId, roleId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteProjectBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11812,8 +11812,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectMilestone(projectId, milestoneId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectMilestone']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteProjectMilestone']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11829,8 +11829,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectOtherExpense(projectId, otherExpenseId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectOtherExpense']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteProjectOtherExpense']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11846,8 +11846,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectPhase(projectId, phaseId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Remove the budget for a role on a phase. The role stays on the project. Needs the account\'s plan to include Phase Financials, else 403.
@@ -11863,8 +11863,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectPhaseBudgetRole(projectId, phaseBudgetRoleId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Remove several phase budget roles of a project in one call. Every id must be a phase budget role of the project, or nothing is removed and a 404 lists every id that isn\'t. The roles stay on the project. Needs the account\'s plan to include Phase Financials, else 403.
@@ -11880,8 +11880,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectPhaseBudgetRolesBulk(projectId, acceptVersion, deleteProjectPhaseBudgetRolesBulkRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectPhaseBudgetRolesBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteProjectPhaseBudgetRolesBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * The role falls back to the rate card. 409 if people on the project have the role.
@@ -11897,8 +11897,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteProjectRate(projectId, projectRateId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteProjectRate']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteProjectRate']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Rate cards that are internal, standard, or have projects cannot be deleted
@@ -11913,8 +11913,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteRateCard(rateCardId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteRateCard']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteRateCard']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11929,8 +11929,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteRosteredTimeOff(timeOffId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteRosteredTimeOff']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteRosteredTimeOff']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11945,8 +11945,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteSelectCustomField(selectFieldId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteSelectCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteSelectCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11962,8 +11962,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteSelectCustomFieldOption(selectFieldId, selectOptionId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteSelectCustomFieldOption']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteSelectCustomFieldOption']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11978,8 +11978,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteSkill(skillId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -11994,8 +11994,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteTeam(teamId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12010,8 +12010,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteTextCustomField(textFieldId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteTextCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteTextCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12026,8 +12026,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteUser(userId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12042,8 +12042,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.deleteWorkstream(workstreamId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.deleteWorkstream']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.deleteWorkstream']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12058,8 +12058,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getClient(clientId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getClient']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getClient']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Get information about the currently authenticated token and the account it acts on.
@@ -12073,8 +12073,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getCurrentUser(acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getCurrentUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getCurrentUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12089,8 +12089,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getHolidayGroup(holidayGroupId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getHolidayGroup']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getHolidayGroup']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12105,8 +12105,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getLeaveTimeOff(timeOffId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getLeaveTimeOff']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getLeaveTimeOff']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12121,8 +12121,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getPeopleTag(peopleTagId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getPeopleTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getPeopleTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12137,8 +12137,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getPerson(personId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getPerson']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getPerson']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12153,8 +12153,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getPersonCurrentContract(personId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getPersonCurrentContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getPersonCurrentContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * This endpoint is deprecated. You may view the current team for a person using the `GET /people/:personId/` endpoint.
@@ -12172,8 +12172,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getPersonCurrentTeam(personId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getPersonCurrentTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getPersonCurrentTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12192,8 +12192,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getPersonHoursReport(personId, acceptVersion, cursor, limit, startDate, endDate, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getPersonHoursReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getPersonHoursReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Get a report for a person containing data from the People Overview Report. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
@@ -12210,8 +12210,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getPersonReport(personId, acceptVersion, startDate, periodType, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getPersonReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getPersonReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12226,8 +12226,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getProject(projectId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12243,8 +12243,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getProjectBudgetRole(projectId, roleId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProjectBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getProjectBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12263,8 +12263,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getProjectHoursReport(projectId, acceptVersion, cursor, limit, startDate, endDate, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProjectHoursReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getProjectHoursReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12280,8 +12280,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getProjectPersonRequest(projectId, personRequestId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProjectPersonRequest']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getProjectPersonRequest']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12297,8 +12297,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getProjectPhase(projectId, phaseId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Get the budget for a role on a phase of a project, or on its \'No Phase\' budget when phaseId is null. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
@@ -12314,8 +12314,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getProjectPhaseBudgetRole(projectId, phaseBudgetRoleId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Get a report for a project containing data from the Project Overview Report. Tentative projects are included: as in the in-app report, hours scheduled before today are treated as not having materialised and are excluded from a tentative project\'s metrics, while actuals logged before today still count. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
@@ -12332,8 +12332,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getProjectReport(projectId, acceptVersion, startDate, periodType, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProjectReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getProjectReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12348,8 +12348,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getProjectTag(projectTagId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProjectTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getProjectTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * This feature currently in beta and only available to selected customers.
@@ -12364,8 +12364,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getProjectTimesheetLock(projectId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProjectTimesheetLock']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getProjectTimesheetLock']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12380,8 +12380,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getProjectTotalsReport(projectId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProjectTotalsReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getProjectTotalsReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12397,8 +12397,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getProjectWorkstream(projectId, workstreamId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getProjectWorkstream']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getProjectWorkstream']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12413,8 +12413,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getRateCard(rateCardId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getRateCard']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getRateCard']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12429,8 +12429,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getRole(roleId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12445,8 +12445,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getSkill(skillId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12461,8 +12461,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getTeam(teamId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12477,8 +12477,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getUser(userId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12493,8 +12493,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.getWorkstream(workstreamId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.getWorkstream']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.getWorkstream']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12520,8 +12520,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listActuals(acceptVersion, cursor, limit, includeTotal, sortBy, order, minDate, maxDate, projectId, roleId, personId, workstreamId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listActuals']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listActuals']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Get a list of assignments, paginated. [Learn more](https://developer.runn.io/docs/assignments).
@@ -12546,8 +12546,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listAssignments(acceptVersion, cursor, limit, includeTotal, sortBy, order, personId, roleId, projectId, startDate, endDate, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listAssignments']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listAssignments']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List budget roles across all projects, or only those of the projects in `projectId`.
@@ -12565,8 +12565,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listBudgetRoles(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12583,8 +12583,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listCheckboxCustomFields(acceptVersion, cursor, limit, model, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listCheckboxCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listCheckboxCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12603,8 +12603,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listClientProjects(includeArchived, clientId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listClientProjects']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listClientProjects']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12624,8 +12624,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listClients(sortBy, acceptVersion, name, order, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listClients']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listClients']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List contracts across all people, or only those of the people in `personId`.
@@ -12645,8 +12645,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listContracts(sortBy, acceptVersion, cursor, limit, personId, modifiedAfter, order, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listContracts']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listContracts']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12663,8 +12663,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listDateCustomFields(acceptVersion, cursor, limit, model, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listDateCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listDateCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Get a list of events that have occurred. Expand the RESPONSES (200) panel below to see supported events. Test accounts are not supported. More events will be added in the future.
@@ -12683,8 +12683,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listEvents(acceptVersion, cursor, limit, eventType, occurredAfter, orderBy, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listEvents']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listEvents']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12701,8 +12701,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listHolidayGroupHolidays(holidayGroupId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listHolidayGroupHolidays']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listHolidayGroupHolidays']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12720,8 +12720,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listHolidayGroups(acceptVersion, cursor, limit, sortBy, order, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listHolidayGroups']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listHolidayGroups']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12741,8 +12741,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listHolidayTimeOffs(sortBy, acceptVersion, cursor, limit, order, personId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listHolidayTimeOffs']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listHolidayTimeOffs']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Get a list of invitations. Does not contain the invitation token for security reasons
@@ -12760,8 +12760,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listInvitations(acceptVersion, cursor, limit, sortBy, order, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listInvitations']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listInvitations']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12784,8 +12784,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listLeaveTimeOffs(sortBy, acceptVersion, cursor, limit, includeTotal, order, personId, startDate, endDate, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listLeaveTimeOffs']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listLeaveTimeOffs']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List milestones across all projects, or only those of the projects in `projectId`. Milestones of template projects are left out unless `projectId` names the template.
@@ -12805,8 +12805,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listMilestones(acceptVersion, cursor, limit, projectId, startDate, endDate, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listMilestones']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listMilestones']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12824,8 +12824,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listNotesForProject(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listNotesForProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listNotesForProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List other expenses across all projects, or only those of the projects in `projectId`.
@@ -12843,8 +12843,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listOtherExpenses(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listOtherExpenses']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listOtherExpenses']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12874,8 +12874,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPeople(includeArchived, acceptVersion, cursor, limit, includeTotal, sortBy, order, query, includePlaceholders, projectId, teamId, skillId, email, firstName, lastName, modifiedAfter, externalId, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPeople']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPeople']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List current contracts across all people, or only those of the people in `personId`. A person with no contract covering today has no row.
@@ -12893,8 +12893,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPeopleCurrentContracts(acceptVersion, cursor, limit, personId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPeopleCurrentContracts']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPeopleCurrentContracts']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List all custom fields across all people
@@ -12911,8 +12911,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPeopleCustomFields(acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPeopleCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPeopleCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List all person notes across all people
@@ -12929,8 +12929,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPeopleNotes(acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPeopleNotes']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPeopleNotes']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12950,8 +12950,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPeopleSkills(acceptVersion, cursor, limit, personId, skillId, includePlaceholders, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPeopleSkills']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPeopleSkills']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12970,8 +12970,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPeopleTags(acceptVersion, cursor, limit, sortBy, order, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPeopleTags']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPeopleTags']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -12991,8 +12991,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonActuals(personId, acceptVersion, cursor, limit, projectId, roleId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonActuals']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPersonActuals']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13014,8 +13014,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonAssignments(personId, acceptVersion, cursor, limit, projectId, roleId, startDate, endDate, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonAssignments']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPersonAssignments']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13033,8 +13033,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonContracts(personId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonContracts']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPersonContracts']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13051,8 +13051,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonHolidays(personId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonHolidays']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPersonHolidays']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13069,8 +13069,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonLeave(personId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonLeave']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPersonLeave']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13087,8 +13087,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonProjects(personId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonProjects']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPersonProjects']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * The People report\'s Overview figures, from the same calculation as the People report (new) in the app. With startDate and endDate, the figures come in one period that is exactly the range, or with periodType, the range widened to whole weeks, months or quarters, one period each. Without startDate and endDate, they come in the periods the app\'s period picker opens on: four months from the month today is in, four quarters from the quarter today is in with periodType quarterly, or five weeks from the week holding the 1st of the month today is in with periodType weekly, so late in a month today can be after the last week. Near the start or end of a month, today in UTC can be in a different month from the caller\'s today, so a caller sending no range should send its own today, and the same one on every page: a walk that crosses midnight at the end of a month would otherwise switch periods part way through. With groupBy=personName,projectName, each person or placeholder also comes with the figures under them, for each project, in children. Lists the account\'s active people, and its active placeholders that have a contract and an assignment on a project that isn\'t a template, starting by the last period\'s end and ending no earlier than today or the first period\'s start, whichever is later, so it lists no placeholders when the last period ends before today. Unless includeArchived=false, it also lists archived people with work from the first period\'s start on, and archived placeholders that have that contract and assignment. includePlaceholders=false leaves out every placeholder, archived or not. includeArchived and includePlaceholders both default to true. On /reports/projects, includeArchived defaults to false. teamId, tagId, managerId, contractRoleId and contractEmploymentType choose which of them are listed: a person or placeholder must match every one of them sent, and one of the values sent for each is enough. When contractRoleId and contractEmploymentType are both sent, the rule for the two together, below, also applies. teamId keeps only those of them in the teams sent, and tagId those that hold one of the tags sent. managerId keeps those whose own managers include one of the users sent, and on an account with people team permissions turned on, also people, not placeholders, in a team whose people one of them manages. contractRoleId keeps those with a contract in one of the roles sent on the days the periods cover, then counts their hours, money, capacity and time off only on those contracts\' days, and lists only those contracts on their rows. contractEmploymentType does the same for people with a contract of the employment types sent. A placeholder matches it on the placeholder value alone, whatever days its contracts cover, and its figures then count only on the days of its contracts, or with contractRoleId, of its contracts in the roles sent. When both are sent, a person with a contract that matches both is listed only when one such contract overlaps the days the periods cover, and then every contract that matches both, at any date, counts. A person with no contract that matches both is listed, as in the app, when a contract in a role sent and another of a type sent overlap those days, but with no contracts and 0 hours, money, capacity and time off. With ids, lists the account\'s people and placeholders asked for, archived ones included, each with a row even when they have no work; ids that aren\'t the account\'s people or placeholders are left out, and includeArchived, includePlaceholders, teamId, tagId, managerId, contractRoleId and contractEmploymentType can\'t be sent with ids, but includeTentativeWork can. Time on tentative projects counts, as it does in the app\'s People report (new) with tentative projects turned on, unless includeTentativeWork=false leaves it out; on a tentative project a day before today counts only its logged hours. With includeTentativeWork=false, a placeholder left with no counted work in the periods can get no row, even when asked for with ids, as in the app\'s People report (new), so a page can have fewer rows than limit, or none, and still have a nextCursor. With includeTentativeWork=false and any of includeArchived=false, teamId, tagId, managerId, contractRoleId and contractEmploymentType sent, a placeholder is also listed only when it\'s a project member of a confirmed project that isn\'t a template, archived or not, as in the app\'s People report (new). Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived and includePlaceholders count as one each when sent, and includeTentativeWork doesn\'t count. Reports for one account wait their turn, together with /reports/projects: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/people/{personId}, which uses an older calculation, rounds, and takes startDate as the first day of a periodType period rather than one end of a range. Here totalUtilization and billableUtilization aren\'t rounded, and are null rather than 0 when there\'s no effective capacity. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
@@ -13119,8 +13119,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonReports(acceptVersion, cursor, limit, ids, today, startDate, endDate, periodType, groupBy, fields, includeArchived, includePlaceholders, teamId, tagId, managerId, contractRoleId, contractEmploymentType, includeTentativeWork, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonReports']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPersonReports']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List person requests across all projects, or only those of the projects in `projectId`.
@@ -13138,8 +13138,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonRequests(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonRequests']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPersonRequests']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13156,8 +13156,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonRosteredTimeOffs(personId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonRosteredTimeOffs']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPersonRosteredTimeOffs']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13175,8 +13175,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPersonSkills(personId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPersonSkills']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPersonSkills']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List the budget for each role on each phase, across all projects or only those in `projectId`. Template projects are left out. A null phaseId is the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. `modifiedAfter` matches a change to estimatedMinutes, but a rate change moves estimatedBudget without moving `updatedAt`. Needs the account\'s plan to include Phase Financials, else 403.
@@ -13195,8 +13195,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPhaseBudgetRoles(acceptVersion, cursor, limit, projectId, phaseId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPhaseBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPhaseBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List phases across all projects, or only those of the projects in `projectId`. Phases of template projects are left out.
@@ -13214,8 +13214,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPhases(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPhases']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPhases']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Note: The /people/_* endpoints also allows getting information on placeholders when using the `includePlaceholders` query parameter.
@@ -13234,8 +13234,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listPlaceholders(acceptVersion, cursor, limit, sortBy, order, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listPlaceholders']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listPlaceholders']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13255,8 +13255,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectActuals(projectId, acceptVersion, cursor, limit, personId, roleId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectActuals']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectActuals']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13278,8 +13278,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectAssignments(projectId, acceptVersion, cursor, limit, personId, roleId, startDate, endDate, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectAssignments']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectAssignments']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13297,8 +13297,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectBudgetRoles(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List all custom fields across all projects
@@ -13315,8 +13315,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectCustomFields(acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * This endpoint excludes changes for when people are removed from a project. A person has one row for each role and workstream they hold on a project. Filter by `projectId` to get the roles of the people on one project.
@@ -13334,8 +13334,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectMembers(acceptVersion, cursor, limit, modifiedAfter, projectId, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectMembers']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectMembers']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13355,8 +13355,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectMilestones(projectId, acceptVersion, cursor, limit, startDate, endDate, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectMilestones']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectMilestones']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List project notes across all projects, or only those of the projects in `projectId`.
@@ -13374,8 +13374,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectNotes(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectNotes']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectNotes']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13393,8 +13393,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectOtherExpenses(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectOtherExpenses']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectOtherExpenses']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13412,8 +13412,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectPeople(includeArchived, projectId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectPeople']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectPeople']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13431,8 +13431,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectPersonRequests(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectPersonRequests']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectPersonRequests']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List the budget for each role on each phase of a project. Budgets with a null phaseId belong to the project\'s \'No Phase\' budget. Rows are listed whatever the budget method, but only count toward the project\'s budget for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
@@ -13450,8 +13450,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectPhaseBudgetRoles(projectId, acceptVersion, cursor, limit, phaseId, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectPhaseBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectPhaseBudgetRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13469,8 +13469,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectPhases(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectPhases']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectPhases']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List role rates across all projects, or only those of the projects in `projectId`.
@@ -13488,8 +13488,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectRates(acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectRates']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectRates']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * The Project report\'s Overview figures, from the same calculation as the Project report (new) in the app. Without ids, archived projects are left out unless includeArchived=true, and tentative projects are left out unless isConfirmed=false is sent. On /reports/people, includeArchived defaults to true. isConfirmed, clientId, teamId, pricingModel, tagId and managerId choose the projects listed: a project must match every one of them sent, and one of the values sent for each is enough. Without startDate and endDate, the figures cover each project\'s whole life, taken as 1950-01-01 to the end of the year ten years after today, and the list holds every project the filters choose. With them, the figures cover only the days in the range, and the list holds only the projects the filters choose that have work in it: an assignment running into the range, or an actual or other expense dated in it. A listed project can still show 0 hours, as when the range holds none of its assignments\' working days, or its only work there is an other expense, a placeholder\'s assignment before today, or, on a tentative project, work before today. With periodType, the figures also come split into weeks, months or quarters in metrics, and the range sent widens to whole periods, which the figures, the list and range then cover. With periodType and no startDate and endDate, the figures cover the default periods described under periodType, not each project\'s whole life, and the list holds only the projects the filters choose that have work in them, not every project the filters choose. With groupBy=projectName,personName, each project also comes with the figures under it, for each person and for its other expenses, in children. The budgets remaining always read the project\'s whole life, so they leave out the work in a range or period after the end of the year ten years after today, which the other figures count. With ids, the list holds the projects asked for, archived and tentative ones included, each with a row even when it has no work in the range; ids that aren\'t the account\'s projects, or are project templates, are left out, and includeArchived, isConfirmed, clientId, teamId, pricingModel, tagId and managerId can\'t be sent with ids. Either way a day up to and including today counts its logged hours, a later day its scheduled hours, and a day with only one of them that one; a tentative project\'s days before today count nothing. Money is in the account\'s currency and not rounded, and hours are to 2 decimal places. A query parameter this endpoint doesn\'t take gets a 400 naming it. The filters take at most 150 values together, and more gets a 400. Each value sent counts, repeats included. includeArchived counts as one when sent. Reports for one account wait their turn, together with /reports/people: a request that waits too long gets a 429, and one that runs out of time a 503, both with Retry-After. The figures can differ from /reports/projects/{projectId}, which uses an older calculation and rounds. This endpoint is available only to Advanced Plan users, and the beta is currently closed. Please contact help@runn.io if you\'d like to join the waiting list.
@@ -13519,8 +13519,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectReports(acceptVersion, cursor, limit, ids, today, startDate, endDate, periodType, groupBy, fields, includeArchived, isConfirmed, clientId, teamId, pricingModel, tagId, managerId, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectReports']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectReports']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13538,8 +13538,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectRoleRates(projectId, acceptVersion, cursor, limit, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectRoleRates']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectRoleRates']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13559,8 +13559,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectTags(acceptVersion, cursor, limit, sortBy, order, includeArchived, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectTags']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectTags']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13577,8 +13577,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectTotalsReport(includeArchived, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectTotalsReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectTotalsReport']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List which workstreams are on which projects, across all projects or only those in `projectId`. Each row is a project and workstream id; read the workstream itself with its id.
@@ -13597,8 +13597,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectWorkstreams(includeArchived, acceptVersion, cursor, limit, projectId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectWorkstreams']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectWorkstreams']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13616,8 +13616,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjectWorkstreamsForProject(includeArchived, projectId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjectWorkstreamsForProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjectWorkstreamsForProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List projects, optionally only those of the clients in `clientId` or with the people in `personId` as members. Template projects are left out.
@@ -13643,8 +13643,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listProjects(includeArchived, acceptVersion, cursor, limit, includeTotal, sortBy, order, query, clientId, personId, modifiedAfter, externalId, name, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listProjects']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listProjects']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13663,8 +13663,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listRateCards(acceptVersion, cursor, limit, sortBy, order, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listRateCards']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listRateCards']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13684,8 +13684,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listRoles(acceptVersion, name, cursor, limit, sortBy, order, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listRoles']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13705,8 +13705,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listRosteredTimeOffs(sortBy, acceptVersion, cursor, limit, order, personId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listRosteredTimeOffs']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listRosteredTimeOffs']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13723,8 +13723,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listSelectCustomFields(acceptVersion, cursor, limit, model, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listSelectCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listSelectCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13741,8 +13741,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listSkillPeople(skillId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listSkillPeople']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listSkillPeople']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13761,8 +13761,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listSkills(sortBy, acceptVersion, cursor, limit, order, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listSkills']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listSkills']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13779,8 +13779,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listTeamPeople(teamId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listTeamPeople']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listTeamPeople']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13799,8 +13799,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listTeams(acceptVersion, cursor, limit, modifiedAfter, sortBy, order, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listTeams']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listTeams']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13817,8 +13817,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listTextCustomFields(acceptVersion, cursor, limit, model, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listTextCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listTextCustomFields']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13835,8 +13835,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listUserViews(userId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listUserViews']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listUserViews']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * See `POST /invitations` for creating users. `order` is ignored: users are always listed by id, ascending.
@@ -13854,8 +13854,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listUsers(acceptVersion, cursor, limit, modifiedAfter, order, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listUsers']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listUsers']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * List the account\'s views, or only the views allocated to the users in `userId`. `userId` needs Allocated Views to be enabled for the account.
@@ -13873,8 +13873,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listViews(acceptVersion, cursor, limit, userId, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listViews']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listViews']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13893,8 +13893,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.listWorkstreams(acceptVersion, cursor, limit, sortBy, order, modifiedAfter, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.listWorkstreams']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.listWorkstreams']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * This endpoint is deprecated. You may remove the person from a team using the `PATCH /people/:personId/` endpoint.
@@ -13913,8 +13913,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.removePersonFromTeam(personId, teamId, acceptVersion, cursor, limit, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.removePersonFromTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.removePersonFromTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13930,8 +13930,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.removePersonSkill(personId, skillId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.removePersonSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.removePersonSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13947,8 +13947,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.removePlaceholderFromTeam(placeholderId, teamId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.removePlaceholderFromTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.removePlaceholderFromTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13964,8 +13964,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.removePlaceholderSkill(placeholderId, skillId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.removePlaceholderSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.removePlaceholderSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13981,8 +13981,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.removeProjectTagFromProject(projectTagId, projectId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.removeProjectTagFromProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.removeProjectTagFromProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -13998,8 +13998,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.removeViewFromUser(userId, viewId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.removeViewFromUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.removeViewFromUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14015,8 +14015,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.removeWorkstreamFromProject(projectId, workstreamId, acceptVersion, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.removeWorkstreamFromProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.removeWorkstreamFromProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Moves a phase to a new start date and moves its assignments by the same number of weekdays, keeping each assignment\'s own weekday length. Assignments marked as non-working days stay where they are, and actuals are never moved. The whole move is applied in one transaction, so either every date changes or none does. To change a phase\'s dates without touching its assignments, use `PATCH /projects/{projectId}/phases/{phaseId}` instead. This endpoint is in limited release and returns 403 for accounts without access. Please contact help@runn.io if you\'d like to use it.
@@ -14033,8 +14033,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.rescheduleProjectPhase(projectId, phaseId, acceptVersion, rescheduleProjectPhaseRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.rescheduleProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.rescheduleProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Adds minutes to an existing actual. If no actual matches the date, project, person, role, and workstream, a new one is created. To overwrite the existing minutes instead of adding to them, use [Create or overwrite an actual](https://developer.runn.io/reference/post_actuals). When phase rescheduling is on for the account, a person can have an actual on each phase of a project on the same day, so actuals are also matched on `phaseId`. Include `phaseId`, or `null` for no phase, so the minutes go to that phase\'s actual. Sending the same day again with a different `phaseId` writes to that phase\'s actual instead of moving the minutes. [Learn more](https://developer.runn.io/docs/actuals-notes).
@@ -14049,8 +14049,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateActualTimeEntry(acceptVersion, actualTimeEntry, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateActualTimeEntry']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateActualTimeEntry']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14066,8 +14066,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateCheckboxCustomField(checkboxFieldId, acceptVersion, updateCheckboxCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateCheckboxCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateCheckboxCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14083,8 +14083,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateClient(clientId, acceptVersion, updateClientRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateClient']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateClient']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Update a contract
@@ -14100,8 +14100,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateContract(contractId, acceptVersion, updateContractRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14117,8 +14117,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateDateCustomField(dateFieldId, acceptVersion, updateDateCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14133,8 +14133,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updatePeopleSkill(acceptVersion, updatePeopleSkillRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePeopleSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updatePeopleSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14150,8 +14150,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updatePeopleTag(peopleTagId, acceptVersion, updatePeopleTagRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePeopleTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updatePeopleTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * To add a new role or job title to a person, see POST /people/{personId}/contracts. Archiving a person (isArchived: true) fails while they have ongoing or future contracts. Add an end date to each ongoing contract via PATCH /people/{personId}/contracts/{contractId}, and delete any contract that starts in the future via DELETE /people/{personId}/contracts/{contractId}, before archiving. Setting holidaysGroupId moves the person to that holidays group, and null removes them from their group; either way the person\'s holiday time offs from today onwards are replaced to match, single-day leave on a new holiday date is removed, work scheduled on a date that stops being a holiday becomes normal work (or is removed when other work in the same project, role and workstream already covers it, and also in the same phase when phase rescheduling is on for the account), and past time offs are kept.
@@ -14167,8 +14167,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updatePerson(personId, acceptVersion, updatePersonRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePerson']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updatePerson']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14184,8 +14184,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updatePersonCheckboxCustomField(personId, acceptVersion, updatePersonCheckboxCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePersonCheckboxCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updatePersonCheckboxCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Update one of a person\'s contracts. Adding an end date to an ongoing contract here lets the person be archived (see PATCH /people/{personId}).
@@ -14202,8 +14202,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updatePersonContract(personId, contractId, acceptVersion, updatePersonContractRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePersonContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updatePersonContract']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14219,8 +14219,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updatePersonDateCustomField(personId, acceptVersion, updatePersonDateCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePersonDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updatePersonDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14236,8 +14236,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updatePersonSelectCustomField(personId, acceptVersion, updatePersonSelectCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePersonSelectCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updatePersonSelectCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14254,8 +14254,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updatePersonSkill(personId, skillId, acceptVersion, updatePersonSkillRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePersonSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updatePersonSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14271,8 +14271,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updatePersonTextCustomField(personId, acceptVersion, updatePersonTextCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updatePersonTextCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updatePersonTextCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14288,8 +14288,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProject(projectId, acceptVersion, updateProjectRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProject']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Update a project budget role for a project. You cannot update a              project budget role using estimated budget if a project rate does              not exist for the role because the project rate is used to set              the estimatedMinutes.
@@ -14306,8 +14306,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectBudgetRole(projectId, roleId, acceptVersion, updateProjectBudgetRoleRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14323,8 +14323,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectCheckboxCustomField(projectId, acceptVersion, updatePersonCheckboxCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectCheckboxCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectCheckboxCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14340,8 +14340,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectDateCustomField(projectId, acceptVersion, updatePersonDateCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectDateCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14358,8 +14358,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectMilestone(projectId, milestoneId, acceptVersion, updateProjectMilestoneRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectMilestone']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectMilestone']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14376,8 +14376,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectOtherExpense(projectId, otherExpenseId, acceptVersion, projectOtherExpense1, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectOtherExpense']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectOtherExpense']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Person requests are used to request a placeholder role be filled with another person in the account or to request a new person be hired. This endpoint can be used to update the status of a request to \'REQUESTED\' or \'NEED_TO_HIRE\', respectively.
@@ -14394,8 +14394,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectPersonRequest(projectId, personRequestId, acceptVersion, updateProjectPersonRequestRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectPersonRequest']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectPersonRequest']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14412,8 +14412,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectPhase(projectId, phaseId, acceptVersion, updateProjectPhaseRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectPhase']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Change the minutes, or the amount, budgeted for a role on a phase. To remove the budget, delete the phase budget role. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
@@ -14430,8 +14430,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectPhaseBudgetRole(projectId, phaseBudgetRoleId, acceptVersion, updateProjectPhaseBudgetRoleRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectPhaseBudgetRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14448,8 +14448,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectRoleRate(projectId, projectRateId, acceptVersion, updateProjectRoleRateRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectRoleRate']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectRoleRate']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14465,8 +14465,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectSelectCustomField(projectId, acceptVersion, updatePersonSelectCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectSelectCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectSelectCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14482,8 +14482,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectTag(projectTagId, acceptVersion, updatePeopleTagRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectTag']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14499,8 +14499,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectTextCustomField(projectId, acceptVersion, updatePersonTextCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectTextCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectTextCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * This feature currently in beta and only available to selected customers.This will return an error and message if all timesheets haven\'t been filled out to selected date.
@@ -14516,8 +14516,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateProjectTimesheetLock(projectId, acceptVersion, updateProjectTimesheetLockRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateProjectTimesheetLock']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateProjectTimesheetLock']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14533,8 +14533,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateRateCard(rateCardId, acceptVersion, updateRateCardRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateRateCard']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateRateCard']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14550,8 +14550,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateRole(roleId, acceptVersion, updateRoleRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateRole']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14567,8 +14567,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateSelectCustomField(selectFieldId, acceptVersion, updateCheckboxCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateSelectCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateSelectCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14585,8 +14585,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateSelectCustomFieldOption(selectFieldId, selectOptionId, acceptVersion, updateSelectCustomFieldOptionRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateSelectCustomFieldOption']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateSelectCustomFieldOption']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14602,8 +14602,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateSkill(skillId, acceptVersion, updateSelectCustomFieldOptionRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateSkill']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14619,8 +14619,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateTeam(teamId, acceptVersion, updateSelectCustomFieldOptionRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateTeam']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14636,8 +14636,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateTextCustomField(textFieldId, acceptVersion, updateCheckboxCustomFieldRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateTextCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateTextCustomField']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Currently supports updating people team access for restricted people managers.
@@ -14653,8 +14653,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateUser(userId, acceptVersion, updateUserRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateUser']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          *
@@ -14670,8 +14670,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.updateWorkstream(workstreamId, acceptVersion, updateWorkstreamRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.updateWorkstream']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.updateWorkstream']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
         /**
          * Budget minutes, or amounts, for several roles on phases of a project in one call: a phase and role with no budget yet gets one, and an existing one is updated. All or nothing: if any value is invalid, nothing is saved and a 400 lists every invalid value by its index in `values`, as the other bulk endpoints do. A body that doesn\'t match the schema (a missing field, a wrong type or a null) is refused before the values are checked, with those problems only. A phase and role may appear once per call. Returns the phase budget roles in the order of `values`. A role not yet on the project is added to it. Stored whatever the budget method; counts toward the project\'s budget only for \'PHASE_AND_ROLE\'. Needs the account\'s plan to include Phase Financials, else 403.
@@ -14687,8 +14687,8 @@ const DefaultApiFp = function (configuration) {
             var _c;
             const localVarAxiosArgs = await localVarAxiosParamCreator.upsertProjectPhaseBudgetRolesBulk(projectId, acceptVersion, upsertProjectPhaseBudgetRolesBulkRequest, options);
             const localVarOperationServerIndex = (_c = configuration === null || configuration === void 0 ? void 0 : configuration.serverIndex) !== null && _c !== void 0 ? _c : 0;
-            const localVarOperationServerBasePath = (_b = (_a = base_1.operationServerMap['DefaultApi.upsertProjectPhaseBudgetRolesBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
-            return (axios, basePath) => (0, common_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
+            const localVarOperationServerBasePath = (_b = (_a = base_js_1.operationServerMap['DefaultApi.upsertProjectPhaseBudgetRolesBulk']) === null || _a === void 0 ? void 0 : _a[localVarOperationServerIndex]) === null || _b === void 0 ? void 0 : _b.url;
+            return (axios, basePath) => (0, common_js_1.createRequestFunction)(localVarAxiosArgs, axios_1.default, base_js_1.BASE_PATH, configuration)(axios, localVarOperationServerBasePath || basePath);
         },
     };
 };
@@ -16858,7 +16858,7 @@ exports.DefaultApiFactory = DefaultApiFactory;
 /**
  * DefaultApi - object-oriented interface
  */
-class DefaultApi extends base_1.BaseAPI {
+class DefaultApi extends base_js_1.BaseAPI {
     /**
      *
      * @summary Add people to a skill
