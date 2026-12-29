@@ -7,6 +7,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **values** | [**Array&lt;CollectionPerson&gt;**](CollectionPerson.md) |  | [default to undefined]
 **nextCursor** | **string** |  | [default to undefined]
+**total** | [**TotalCount**](TotalCount.md) |  | [optional] [default to undefined]
 
 ## Example
 
@@ -16,6 +17,7 @@ import { ListPeople200Response } from 'runn-typescript-sdk';
 const instance: ListPeople200Response = {
     values,
     nextCursor,
+    total,
 };
 ```
 

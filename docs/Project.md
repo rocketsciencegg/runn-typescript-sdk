@@ -12,9 +12,12 @@ Name | Type | Description | Notes
 **isConfirmed** | **boolean** |  | [default to undefined]
 **pricingModel** | **string** |  | [default to undefined]
 **rateType** | **string** |  | [default to undefined]
+**budgetMethod** | **string** | How the project budget is structured. One of ROLE, PHASE, or PHASE_AND_ROLE. | [default to undefined]
 **teamId** | **number** |  | [default to undefined]
 **budget** | **number** |  | [default to undefined]
 **expensesBudget** | **number** |  | [default to undefined]
+**noPhaseRevenueBudget** | **number** | The revenue budget of work outside any phase (\&#39;No Phase\&#39;), in local currency. Only used when budgetMethod is \&#39;PHASE\&#39;. null when none is set. | [default to undefined]
+**noPhaseExpensesBudget** | **number** | The Other Expenses budget of work outside any phase (\&#39;No Phase\&#39;), in local currency. Only used when budgetMethod is \&#39;PHASE_AND_ROLE\&#39;, where it is added to the \&#39;No Phase\&#39; role budgets. null when none is set. | [default to undefined]
 **references** | [**Array&lt;Reference&gt;**](Reference.md) |  | [default to undefined]
 **clientId** | **number** |  | [default to undefined]
 **rateCardId** | **number** |  | [default to undefined]
@@ -37,9 +40,12 @@ const instance: Project = {
     isConfirmed,
     pricingModel,
     rateType,
+    budgetMethod,
     teamId,
     budget,
     expensesBudget,
+    noPhaseRevenueBudget,
+    noPhaseExpensesBudget,
     references,
     clientId,
     rateCardId,

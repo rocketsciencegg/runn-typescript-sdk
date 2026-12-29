@@ -1,4 +1,4 @@
-# UpdatePersonSelectCustomFieldRequestValuesInner
+# CreateInvitationRequestAllOfPeopleTeamsInner
 
 
 ## Properties
@@ -10,9 +10,9 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UpdatePersonSelectCustomFieldRequestValuesInner } from 'runn-typescript-sdk';
+import { CreateInvitationRequestAllOfPeopleTeamsInner } from 'runn-typescript-sdk';
 
-const instance: UpdatePersonSelectCustomFieldRequestValuesInner = {
+const instance: CreateInvitationRequestAllOfPeopleTeamsInner = {
     id,
 };
 ```

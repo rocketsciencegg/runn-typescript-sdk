@@ -5,7 +5,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**type** | **string** |  | [default to undefined]
+**type** | **string** | Mapped permission type (deprecated: use userType) | [default to undefined]
+**userType** | **string** | The user\&#39;s unmapped database permission type | [default to undefined]
 **financial** | **string** |  | [default to undefined]
 **editProjects** | **string** | Edit projects permission (deprecated: use manageProjects) | [default to undefined]
 **manageProjects** | **string** |  | [default to undefined]
@@ -22,6 +23,7 @@ import { UserPermissions } from 'runn-typescript-sdk';
 
 const instance: UserPermissions = {
     type,
+    userType,
     financial,
     editProjects,
     manageProjects,

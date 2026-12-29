@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 **projectId** | **number** | The ID referencing the project to which the assignment belongs. | [default to undefined]
 **minutesPerDay** | **number** | The number of minutes allocated to the assignment per day. | [default to undefined]
 **roleId** | **number** | The ID referencing the role associated with the assignment. | [default to undefined]
-**isActive** | **boolean** | A flag indicating whether the assignment is currently active. | [default to undefined]
+**isActive** | **boolean** | A flag indicating whether the assignment is currently active. (Deprecated. Assignments are always hard delete so are now always active). | [default to undefined]
 **note** | **string** |  | [default to undefined]
 **isBillable** | **boolean** | A flag indicating whether the assignment is billable. | [default to undefined]
 **phaseId** | **number** |  | [default to undefined]

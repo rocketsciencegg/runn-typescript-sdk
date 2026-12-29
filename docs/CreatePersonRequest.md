@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 **email** | **string** |  | [optional] [default to undefined]
 **teamId** | **number** |  | [optional] [default to undefined]
 **holidaysGroupId** | **number** |  | [optional] [default to undefined]
-**tags** | [**Array&lt;UpdatePersonRequestTagsInner&gt;**](UpdatePersonRequestTagsInner.md) |  | [optional] [default to undefined]
+**tags** | [**Array&lt;CreateInvitationRequestAllOfPeopleTeamsInner&gt;**](CreateInvitationRequestAllOfPeopleTeamsInner.md) |  | [optional] [default to undefined]
 **references** | [**Array&lt;Reference&gt;**](Reference.md) |  | [optional] [default to undefined]
 **managers** | [**Array&lt;UpdatePersonRequestManagersInner&gt;**](UpdatePersonRequestManagersInner.md) |  | [optional] [default to undefined]
 **roleId** | **number** |  | [default to undefined]
@@ -19,7 +19,7 @@ Name | Type | Description | Notes
 **employmentType** | **string** | The type of employment for the contract. | [optional] [default to EmploymentTypeEnum_Employee]
 **costPerHour** | **number** | Defaults to the role\&#39;s cost per hour | [optional] [default to undefined]
 **minutesPerDay** | **number** | Defaults to the account\&#39;s default minutes per day | [optional] [default to undefined]
-**rosteredDays** | [**CreatePersonRequestRosteredDays**](CreatePersonRequestRosteredDays.md) |  | [optional] [default to undefined]
+**rosteredDays** | [**CreateContractRequestRosteredDays**](CreateContractRequestRosteredDays.md) |  | [optional] [default to undefined]
 **jobTitle** | **string** | This feature is currently hidden, and can not be seen in the app | [optional] [default to undefined]
 
 ## Example

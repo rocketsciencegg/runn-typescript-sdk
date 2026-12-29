@@ -6,7 +6,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **id** | **number** |  | [default to undefined]
-**status** | **string** |  | [default to undefined]
+**status** | [**PersonRequestStatus**](PersonRequestStatus.md) |  | [default to undefined]
 
 ## Example
 

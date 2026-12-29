@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **lastName** | **string** |  | [default to undefined]
 **email** | **string** |  | [default to undefined]
 **isArchived** | **boolean** |  | [default to undefined]
+**isPlaceholder** | **boolean** | True for a placeholder, false for a person. Placeholders are also listed by GET /placeholders. | [default to undefined]
 **teamId** | **number** |  | [default to undefined]
 **references** | [**Array&lt;Reference&gt;**](Reference.md) |  | [default to undefined]
 **tags** | [**Array&lt;Tag&gt;**](Tag.md) |  | [default to undefined]
@@ -29,6 +30,7 @@ const instance: CollectionPerson = {
     lastName,
     email,
     isArchived,
+    isPlaceholder,
     teamId,
     references,
     tags,

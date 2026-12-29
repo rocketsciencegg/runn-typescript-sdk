@@ -11,6 +11,7 @@ Name | Type | Description | Notes
 **email** | **string** |  | [default to undefined]
 **personId** | **number** |  | [default to undefined]
 **permissions** | [**UserPermissions**](UserPermissions.md) |  | [default to undefined]
+**peopleTeams** | [**Array&lt;CreateInvitationRequestAllOfPeopleTeamsInner&gt;**](CreateInvitationRequestAllOfPeopleTeamsInner.md) | Teams this user manages people through when their managePeople permission is \&#39;restricted\&#39;. Always returned; empty when they have no team grants. | [default to undefined]
 **createdAt** | **string** | Timestamp of when the object was created. | [default to undefined]
 **updatedAt** | **string** | Timestamp of when the object was last updated. | [default to undefined]
 
@@ -26,6 +27,7 @@ const instance: User = {
     email,
     personId,
     permissions,
+    peopleTeams,
     createdAt,
     updatedAt,
 };

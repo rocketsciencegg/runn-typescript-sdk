@@ -1,17 +1,19 @@
-# AddPersonSkillRequestLevel
+# CreatePeopleSkills201Response
 
 
 ## Properties
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**values** | [**Array&lt;PersonCompetency&gt;**](PersonCompetency.md) |  | [default to undefined]
 
 ## Example
 
 ```typescript
-import { AddPersonSkillRequestLevel } from 'runn-typescript-sdk';
+import { CreatePeopleSkills201Response } from 'runn-typescript-sdk';
 
-const instance: AddPersonSkillRequestLevel = {
+const instance: CreatePeopleSkills201Response = {
+    values,
 };
 ```
 

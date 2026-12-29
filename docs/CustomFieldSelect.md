@@ -9,6 +9,7 @@ Name | Type | Description | Notes
 **name** | **string** | Display name for the custom field select | [default to undefined]
 **description** | **string** |  | [default to undefined]
 **model** | **string** | The field type of the custom field | [default to undefined]
+**appliesTo** | **string** | Who a People custom field shows for: &#x60;PEOPLE_ONLY&#x60; for people only, &#x60;PLACEHOLDERS_ONLY&#x60; for placeholders only, or &#x60;PEOPLE_AND_PLACEHOLDERS&#x60; for both. Projects custom fields are always &#x60;PEOPLE_AND_PLACEHOLDERS&#x60;. It can\&#39;t be changed after the field is created. | [default to undefined]
 **_options** | [**Array&lt;UpdateSelectCustomFieldOption200ResponseOption&gt;**](UpdateSelectCustomFieldOption200ResponseOption.md) | All selectable options | [default to undefined]
 **singleSelect** | **boolean** | Whether this select is a single or multi select | [default to undefined]
 **required** | **boolean** | Whether or not the select is a required field | [default to undefined]
@@ -26,6 +27,7 @@ const instance: CustomFieldSelect = {
     name,
     description,
     model,
+    appliesTo,
     _options,
     singleSelect,
     required,

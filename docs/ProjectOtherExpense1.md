@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **charge** | **number** | How much you are charging your clients for the item (in your account\&#39;s currency). | [optional] [default to undefined]
 **name** | **string** | The item or service that was purchased. | [optional] [default to undefined]
 **date** | **string** | The date the expense was incurred. | [optional] [default to undefined]
+**phaseId** | **number** | A phase of the project, or null for No Phase. Needs Phase Financials. | [optional] [default to undefined]
 
 ## Example
 
@@ -21,6 +22,7 @@ const instance: ProjectOtherExpense1 = {
     charge,
     name,
     date,
+    phaseId,
 };
 ```
 

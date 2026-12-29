@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 **personId** | **number** | The ID referencing the person associated with the actual. | [default to undefined]
 **projectId** | **number** | The ID referencing the project associated with the actual. | [default to undefined]
 **roleId** | **number** | The ID referencing the role associated with the actual. | [default to undefined]
-**workstreamId** | **number** | The ID referencing the workstream of the actual, if applicable. | [default to undefined]
+**workstreamId** | **number** | The ID referencing the workstream of the actual. &#x60;null&#x60; when the actual has no workstream, in which case it appears under No Workstream in Runn. | [default to undefined]
 **createdAt** | **string** | Timestamp of when the object was created. | [default to undefined]
 **updatedAt** | **string** | Timestamp of when the object was last updated. | [default to undefined]
 

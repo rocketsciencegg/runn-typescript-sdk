@@ -1,4 +1,4 @@
-# ListPeopleTags200ResponseValuesInner
+# PersonTeam
 
 
 ## Properties
@@ -7,19 +7,17 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **id** | **number** |  | [default to undefined]
 **name** | **string** |  | [default to undefined]
-**archived** | **boolean** |  | [default to undefined]
 **createdAt** | **string** | Timestamp of when the object was created. | [default to undefined]
 **updatedAt** | **string** | Timestamp of when the object was last updated. | [default to undefined]
 
 ## Example
 
 ```typescript
-import { ListPeopleTags200ResponseValuesInner } from 'runn-typescript-sdk';
+import { PersonTeam } from 'runn-typescript-sdk';
 
-const instance: ListPeopleTags200ResponseValuesInner = {
+const instance: PersonTeam = {
     id,
     name,
-    archived,
     createdAt,
     updatedAt,
 };

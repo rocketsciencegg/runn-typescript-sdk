@@ -5,9 +5,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**title** | **string** |  | [optional] [default to undefined]
+**title** | **string** | The milestone title. Must be 500 characters or fewer. | [optional] [default to undefined]
 **icon** | [**CreateProjectMilestoneRequestIcon**](CreateProjectMilestoneRequestIcon.md) |  | [optional] [default to undefined]
-**note** | **string** |  | [optional] [default to undefined]
+**note** | **string** | The milestone note. Must be 4000 characters or fewer. | [optional] [default to undefined]
 **date** | **string** | Format: YYYY-MM-DD | [optional] [default to undefined]
 
 ## Example
